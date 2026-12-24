@@ -425,6 +425,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1925 | 660 | 102 domy. 270 ewangelików, 390 katolików. [41](http://web.archive.org/web/2016/http://gemeinde.richnau.kreis-schlochau.de/) |
 | 1933 | 659 | Spis powszechny. Cała gmina. [81](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 673 | 159 gospodarstw domowych. Inny wykaz podaje 681 osób. [46](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [81](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 2002 | 524 | Spis powszechny. [82](https://www.polskawliczbach.pl/wies_Rychnowy_pomorskie) |
 | 2021 | 872 | Spis powszechny. [73](https://www.polskawliczbach.pl/wies_Rychnowy_pomorskie) |
 
 ### Imiona i nazwiska
@@ -485,7 +486,7 @@ Wsi o nazwie Richnau było więcej, na przykład koło Torunia. Szukaj zawsze z
 
 Urząd stanu cywilnego był w Ględowie, po niemiecku Lichtenhagen. Ewangelicy i katolicy należeli do parafii w Człuchowie. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Ewangelików sprzed 1899 roku szukaj w księgach z Chojnic. [21](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) [35](https://archive.org/details/pbc.gda.pl.Nr_043_73002)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [82](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [83](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -818,7 +819,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 81. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Richnau: 1925: 660, 1933: 659, 1939: 681. — Sprawdzono ze źródłem · XII 2026
 
-82. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+82. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Rychnowy_pomorskie) · PL  
+   Mieszkańcy w spisach powszechnych: 524 w 2002 roku i 872 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
+
+83. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
