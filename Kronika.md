@@ -40,7 +40,7 @@ Wydawca dokumentów uważał, że był to wiatrak. W samym tekście jest tylko 
 
 ### Zimą do Gdańska
 
-W 1565 roku, już pod polskim królem, wieś miała czternastu [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur) i karczmarza. Gburzy pracowali w majątku starosty w Kołdowie, a zimą wozili jego zboże aż do Gdańska. Tak streszcza dawny spis strona gminy. [71](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html)
+W 1565 roku, już pod polskim królem, wieś miała czternastu [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur) i karczmarza. Gburzy pracowali w majątku starosty w [Kołdowie](https://adamzorib.github.io/koldowo/), a zimą wozili jego zboże aż do Gdańska. Tak streszcza dawny spis strona gminy. [71](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html)
 
 ### Zaraza
 
@@ -52,7 +52,7 @@ Pięć lat później pisarz podatkowy zanotował po łacinie, że szesnaście ł
 
 ### Co czwarta niedziela
 
-Kościół był, ale wieś straciła własnego proboszcza. W 1617 roku arcybiskup połączył Rychnowy z Kiełpinem i [Polnicą](https://adamzorib.github.io/polnica/) w jedną parafię. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) W 1653 roku nabożeństwo odprawiano co czwartą niedzielę. Kościół miał ściany z belek i gliny, jeden ołtarz i dwa dzwony. [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78)
+Kościół był, ale wieś straciła własnego proboszcza. W 1617 roku arcybiskup połączył Rychnowy z [Kiełpinem](https://adamzorib.github.io/kielpin/) i [Polnicą](https://adamzorib.github.io/polnica/) w jedną parafię. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) W 1653 roku nabożeństwo odprawiano co czwartą niedzielę. Kościół miał ściany z belek i gliny, jeden ołtarz i dwa dzwony. [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78)
 
 Przed 1695 rokiem uderzył w niego piorun „i zrujnował”. Ziemię plebana dzierżawili wtedy Dawid Prich i Marcin Bawenty. Każdy, oprócz pieniędzy, dawał rocznie jedną gęś i cztery kury. [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78) W nowszych opracowaniach czyta się, że kościół spalili Szwedzi. [71](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html) W spisie z 1664 roku nie ma o tym słowa. [6](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
@@ -120,7 +120,7 @@ W 1833 roku spłonęło sześć domów, pięć stodół i trzy budynki dla zw
 
 Wykaz szkód ogniowych. Ostatni wiersz, „Die Kommune”, to dom całej wsi. [15](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=195)
 
-Osiem lat później cała wieś ogłosiła, że chce zbudować wiatrak na polach od strony Ględowa. Kto miał coś przeciwko temu, dostał osiem tygodni na sprzeciw. [16](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=748)
+Osiem lat później cała wieś ogłosiła, że chce zbudować wiatrak na polach od strony [Ględowa](https://adamzorib.github.io/gledowo/). Kto miał coś przeciwko temu, dostał osiem tygodni na sprzeciw. [16](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=748)
 
 ### Konie sołtysa Rahmela
 
@@ -152,9 +152,11 @@ Lista zmarłych z pułku gwardii, druk z 1889 roku. [22](https://www.digitale
 
 Rok później spis podał 585 mieszkańców i 75 domów. Katolików było 319, ewangelików 266. Z dorosłych i starszych dzieci 65 osób nie umiało czytać i pisać. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
+W 1887 roku do wspólnej szkoły chodziło 133 dzieci. Uczyli je katolik Bernhard Pankonin i ewangelik Emil Stein. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
+
 ### Czy do urny szło się przez cudzy okręg?
 
-W 1878 roku sejm w Berlinie rozpatrywał skargę na okręgi wyborcze. Był w niej zarzut, że wyborcy z Rychnów, żeby zagłosować w Ględowie, muszą przejść przez cudzy okręg. Landrat odpowiedział, że to pomyłka, bo pola Rychnów i Ględowa stykają się na długim odcinku. Komisja przyznała mu rację. [24](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=976) Dwadzieścia lat później był podobny protest. Dwie duże wsie, Rychnowy i Nieżywięć, posłano głosować do małego Brzeźna. Autorzy skargi twierdzili, że zrobiono to celowo, żeby utrudnić głosowanie zwolennikom katolickiej partii Centrum. [34](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
+W 1878 roku sejm w Berlinie rozpatrywał skargę na okręgi wyborcze. Był w niej zarzut, że wyborcy z Rychnów, żeby zagłosować w Ględowie, muszą przejść przez cudzy okręg. Landrat odpowiedział, że to pomyłka, bo pola Rychnów i Ględowa stykają się na długim odcinku. Komisja przyznała mu rację. [24](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=976) Dwadzieścia lat później był podobny protest. Dwie duże wsie, Rychnowy i [Nieżywięć](https://adamzorib.github.io/niezywiec/), posłano głosować do małego [Brzeźna](https://adamzorib.github.io/brzezno/). Autorzy skargi twierdzili, że zrobiono to celowo, żeby utrudnić głosowanie zwolennikom katolickiej partii Centrum. [34](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
 
 ### 12 stycznia 1885 roku
 
@@ -423,9 +425,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 668 | 297 ewangelików, 371 katolików. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
 | 1910 | 689 | W tym 41 osób, które podały język polski. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
 | 1925 | 660 | 102 domy. 270 ewangelików, 390 katolików. [41](http://web.archive.org/web/2016/http://gemeinde.richnau.kreis-schlochau.de/) |
-| 1933 | 659 | Spis powszechny. Cała gmina. [81](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1939 | 673 | 159 gospodarstw domowych. Inny wykaz podaje 681 osób. [46](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [81](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 2002 | 524 | Spis powszechny. [82](https://www.polskawliczbach.pl/wies_Rychnowy_pomorskie) |
+| 1933 | 659 | Spis powszechny. Cała gmina. [82](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 673 | 159 gospodarstw domowych. Inny wykaz podaje 681 osób. [46](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [82](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 2002 | 524 | Spis powszechny. [83](https://www.polskawliczbach.pl/wies_Rychnowy_pomorskie) |
 | 2021 | 872 | Spis powszechny. [73](https://www.polskawliczbach.pl/wies_Rychnowy_pomorskie) |
 
 ### Imiona i nazwiska
@@ -486,7 +488,7 @@ Wsi o nazwie Richnau było więcej, na przykład koło Torunia. Szukaj zawsze z
 
 Urząd stanu cywilnego był w Ględowie, po niemiecku Lichtenhagen. Ewangelicy i katolicy należeli do parafii w Człuchowie. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Ewangelików sprzed 1899 roku szukaj w księgach z Chojnic. [21](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) [35](https://archive.org/details/pbc.gda.pl.Nr_043_73002)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [83](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [84](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -528,7 +530,7 @@ Na tej linii, między Brzeźnem a Rychnowami, pociąg wypadł w 1885 roku z 
 
 W 1898 roku głosowano tutaj. [34](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23) W 2004 roku z drogi w tej okolicy saperzy wyjęli bombę. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
 
-**Kroniki okolicy** [Dębnica](https://adamzorib.github.io/debnica/) · [Polnica](https://adamzorib.github.io/polnica/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Słupia](https://adamzorib.github.io/slupia/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Ględowo](https://adamzorib.github.io/gledowo/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Polnica](https://adamzorib.github.io/polnica/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Rychnowach z mapy
 
@@ -816,13 +818,16 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 80. [PiotrPiotrPl, droga w Rychnowach, Wikimedia Commons, 10 I 2021](https://commons.wikimedia.org/wiki/File:A_r_janv_2_2021.jpg) · PL  
    Zdjęcie na licencji CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
 
-81. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+81. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) · DE  
+   S. 125, nr 38: szkoła wspólna dla wyznań, 2 klasy, 2 nauczycieli, 133 uczniów; Bernhard Pankonin i Emil Stein. — Odczyt ze skanu · XII 2026
+
+82. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Richnau: 1925: 660, 1933: 659, 1939: 681. — Sprawdzono ze źródłem · XII 2026
 
-82. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Rychnowy_pomorskie) · PL  
+83. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Rychnowy_pomorskie) · PL  
    Mieszkańcy w spisach powszechnych: 524 w 2002 roku i 872 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-83. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+84. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
