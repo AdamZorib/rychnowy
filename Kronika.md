@@ -44,7 +44,7 @@ W 1565 roku, już pod polskim królem, wieś miała czternastu [gburów](https
 
 ### Zaraza
 
-Pięć lat później pisarz podatkowy zanotował po łacinie, że szesnaście łanów „zginęło od zarazy”, a trzydzieści siedem jest pustych. Podatek płaciły już tylko 22 łany, karczma i jeden rzemieślnik. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n238/mode/1up)
+W 1570 roku pisarz podatkowy zanotował po łacinie, że szesnaście łanów „zginęło od zarazy”, a trzydzieści siedem jest pustych. Podatek płaciły już tylko 22 łany, karczma i jeden rzemieślnik. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n238/mode/1up)
 
 ![„Szesnaście łanów zginęło od zarazy”](assets/pobor1570.webp)
 
@@ -150,7 +150,7 @@ Lista zmarłych z pułku gwardii, druk z 1889 roku. [22](https://www.digitale
 
 ### 585 osób
 
-Rok później spis podał 585 mieszkańców i 75 domów. Katolików było 319, ewangelików 266. Z dorosłych i starszych dzieci 65 osób nie umiało czytać i pisać. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
+W 1871 roku spis podał 585 mieszkańców i 75 domów. Katolików było 319, ewangelików 266. Z dorosłych i starszych dzieci 65 osób nie umiało czytać i pisać. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
 W 1887 roku do wspólnej szkoły chodziło 133 dzieci. Uczyli je katolik Bernhard Pankonin i ewangelik Emil Stein. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
 
@@ -170,7 +170,7 @@ Około dwudziestu pasażerów przesadzono do wagonu bagażowego, bo tylko on zos
 
 ### Burza
 
-8 czerwca tego samego roku był wielki upał, a potem przyszła burza. Na polu za wsią piorun zabił parobka gospodarza Lawrenza, dwa konie i źrebię. Gazeta napisała, że konie były cenne. Jak nazywał się parobek, nie napisała. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331463/page/n1/mode/1up)
+8 czerwca 1885 roku był wielki upał, a potem przyszła burza. Na polu za wsią piorun zabił parobka gospodarza Lawrenza, dwa konie i źrebię. Gazeta napisała, że konie były cenne. Jak nazywał się parobek, nie napisała. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331463/page/n1/mode/1up)
 
 ![„Po niezwykle gorącym dniu”](assets/burza1885.webp)
 
@@ -466,7 +466,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Franz Warnke i Mausolf** — gospodarz i dawny robotnik, 1897 rok
 
-**Maria Rahmel i Koehn** — dawna i nowy właściciel 153 hektarów, 1898 rok
+**Maria Rahmel i Koehn** — dawna właścicielka i nowy właściciel 153 hektarów, 1898 rok
 
 **Arthur Rahmel** — ranny, potem zabity, 1918 rok
 
@@ -530,7 +530,7 @@ Na tej linii, między Brzeźnem a Rychnowami, pociąg wypadł w 1885 roku z 
 
 W 1898 roku głosowano tutaj. [34](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23) W 2004 roku z drogi w tej okolicy saperzy wyjęli bombę. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
 
-**Kroniki okolicy** [Ględowo](https://adamzorib.github.io/gledowo/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Polnica](https://adamzorib.github.io/polnica/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Ględowo](https://adamzorib.github.io/gledowo/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Polnica](https://adamzorib.github.io/polnica/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Rychnowach z mapy
 
