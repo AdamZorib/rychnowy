@@ -1,0 +1,822 @@
+# Kronika. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## Do 1454 · Szesnaście łanów ponad miarę
+
+Rychnowy leżą pięć kilometrów na wschód od Człuchowa, przy starej szosie z Berlina do Królewca. Dziś jest to droga krajowa numer 22. Po niemiecku wieś nazywała się Richnau. [72](https://pl.wikipedia.org/wiki/Rychnowy_(wojew%C3%B3dztwo_pomorskie)) [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+### Dokument, którego nie zdążył wystawić
+
+11 kwietnia 1351 roku [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Ludolf Hake dał sołtysowi Henrykowi dokument na wieś „Rychenow”. Obiecał go poprzednik, Johannes von Barkenfelde, ale umarł. Hake napisał o nim: „niech jego dusza będzie w pokoju”. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Rok później to samo zdanie wpisał do dokumentu dla [Bukowa](https://adamzorib.github.io/bukowo/), tylko o innym zmarłym. [77](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+![„Osiemdziesiąt łanów bez jednego”](assets/przywilej1351.webp)
+
+Początek najstarszego dokumentu wsi. Dwa fragmenty druku z 1921 roku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Wieś dostała „osiemdziesiąt [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) bez jednego”. Sołtys miał siedem i pół łanu bez czynszu, połowę opłat z karczem i małe jezioro Slochow. Pleban miał cztery łany. Do kościoła należało też jezioro „częścią we wsi, częścią za wsią”. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Na mapie z 1935 roku pod wsią są dwa jeziora. Jedno nazywa się Schulzen See, Jezioro Sołtysie. Drugie leży tuż przy domach. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) Czy to te same dwa, o których pisał komtur? Pasuje, ale dowodu nie mamy.
+
+### „Z powodu lekkości ziemi”
+
+Najciekawsze jest dalej. Ziemia była tu słaba, więc komtur sprzedał sołtysowi i mieszkańcom jeszcze szesnaście łanów, poza granicami wsi. Od nich samych czynszu nie było. Za to z każdego innego łanu trzeba było odtąd płacić o jedną czwartą więcej i dawać dwie kury. Obiecał też, że gdyby ktoś kiedyś mierzył wieś, tych szesnastu łanów ma nie liczyć. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Pracy dla zamku było trzy dni w roku i tylko na zamkowych polach. Gdyby jej tam zabrakło, wolno było wysłać ludzi gdzie indziej, ale najwyżej pół mili od zamku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Ziemia się nie zmieniła. W 1970 roku urzędnicy policzyli pola według jakości. Najlepszych klas, pierwszej i drugiej, w Rychnowach nie było wcale. Nie miała ich też żadna inna wieś w gromadzie Człuchów. [62](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
+
+### Drewno suche i leżące
+
+13 stycznia 1379 roku komtur Konrad von Wallenrode, później wielki mistrz, nadał młyn „uczciwemu człowiekowi Clawsowi”. Na naprawy młynarz mógł brać drewno z lasu za darmo. Na opał tylko to, co suche i leży na ziemi. Płacił trzy [grzywny](https://adamzorib.github.io/czarne/slownik.html#grzywna) rocznie, pół na Boże Narodzenie i pół na świętego Jana. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+![„Uczciwemu człowiekowi Clawsowi młynarzowi”](assets/wiatrak1379.webp)
+
+Dokument przyszłego wielkiego mistrza. Druk z 1921 roku. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Wydawca dokumentów uważał, że był to wiatrak. W samym tekście jest tylko słowo „młyn”. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+## 1454–1772 · Jeden gbur i jeden przyjaciel
+
+### Zimą do Gdańska
+
+W 1565 roku, już pod polskim królem, wieś miała czternastu [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur) i karczmarza. Gburzy pracowali w majątku starosty w Kołdowie, a zimą wozili jego zboże aż do Gdańska. Tak streszcza dawny spis strona gminy. [71](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html)
+
+### Zaraza
+
+Pięć lat później pisarz podatkowy zanotował po łacinie, że szesnaście łanów „zginęło od zarazy”, a trzydzieści siedem jest pustych. Podatek płaciły już tylko 22 łany, karczma i jeden rzemieślnik. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n238/mode/1up)
+
+![„Szesnaście łanów zginęło od zarazy”](assets/pobor1570.webp)
+
+„Richanaw” w rejestrze podatkowym. Druk z 1911 roku. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n238/mode/1up)
+
+### Co czwarta niedziela
+
+Kościół był, ale wieś straciła własnego proboszcza. W 1617 roku arcybiskup połączył Rychnowy z Kiełpinem i [Polnicą](https://adamzorib.github.io/polnica/) w jedną parafię. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) W 1653 roku nabożeństwo odprawiano co czwartą niedzielę. Kościół miał ściany z belek i gliny, jeden ołtarz i dwa dzwony. [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78)
+
+Przed 1695 rokiem uderzył w niego piorun „i zrujnował”. Ziemię plebana dzierżawili wtedy Dawid Prich i Marcin Bawenty. Każdy, oprócz pieniędzy, dawał rocznie jedną gęś i cztery kury. [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78) W nowszych opracowaniach czyta się, że kościół spalili Szwedzi. [71](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html) W spisie z 1664 roku nie ma o tym słowa. [6](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Jeden
+
+W 1664 roku, po wojnie ze Szwedami, urzędnicy zapisali: „Gburow bywało 18, teraz nie masz tylko jeden”. Czterech dawnych gburów zostało ogrodnikami i „tylko ręczną odprawują robotę”. Druga karczma „spustoszała”. Kowal dopiero w tym roku przyszedł. [6](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+![„Teraz nie masz tylko jeden”](assets/wies1664.webp)
+
+Rychnowy w spisie dóbr królewskich. Druk z 1938 roku. [6](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Umrzeć za sołtysa
+
+Sołectwo należało wtedy do szlachcica Bartłomieja Benedikta. Pracował też na zamku w Człuchowie jako podstarości, czyli zastępca [starosty](https://adamzorib.github.io/czarne/slownik.html#starosta). [6](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+W 1669 roku leżał w Człuchowie chory. Odwiedził go przyjaciel, brat Joannes Ceparius od jezuitów z Chojnic. Ofiarował się, że umrze zamiast niego. Wrócił do domu i umarł. Tak zapisali jezuici w swojej kronice, a wiedzieli to od samego Benedikta. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+![„Ofiarował się umrzeć za niego”](assets/przyjaciel1669.webp)
+
+Łaciński przypis wydawcy o sołtysie Benedikcie i bracie Cepariusie. Druk z 1935 roku. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+Benedikt żył jeszcze 45 lat. Jezuitom przysłał książki. Kiedy w 1714 roku umarł, pochowano go w chojnickim kościele i nazwano wielkim dobroczyńcą. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Nowi gospodarze
+
+Kolejna wojna znów zostawiła puste gospodarstwa. W 1719 roku rozdano je niemieckim osadnikom. [9](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=169) Dwa lata później karczmarz Jan Semran i jego żona dostali przywilej, a z nim wolność od poddaństwa. Tak podaje opracowanie, dokumentu nie widzieliśmy. [72](https://pl.wikipedia.org/wiki/Rychnowy_(wojew%C3%B3dztwo_pomorskie))
+
+## 1772–1871 · Czarny krzyż przy nowej szosie
+
+### Nauczyciel w karczmie
+
+W 1789 roku we wsi było 28 domów z kominami i katolicki kościół. [10](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=333) Cztery lata wcześniej gospodarze sami postawili szkołę. [71](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html) Proboszcz uznał, że nauczyciel nie może w niej mieszkać. Nauczyciel podobno siedział ciągle w karczmie, więc uczenie przejęła „pewna staruszka”. [72](https://pl.wikipedia.org/wiki/Rychnowy_(wojew%C3%B3dztwo_pomorskie))
+
+O posadę starał się krawiec Golnik z Człuchowa. Odmówiono, bo był ewangelikiem, a wieś uchodziła za katolicką. Potem policzono mieszkańców i okazało się, że jest odwrotnie. Szkołę dostał Zillmann z Saksonii. Napisał skargę do króla: dom grozi zawaleniem i nie ma ogrodu. [72](https://pl.wikipedia.org/wiki/Rychnowy_(wojew%C3%B3dztwo_pomorskie)) Całą tę historię znamy tylko z opracowań.
+
+![Wieś przy drodze do Chojnic](assets/mapa17961802.webp)
+
+Z lewej Schlochau, czyli Człuchów, z jeziorem. Na prawo od jeziora Richnau. [11](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+### Sołtys sprzedaje las
+
+1 lutego 1823 roku sołtys Stephanni dał ogłoszenie, że sprzedaje swoje gospodarstwo. Siedem [włók](https://adamzorib.github.io/czarne/slownik.html#wloka) ziemi i drugie tyle lasu, „na wskroś porośniętego świerkiem i dębem”. Kto chciał kupić, mógł przyjść albo napisać, ale za list płacił sam. [13](https://www.digitale-sammlungen.de/de/view/bsb10795734?page=156)
+
+![Las „na wskroś porośnięty świerkiem i dębem”](assets/soltys1823.webp)
+
+Ogłoszenie sołtysa Stephanniego w urzędowym dzienniku. [13](https://www.digitale-sammlungen.de/de/view/bsb10795734?page=156)
+
+### Diabelska Góra
+
+W 1826 roku budowano szosę z Człuchowa do Chojnic. Koło Rychnów przecięła wzgórze, które nazywano Teufelsberg, Diabelska Góra. Ludzie opowiadali, że była tu bitwa i że leży tu wielu poległych. Dlatego postawiono wysoki czarny krzyż. [14](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=572)
+
+Która to była bitwa? Jedni mówili, że Polaków ze Szwedami, inni, że Polaków z Krzyżakami. Autor, który opisał to cztery lata później, myślał o bitwie z 1454 roku albo o potyczce z 1656 roku. Dopuszczał też, że chodzi o jeszcze inną wojnę. [14](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=572) My też nie umiemy.
+
+![Diabelska Góra](assets/teufelsberg1830.webp)
+
+Podanie o bitwie i czarnym krzyżu w czasopiśmie z 1830 roku. [14](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=572)
+
+Na mapie z 1935 roku przy tej szosie jest Kreuz-Berg, Krzyżowa Góra. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) To najpewniej to samo wzgórze. Książka z 1938 roku podaje, że kości znalezione przy budowie drogi pochowano tam na nowo. [3](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) W 2001 roku gazeta pisała, że na miejscu pochówku stoi krzyż. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67598)
+
+### Ogień i wiatrak dla całej wsi
+
+W 1833 roku spłonęło sześć domów, pięć stodół i trzy budynki dla zwierząt. Pogorzelcy nazywali się Rok, Rahmel, Buchholz i Warnke. Wśród nich była wdowa. Spłonął też dom należący do całej wsi, wyceniony najniżej ze wszystkich. [15](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=195)
+
+![Pięciu gospodarzy i dom gminny](assets/pozar1833.webp)
+
+Wykaz szkód ogniowych. Ostatni wiersz, „Die Kommune”, to dom całej wsi. [15](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=195)
+
+Osiem lat później cała wieś ogłosiła, że chce zbudować wiatrak na polach od strony Ględowa. Kto miał coś przeciwko temu, dostał osiem tygodni na sprzeciw. [16](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=748)
+
+### Konie sołtysa Rahmela
+
+1 maja 1844 roku sołtysowi Rahmelowi zniknęły dwa konie z wozem. Zabrał je 22-letni parobek Carl Viereck z [Przechlewa](https://adamzorib.github.io/przechlewo/). Był już kilka razy karany za kradzież. Dojechał do [Gwieździna](https://adamzorib.github.io/gwiezdzin/). Tam wydał się komuś podejrzany i odebrano mu zaprzęg. On sam uciekł. [17](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=375)
+
+![„Czerwono-niebieska jedwabna chustka”](assets/listgonczy1844.webp)
+
+List gończy za Carlem Viereckiem. [17](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=375)
+
+List gończy opisuje go od czoła po bieliznę. Czoło niskie. Stary niebieski surdut, szara kamizelka, białe spodnie. I stara czerwono-niebieska jedwabna chustka na szyi. [17](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=375)
+
+### Cholera i myto
+
+W październiku 1848 roku do wsi dotarła cholera. Zachorowały dwie osoby i obie umarły. [19](https://archive.org/details/pbc.gda.pl.Nr_046_74993)
+
+Za jazdę szosą płaciło się myto. W 1856 roku posadę poborcy w Rychnowach dostał emerytowany żandarm Kühn. [20](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=380) W 1868 roku drukowano, że wieś ma 66 domów i 533 mieszkańców. Katolików było niewiele więcej niż ewangelików. [21](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up)
+
+## 1871–1918 · Pięć wagonów w śniegu
+
+### Johann i Franz
+
+Jesienią 1870 roku, w czasie wojny z Francją, zmarli dwaj grenadierzy z Rychnów. Johann Rahmel 3 października, Franz Rahmel 15 listopada. Służyli w tej samej kompanii gwardii. Obu zabił tyfus. [22](https://www.digitale-sammlungen.de/de/view/bsb11466144?page=481) Czy byli braćmi, lista nie mówi.
+
+![Dwaj Rahmelowie, jeden po drugim](assets/tyfus1870.webp)
+
+Lista zmarłych z pułku gwardii, druk z 1889 roku. [22](https://www.digitale-sammlungen.de/de/view/bsb11466144?page=481)
+
+### 585 osób
+
+Rok później spis podał 585 mieszkańców i 75 domów. Katolików było 319, ewangelików 266. Z dorosłych i starszych dzieci 65 osób nie umiało czytać i pisać. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
+
+### Czy do urny szło się przez cudzy okręg?
+
+W 1878 roku sejm w Berlinie rozpatrywał skargę na okręgi wyborcze. Był w niej zarzut, że wyborcy z Rychnów, żeby zagłosować w Ględowie, muszą przejść przez cudzy okręg. Landrat odpowiedział, że to pomyłka, bo pola Rychnów i Ględowa stykają się na długim odcinku. Komisja przyznała mu rację. [24](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=976) Dwadzieścia lat później był podobny protest. Dwie duże wsie, Rychnowy i Nieżywięć, posłano głosować do małego Brzeźna. Autorzy skargi twierdzili, że zrobiono to celowo, żeby utrudnić głosowanie zwolennikom katolickiej partii Centrum. [34](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
+
+### 12 stycznia 1885 roku
+
+Pociąg wyjechał z Chojnic o 9.14, w gęstą śnieżycę. Niedaleko Rychnów z szyn wypadło wszystkich pięć wagonów osobowych. Lokomotywa ciągnęła je jeszcze kilkaset kroków po nasypie, zanim maszynista zobaczył, co się dzieje, i zatrzymał skład. Nikomu nic się nie stało. [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790)
+
+![„Entgleisung”, czyli wykolejenie](assets/wykolejenie1885.webp)
+
+Notatka z Człuchowa w gazecie toruńskiej. [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790)
+
+Około dwudziestu pasażerów przesadzono do wagonu bagażowego, bo tylko on został na torach. Tak dojechali do Człuchowa. Kto chciał jechać dalej, czekał do wieczora. [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790) Druga wersja, w tej samej gazecie, mówi o okolicach Brzeźna. Dziesięć lat później kolej przejmowała tu pasy pól pod osłony od śniegu. [32](https://archive.org/details/pbc.gda.pl.Nr_015_76221)
+
+### Burza
+
+8 czerwca tego samego roku był wielki upał, a potem przyszła burza. Na polu za wsią piorun zabił parobka gospodarza Lawrenza, dwa konie i źrebię. Gazeta napisała, że konie były cenne. Jak nazywał się parobek, nie napisała. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331463/page/n1/mode/1up)
+
+![„Po niezwykle gorącym dniu”](assets/burza1885.webp)
+
+Wiadomość o burzy z 8 czerwca. Człowieka, którego zabił piorun, gazeta nie nazywa. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331463/page/n1/mode/1up)
+
+### Adres: w Piekle
+
+W 1885 roku Rychnowy miały 692 mieszkańców i kilka małych osad na polach. Jedna nazywała się Pod Krzyżową Górą, druga Przy Młynie, trzecia W Lesie, a czwarta In der Hölle, w Piekle. Mieszkało tam dziewięć osób w jednym domu. [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Dziesięć lat później w Piekle były już dwa domy i 32 osoby. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
+
+![„In der Hölle”, dwa domy, 32 osoby](assets/pieklo1895.webp)
+
+Rychnowy mają w tym spisie numer 68. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
+
+Gdzie było Piekło? Na mapie z 1940 roku, niecałe cztery kilometry na północny wschód od wsi, stoi między jeziorkami gospodarstwo Helle. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) Brzmi prawie jak Hölle. W kalendarzu z 1928 roku Helle jest zapisane jako osada Rychnów. [43](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/) To najpewniej ono.
+
+### Nowy kościół
+
+We wrześniu 1895 roku spłonął drewniany kościół Świętego Krzyża. Nowy, z czerwonej cegły, z wysoką wieżą, zbudowano w latach 1901–1902 za 17,5 tysiąca marek. [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78) [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470) Ewangelicy ze wsi w 1899 roku zmienili parafię. Woleli należeć do Człuchowa, bo do Chojnic mieli prawie dwa razy dalej. [35](https://archive.org/details/pbc.gda.pl.Nr_043_73002) [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_287_259531)
+
+![Kościół na wzgórzu](assets/kosciol2007.webp)
+
+Schody, brama z napisem i wieża z lat 1901–1902. Zdjęcie: Przemysław Jahr, domena publiczna, Wikimedia Commons. [74](https://commons.wikimedia.org/wiki/File:Rychnowy_church.jpg)
+
+### Kłótnia o brukiew
+
+W październiku 1897 roku gospodarz Franz Warnke zastał na swoim polu dawnego robotnika Mausolfa z żoną. Pole było pełne brukwi. Chciał ich wypędzić. Kobieta dwa razy uderzyła go nożem w skroń. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.247.14042943/page/n1/mode/1up) Co było dalej, gazety, które czytaliśmy, nie piszą.
+
+### Dwór pod młotkiem
+
+W grudniu 1898 roku sprzedano na przymusowej licytacji gospodarstwo Marii Rahmel, żony Franza Pawlowskiego. Miało prawie 153 hektary. Kupił je za 44 500 marek gospodarz Koehn z Henningsdorfu. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_255_259316/page/n1/mode/1up) [30](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr301/page/n1/mode/1up) Czy to dawny dwór okradzionego sołtysa, nie wiemy.
+
+### Wojna
+
+Na listach strat z pierwszej wojny jest około 77 ludzi z Rychnów, w tym piętnastu zabitych. Arthur Rahmel trafił na nie dwa razy. W kwietniu 1918 roku jako ranny, w lipcu jako zabity. [40](https://doi.org/10.5281/zenodo.18330751)
+
+## 1918–1945 · 3:2 i drewniane chodaki
+
+### Niedaleko granicy
+
+Po 1920 roku wieś została w Niemczech, ale granica z Polską stanęła kilka kilometrów dalej na wschód. We wsi pracowała inspekcja celna. [43](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/) Na szosie do Chojnic, za Nieżywięciem, był urząd celny. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+![Wieś przy szosie numer 1](assets/mapa1935.webp)
+
+Na prawo u góry Kreuz-Berg, na dole Schulzen See, Jezioro Sołtysie. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+W 1925 roku mieszkało tu 660 osób. [41](http://web.archive.org/web/2016/http://gemeinde.richnau.kreis-schlochau.de/) Dwa lata później wspólna szkoła dla katolików i ewangelików miała dwie klasy i 69 dzieci. Uczyło dwóch nauczycieli, każdy innego wyznania. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
+
+### Mecz
+
+Wiosną 1932 roku piłkarze z Człuchowa i Rychnów zagrali na stadionie miejskim w Chojnicach. W polskiej gazecie nazwano ich „niemiecką drużyną Schlochau-Richnau”. Chojniczanka wygrała 3:2. [44](https://polona.pl/preview/58c3367f-f10a-4da1-b791-cfd4aec779ea) Strzelców bramek gazeta nie podała.
+
+![„Zwyciężyła Chojniczanka 3:2”](assets/mecz1932.webp)
+
+Notatka w warszawskiej gazecie „Dzień Dobry”. [44](https://polona.pl/preview/58c3367f-f10a-4da1-b791-cfd4aec779ea)
+
+### Para chodaków na rok
+
+W 1941 roku do dużego gospodarstwa w Rychnowach przywieziono z Żyrardowa osiemnastoletniego Zdzisława. Pracował tam przymusowo cztery lata. Razem z nim byli inni Polacy, Ukrainka, Francuz i Rosjanin. „Raz na rok dostawaliśmy drewniane chodaki”, wspominał. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67585)
+
+Był z nimi Polak z Sosnowca, który pasł krowy. Gospodarz poskarżył się na niego władzom. „Gdzieś go zabrali. Nie wiadomo gdzie, można się tylko domyślać”. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67585)
+
+### Aleksander Szczepański
+
+Latem 1941 albo 1942 roku Niemcy powiesili w Rychnowach Aleksandra Szczepańskiego z Żyrardowa. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71967) „Musieliśmy też być obecni przy wieszaniu jednego z Polaków w Rychnowach”, mówił Zdzisław. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67585) Najpewniej chodziło o tego samego człowieka. W latach siedemdziesiątych śledczy szukali świadków przez gazetę. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70626) [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71967)
+
+### Luty 1945
+
+26 lutego 1945 roku wieś zajęły wojska radzieckiej 19. Armii. [71](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html)
+
+## Od 1945 · Łucznicy, plastycy i trzynastka
+
+### 104 rodziny
+
+We wrześniu 1947 roku mieszkało w Rychnowach 85 rodzin polskich i 19 ukraińskich. [50](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Ukraińców przywieziono tu w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja).
+
+W 1954 roku wieś została siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada) razem z Nieżywięciem i Brzeźnem. Rada miała dziewięcioro członków, w tym dwie kobiety, Bronisławę Augustowską i Helenę Narloch. [51](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) [52](https://polona.pl/preview/1363b9ec-9153-4de0-8f89-fa3520c33772) Gromada przetrwała siedem lat. [54](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) Spółdzielnię rolniczą „Dobrobyt” rozwiązano już w 1957 roku. [53](https://polona.pl/preview/13afa7f4-2bfd-49b6-8931-ac99204d8ee6)
+
+Był tu też zespół [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). Jesienią 1954 roku jego trzej traktorzyści, Józef Januszewski, Jan Fedorowicz i Jan Borowiak, prowadzili we współzawodnictwie w całym województwie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70071)
+
+### Rodzina z łukami
+
+We wrześniu 1965 roku odbyły się pierwsze mistrzostwa powiatu w łucznictwie. Wśród seniorów wygrał Zygmunt Żmuda z Rychnów. Wśród seniorek jego żona Helena. Wśród juniorów ich syn Zdzisław. Drużynowo też wygrały Rychnowy. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65981)
+
+Dwa lata później klub „Orzeł” Rychnowy pojechał na mistrzostwa Polski juniorów do Krakowa. Trzej chłopcy, Kroplewski, Kuczyński i Żmuda, wrócili ze srebrnym medalem drużynowym. Lepszy był tylko Marymont Warszawa. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66756) W 1968 roku Kroplewski w jednych zawodach pobił pięć rekordów okręgu. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68711)
+
+### Pokój, kuchnia i komórka
+
+Około 1965 roku do Rychnów przyjechało młode małżeństwo plastyków po studiach w Toruniu. Musieli odpracować stypendium. Dostali pokój z kuchnią i komórkę, a z komórki dało się zrobić pracownię. Ona uczyła we wsi, on, Henryk Fajlhauer, dojeżdżał do liceum w Człuchowie. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69873)
+
+„Sądziłem, że będzie tu duże zapotrzebowanie na plastykę. Nie sprawdziło się”, powiedział po czterech latach. Mieszkał już wtedy w Człuchowie. Dziennikarka znalazła jego adres w katalogu międzynarodowego biennale ekslibrisów, wśród nagrodzonych. W Człuchowie nikt się nim przed nią nie pochwalił. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69873)
+
+### Znowu parafia
+
+W styczniu 1968 roku wieś miała już automatyczną centralę telefoniczną. Od 14 stycznia dzwoniło się do niej przez nowy numer, 66. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68046) W 1973 roku, po ponad 350 latach, Rychnowy znów miały własną parafię. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470) W 1980 roku kościół powiększono. [71](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html)
+
+### Ojciec i dwaj synowie
+
+1 czerwca 1969 roku były wybory. O 6.20 rano głos oddało w Rychnowach już 22 procent uprawnionych i trafiło to do gazety. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69875) W 1973 roku ojciec i dwaj synowie Turzyńscy łączyli siły na dwóch gospodarstwach. W jednym mieli dziesięć krów, w drugim planowali nowoczesną fermę. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73404)
+
+### 650 lat
+
+Latem 2001 roku wieś świętowała rocznicę dokumentu Henryka. Rycerze z czarnymi krzyżami występowali tylko na scenie. Na placu walczyli karatecy. „Po dzisiejszym dniu ludzie będą mówili, że Człuchów leży koło Rychnów”, zażartował burmistrz Człuchowa. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67598)
+
+### Bomba w drodze
+
+W 2004 roku saperzy wyjęli z drogi niemiecką bombę lotniczą. Rolnicy z okolic Brzeźna i Rychnów jeździli po niej kilkadziesiąt lat. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
+
+### Miało być jeden raz
+
+W 1997 roku grupa mieszkańców chciała zaśpiewać proboszczowi, który od dwudziestu lat był księdzem. Jeden raz, w prezencie. Zaśpiewali jednak znowu. Na jednym z pierwszych występów ksiądz ich policzył i powiedział: „szczęśliwa trzynastka”. Tak już zostało. Po dziesięciu latach zespół miał za sobą 94 występy. Śpiewały prawie same kobiety. Jedyny mężczyzna grał na gitarze. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
+
+### Zamek widać ze wsi
+
+Zimą 2007 roku kilkudziesięcioro dzieci zagrało w szkole człuchowskie legendy: o szewczyku i starościance, o dzwonach w jeziorze i o złotej kolebce. Sam zamek znają dobrze. Przy ładnej pogodzie widać go z Rychnów. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82038)
+
+### Ojciec na rowerze
+
+Helena Żmuda z Rychnów, ta sama, najpewniej, która wygrała zawody w 1965 roku, przez kilkadziesiąt lat szukała ojca. Tomasz Witczak był komendantem posterunku policji w Chojnicach. W 1938 roku na dworcu stanął tam pociąg z Żydami, których wyrzucili Niemcy. Polska nie chciała ich wpuścić. Witczak brał z domu chleb i im nosił. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82495) Ostatni raz widziała go 3 września 1939 roku, u wuja w Tupadłach koło Inowrocławia. Przyjechał rowerem z Chojnic i przywiózł rodzinie pensję. „Zdejmij mundur, przebierz się i uciekaj”, namawiał go wuj. Odpowiedział, że to niemożliwe. Wiózł jeszcze pieniądze dla swoich policjantów. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82495)
+
+W 1990 roku Czerwony Krzyż napisał, że był jeńcem w Ostaszkowie i najpewniej zginął. Pewność przyszła dopiero na początku 2008 roku. Rosjanie go zamordowali. Leży w Miednoje. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82495)
+
+### Wieś dziś
+
+W Niedzielę Palmową uczniowie niosą palmy ze szkoły pod krzyż na rozstaju dróg. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82499) W 2006 roku trzecia klasa gimnazjum zrobiła palmę długą na około siedem metrów. Czterech chłopców niosło ją poziomo, żeby wiatr jej nie połamał. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81578)
+
+W spisie z 2021 roku wieś miała 872 mieszkańców, więcej niż w każdym z dawnych niemieckich spisów, które znamy. [73](https://www.polskawliczbach.pl/wies_Rychnowy_pomorskie)
+
+![Styczeń w Rychnowach](assets/droga2021.webp)
+
+Droga między polami i samotne drzewo. Zdjęcie: PiotrPiotrPl, CC BY-SA 4.0, Wikimedia Commons. [80](https://commons.wikimedia.org/wiki/File:A_r_janv_2_2021.jpg)
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**11 IV 1351** — Sołtys Henryk dostaje dokument obiecany przez zmarłego komtura. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**13 I 1379** — Claws dostaje młyn i drewno na naprawy. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**1565** — Gburzy wożą zimą zboże starosty do Gdańska. [71](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html)
+
+**1570** — Zaraza: na 79 łanów podatek płacą 22. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n238/mode/1up)
+
+**1617** — Rychnowy, Kiełpin i Polnica stają się jedną parafią. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327)
+
+**1653** — Nabożeństwo co czwartą niedzielę. [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78)
+
+**1664** — Z osiemnastu gburów został jeden. [6](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+**1669** — Brat Ceparius umiera za sołtysa Benedikta. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1714** — Umiera Bartłomiej Benedikt. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1719** — Puste gospodarstwa dostają niemieccy osadnicy. [9](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=169)
+
+**1785** — Gospodarze stawiają szkołę. [71](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html)
+
+**1789** — 28 domów z kominami i katolicki kościół. [10](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=333)
+
+**1 II 1823** — Sołtys Stephanni wystawia gospodarstwo na sprzedaż. [13](https://www.digitale-sammlungen.de/de/view/bsb10795734?page=156)
+
+**1826** — Przy budowie szosy staje czarny krzyż. [14](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=572)
+
+**1833** — Płoną domy pięciu gospodarzy i dom gminny. [15](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=195)
+
+**1841** — Cała wieś chce zbudować wiatrak. [16](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=748)
+
+**1 V 1844** — Carl Viereck ucieka z końmi sołtysa. [17](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=375)
+
+**X 1848** — Cholera: dwie osoby chore, obie umierają. [19](https://archive.org/details/pbc.gda.pl.Nr_046_74993)
+
+**1856** — Myto na szosie pobiera były żandarm Kühn. [20](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=380)
+
+**X i XI 1870** — Johann i Franz Rahmelowie umierają na tyfus. [22](https://www.digitale-sammlungen.de/de/view/bsb11466144?page=481)
+
+**1 XII 1871** — Spis: 585 osób i 75 domów. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
+
+**1878** — Skarga na drogę do urny w Ględowie okazuje się pomyłką. [24](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=976)
+
+**12 I 1885** — Pociąg wypada z szyn w śnieżycy. [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790)
+
+**8 VI 1885** — Piorun zabija parobka, dwa konie i źrebię. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331463/page/n1/mode/1up)
+
+**27 IX 1895** — Płonie drewniany kościół. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470)
+
+**2 XII 1895** — W Piekle mieszkają 32 osoby. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
+
+**16 X 1897** — Kłótnia na polu Franza Warnkego. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.247.14042943/page/n1/mode/1up)
+
+**XII 1898** — Gospodarstwo Marii Rahmel idzie na licytację. [30](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr301/page/n1/mode/1up)
+
+**1899** — Ewangelicy przechodzą do parafii w Człuchowie. [35](https://archive.org/details/pbc.gda.pl.Nr_043_73002)
+
+**1902** — Kończy się budowa nowego kościoła. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470)
+
+**VII 1918** — Arthur Rahmel na liście zabitych. [40](https://doi.org/10.5281/zenodo.18330751)
+
+**1927** — Wspólna szkoła ma 69 dzieci. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
+
+**IV 1932** — Mecz z Chojniczanką, 3:2 dla Chojnic. [44](https://polona.pl/preview/58c3367f-f10a-4da1-b791-cfd4aec779ea)
+
+**1941** — Zdzisław z Żyrardowa trafia do pracy przymusowej. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67585)
+
+**26 II 1945** — Wieś zajmuje radziecka 19. Armia. [71](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html)
+
+**14 IX 1947** — 85 rodzin polskich i 19 ukraińskich. [50](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+**5 XII 1954** — Wybór dziewięciorga radnych gromady. [52](https://polona.pl/preview/1363b9ec-9153-4de0-8f89-fa3520c33772)
+
+**1957** — Rozwiązanie spółdzielni „Dobrobyt”. [53](https://polona.pl/preview/13afa7f4-2bfd-49b6-8931-ac99204d8ee6)
+
+**IX 1965** — Rychnowy wygrywają mistrzostwa powiatu w łucznictwie. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65981)
+
+**IX 1967** — „Orzeł” wicemistrzem Polski juniorów. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66756)
+
+**14 I 1968** — Automatyczna centrala we wsi dostaje nowy numer, 66. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68046)
+
+**1 VI 1969** — O 6.20 rano głosowało już 22 procent. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69875)
+
+**1970** — W Rychnowach nie ma ziemi pierwszej ani drugiej klasy. [62](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
+
+**1973** — Rychnowy znów są parafią. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470)
+
+**VII 2001** — Gazeta opisuje obchody 650-lecia wsi. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67598)
+
+**V 2004** — Saperzy wyjmują bombę z drogi, którą jeździli rolnicy. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
+
+**IV 2006** — Siedmiometrowa palma idzie pod krzyż. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81578)
+
+**II 2007** — Dzieci grają legendy o zamku. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82038)
+
+**V 2007** — „Szczęśliwa trzynastka” śpiewa już dziesięć lat. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
+
+**II 2008** — Helena Żmuda opowiada o ojcu. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82495)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Rychnowach?
+
+*Cała wieś z osadami na polach*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1823 | 242 | Rok wydania spisu miejscowości. [12](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=151) |
+| 1847 | 281 | 42 domy. Rok wydania leksykonu, dane są starsze. [18](https://www.digitale-sammlungen.de/de/view/bsb11416183?page=506) |
+| przed 1867 | 533 | 66 domów. 258 ewangelików, 275 katolików. Druk z 1868 roku. [21](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) |
+| 1867 | 535 | Spis powszechny. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1871 | 585 | 75 domów. 266 ewangelików, 319 katolików. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1880 | 672 | Za leksykonem z 1883 roku. [25](https://www.digitale-sammlungen.de/de/view/bsb11609055?page=412) |
+| 1885 | 692 | 87 domów. 347 ewangelików, 345 katolików. [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
+| 1895 | 711 | 359 ewangelików, 348 katolików, 4 Żydów. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
+| 1905 | 668 | 297 ewangelików, 371 katolików. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
+| 1910 | 689 | W tym 41 osób, które podały język polski. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
+| 1925 | 660 | 102 domy. 270 ewangelików, 390 katolików. [41](http://web.archive.org/web/2016/http://gemeinde.richnau.kreis-schlochau.de/) |
+| 1939 | 673 | 159 gospodarstw domowych. Rok jest naszym wnioskiem. [46](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) |
+| 2021 | 872 | Spis powszechny. [73](https://www.polskawliczbach.pl/wies_Rychnowy_pomorskie) |
+
+### Imiona i nazwiska
+
+**Henryk** — sołtys, 1351 rok
+
+**Ludolf Hake** — komtur, który spełnił obietnicę poprzednika
+
+**Johannes von Barkenfelde** — komtur, umarł przed wystawieniem dokumentu
+
+**Claws** — młynarz, 1379 rok
+
+**Dawid Prich i Marcin Bawenty** — dzierżawcy ziemi plebana, 1695 rok
+
+**Bartłomiej Benedikt** — właściciel sołectwa, podstarości człuchowski, zmarł w 1714 roku
+
+**Joannes Ceparius** — brat zakonny, jezuita z Chojnic, zmarł w 1669 roku
+
+**Jan Semran** — karczmarz, 1721 rok
+
+**Golnik i Zillmann** — krawiec i Saksończyk, dwaj kandydaci na nauczyciela
+
+**Stephanni** — sołtys, 1823 rok
+
+**Johann Rok, Franz Rahmel, Andreas Buchholz i Johann Warnke** — pogorzelcy, 1833 rok
+
+**Rahmel** — sołtys okradziony w 1844 roku
+
+**Carl Viereck** — parobek z Przechlewa, lat 22, uciekł z końmi
+
+**Kühn** — emerytowany żandarm, poborca myta, 1856 rok
+
+**Johann i Franz Rahmelowie** — grenadierzy, zmarli na tyfus w 1870 roku
+
+**Lawrenz** — gospodarz z osady za wsią, 1885 rok
+
+**Franz Warnke i Mausolf** — gospodarz i dawny robotnik, 1897 rok
+
+**Maria Rahmel i Koehn** — dawna i nowy właściciel 153 hektarów, 1898 rok
+
+**Arthur Rahmel** — ranny, potem zabity, 1918 rok
+
+**Aleksander Szczepański** — robotnik przymusowy z Żyrardowa, powieszony w 1941 albo 1942 roku
+
+**Bronisława Augustowska i Helena Narloch** — radne gromady, 1954 rok
+
+**Zygmunt i Helena Żmudowie** — łucznicy, mistrzowie powiatu z 1965 roku
+
+**Kroplewski, Kuczyński i Żmuda** — drużyna „Orła”, wicemistrzowie Polski juniorów z 1967 roku
+
+**Henryk Fajlhauer** — grafik, nauczyciel, mieszkał we wsi około 1965 roku
+
+**Tomasz Witczak** — komendant posterunku policji w Chojnicach, zamordowany w 1940 roku
+
+### Gdzie szukać śladów rodziny?
+
+Wsi o nazwie Richnau było więcej, na przykład koło Torunia. Szukaj zawsze zestawu *Richnau, Kreis Schlochau*. W dawnych papierach są też Rychenow, Richenow, Richanaw, Rychnowo i Rychny. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n238/mode/1up) [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78) [39](https://www.digitale-sammlungen.de/de/view/bsb00124666?page=61)
+
+Urząd stanu cywilnego był w Ględowie, po niemiecku Lichtenhagen. Ewangelicy i katolicy należeli do parafii w Człuchowie. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Ewangelików sprzed 1899 roku szukaj w księgach z Chojnic. [21](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) [35](https://archive.org/details/pbc.gda.pl.Nr_043_73002)
+
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [81](https://adamzorib.github.io/czarne/przodkowie.html)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Zdjęcie czarnego krzyża przy szosie i dawnego drewnianego kościoła. Zdjęcie drużyny z meczu w 1932 roku. Medale i dyplomy łuczników „Orła”. Pierwsze nagrania „Szczęśliwej trzynastki”. I nazwisko człowieka, którego zabił piorun w 1885 roku.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek z Rychnowami. Możesz przełączać polskie i niemieckie podpisy.
+
+### Rychnowy (Richnau)
+
+Wieś leży tuż pod szosą numer 1. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+### Helle, czyli Piekło (Helle)
+
+Najpewniej „In der Hölle” ze spisów. W 1895 roku dwa domy i 32 osoby. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
+
+### Krzyżowa Góra (Kreuz-Berg)
+
+Najpewniej dawna Diabelska Góra z czarnym krzyżem. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [14](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=572)
+
+### Człuchów (Schlochau)
+
+Tu siedział komtur, tu pracował Benedikt, tu szły pociągi z Chojnic. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Jezioro Rychnowskie (Amts-See)
+
+Duże jezioro między miastem a wsią. Na niemieckiej mapie Jezioro Urzędowe. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [79](https://pl.wikipedia.org/wiki/Jezioro_Rychnowskie)
+
+### Ględowo (Lichtenhagen)
+
+Tu w 1876 roku głosowali wyborcy z Rychnów. [24](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=976) W 1910 roku był tu urząd stanu cywilnego. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+
+### Tory (Bahn Konitz–Schlochau)
+
+Na tej linii, między Brzeźnem a Rychnowami, pociąg wypadł w 1885 roku z szyn. Dokładnego miejsca nie znamy. [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790)
+
+### Brzeźno (Deutsch Briesen)
+
+W 1898 roku głosowano tutaj. [34](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23) W 2004 roku z drogi w tej okolicy saperzy wyjęli bombę. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
+
+**Kroniki okolicy** [Dębnica](https://adamzorib.github.io/debnica/) · [Polnica](https://adamzorib.github.io/polnica/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Słupia](https://adamzorib.github.io/slupia/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+
+## Spacer po Rychnowach z mapy
+
+Mapa z 1935 roku. Zaczynamy przy szosie na wschód od wsi, przechodzimy przez całą wieś i kończymy na drodze do Ględowa.
+
+### Krzyżowa Góra (Kreuz-Berg)
+
+177 metrów nad poziomem morza. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) Przy budowie szosy w 1826 roku stanął tu najpewniej czarny krzyż. [14](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=572)
+
+### Szosa numer 1 (Reichsstraße 1)
+
+Droga z Berlina do Królewca. W 1856 roku płaciło się tu myto. [20](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=380)
+
+### Rozstaj w środku wsi (Dorfmitte)
+
+Tu wieś dzieli się na dwa ramiona. Na zachód od rozstaju mapa pokazuje mały staw. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+### Kościół i cmentarz (Kirche und Friedhof)
+
+Kościół z lat 1901–1902. Poprzedni spłonął w 1895 roku. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470) Na mapie cmentarz to dwa pola z krzyżykami. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+### Jezioro przy domach (See am Dorf)
+
+Może to jezioro „częścią we wsi, częścią za wsią”, które w 1351 roku dostał kościół. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Jezioro Sołtysie (Schulzen See)
+
+Może to Slochow, małe jezioro sołtysa Henryka. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Nazwa została na mapie. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+### Droga do Ględowa (Weg nach Lichtenhagen)
+
+W tę stronę szli wyborcy. [24](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=976) Gdzieś na tych polach wieś chciała w 1841 roku postawić wiatrak. [16](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=748)
+
+## Richnau im Kreis Schlochau
+
+Rychnowy, bis 1945 Richnau, liegt fünf Kilometer östlich von Schlochau an der alten Reichsstraße 1. Am 11. April 1351 stellte der Komtur Ludolf Hake die Handfeste aus, die sein verstorbener Vorgänger Johannes von Barkenfelde versprochen hatte. Das Dorf bekam 79 Hufen. Wegen des leichten Bodens verkaufte der Komtur den Bewohnern 16 Hufen dazu, gegen höheren Zins. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+1570 waren 16 Hufen durch die Pest verödet, 37 weitere lagen leer. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n238/mode/1up) 1664 war von achtzehn Bauern einer übrig. [6](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) 1826 errichtete man beim Bau der Chaussee auf dem Teufelsberg ein hohes schwarzes Kreuz. [14](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=572) Am 12. Januar 1885 entgleiste bei Richnau im Schneesturm der Zug von Konitz nach Schlochau. Verletzt wurde niemand. [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790) Die heutige Kirche stammt aus den Jahren 1901 und 1902. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470)
+
+Einwohner: 585 im Jahr 1871, 692 im Jahr 1885, 711 im Jahr 1895, 689 im Jahr 1910, 660 im Jahr 1925. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [41](http://web.archive.org/web/2016/http://gemeinde.richnau.kreis-schlochau.de/)
+
+Zur Familienforschung: Standesamt Lichtenhagen, evangelische und katholische Pfarrei Schlochau. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Bis 1899 gehörten die Evangelischen zur Pfarrei Konitz. [35](https://archive.org/details/pbc.gda.pl.Nr_043_73002)
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 33](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
+   S. 47–49 (obrazy 69–71): przywilej komtura Ludolfa Hakego dla sołtysa Henryka, Człuchów, 11 IV 1351; 79 łanów, lekka ziemia, dwa jeziora. — Odczyt ze skanu · XII 2026
+
+2. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 125](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 137–138 (obrazy 159–160): komtur Cunrod von Walrode nadaje wiatrak młynarzowi Clawsowi, 13 I 1379. — Odczyt ze skanu · XII 2026
+
+3. [K. Kasiske, Die Ordenskomturei Schlochau, [1938]](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
+   S. 49 (obraz 55): rycina „Der Kreuzberg bei Richnau” i opis mogiły; s. 21 (tekst maszynowy, archive.org): domysł o wspólnym założeniu wsi pod Chojnicami. — Odczyt ze skanu · XII 2026
+
+4. [A. Baranowski, Źródła dziejowe XXIII: Prusy Królewskie, rejestr poborowy 1570](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n238/mode/1up) · ŁAC  
+   S. 219 (n238): „Richanaw villa”: kościół, 79 łanów, 16 wymarłych od zarazy, 37 pustych. — Odczyt ze skanu · XII 2026
+
+5. [Zeitschrift des Westpreußischen Geschichtsvereins, z. 74, 1938](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) · DE  
+   S. 155–156: w 1617 r. parafie Richnau, Woltersdorf i Pollnitz połączone (za wizytacjami, Fontes TNT 11–15); Richnau w starostwie w 1565 r. — Tekst rozpoznany maszynowo · XII 2026
+
+6. [J. Paczkowski, Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+   S. 156 (obraz 174): „Wieś Rychnowy”: jeden gbur z osiemnastu, sołtys Bartłomiej Benedikt, świeżo przybyły kowal. — Odczyt ze skanu · XII 2026
+
+7. [P. Panske, Documenta Capitaneatus Slochoviensis, 1935, nr 110](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
+   S. 129 (obraz 151, z obrazu) i s. 130 (z obrazu): przypis o sołtysie z Rychnów, podstarościm Bartłomieju Benedikcie, i o bracie Janie Cepariusie. — Odczyt ze skanu · XII 2026
+
+8. [Słownik geograficzny Królestwa Polskiego, t. X, Warszawa 1889, hasło Rychnowy](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78) · PL  
+   S. 73–74 (obrazy 77–78), ks. Fr(ydrychowicz): wizytacje z 1653 i 1695 r., dawne nazwy, kościół drewniany św. Krzyża, przysiółki, 133 dzieci w szkole. — Odczyt ze skanu · XII 2026
+
+9. [W. Maas, zestawienie wiadomości o wsiach dawnych Prus Zachodnich, maszynopis powojenny](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=169) · DE  
+   S. 161, nr 2005: „Richnau, Kr. Schlochau”: sołtysi Splett i Rennwanz, puste gospodarstwa w 1719 r., za Blankem. — Odczyt ze skanu · XII 2026
+
+10. [J. F. Goldbeck, Vollständige Topographie des Königreichs Preussen, cz. 2, 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=333) · DE  
+   S. 185: „Richnow oder Richnau, Königl. Dorf nebst einer kathol. Kirche, Filia von Schlochau”, 28 dymów. Obraz oglądany na kopii w archive.org. — Odczyt ze skanu · XII 2026
+
+11. [Mapa Schroettera, arkusz XIV Schlochau, 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
+   Richnau przy drodze pocztowej ze Schlochau do Conitz, na wschód od jeziora zamkowego. — Odczyt ze skanu · XII 2026
+
+12. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des Preussischen Staats, t. 4, 1823](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=151) · DE  
+   Nr 1525: wieś, 242 dusze, kościół filialny Schlochau. — Odczyt ze skanu · XII 2026
+
+13. [Oeffentlicher Anzeiger, dodatek do dziennika rejencji koszalińskiej, 1823](https://www.digitale-sammlungen.de/de/view/bsb10795734?page=156) · DE  
+   S. 2: sołtys Stephanni sprzedaje dobra sołeckie w Richnau, 1 II 1823. — Odczyt ze skanu · XII 2026
+
+14. [Preußische Provinzial-Blätter, t. 4, 1830](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=572) · DE  
+   S. 460: podanie o Teufelsbergu przy szosie koło Richnau i czarny krzyż z 1826 r. — Odczyt ze skanu · XII 2026
+
+15. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1834](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=195) · DE  
+   S. 93, wykaz szkód ogniowych za 1833 r.: pięciu gospodarzy i dom gminny w Richnau. — Odczyt ze skanu · XII 2026
+
+16. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1841](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=748) · DE  
+   S. 366 dodatku, nr 13: wieś Richnau chce postawić wiatrak kozłowy, 29 III 1841. — Odczyt ze skanu · XII 2026
+
+17. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1844](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=375) · DE  
+   S. 183: list gończy za Carlem Viereckiem, który ukradł konie sołtysowi Rahmelowi z Richnau, 6 V 1844. — Odczyt ze skanu · XII 2026
+
+18. [Topographisch-statistisch-historisches Lexikon von Deutschland, 1847](https://www.digitale-sammlungen.de/de/view/bsb11416183?page=506) · DE  
+   Richnau: wieś z kościołem filialnym, 42 domy, 281 mieszkańców. — Odczyt ze skanu · XII 2026
+
+19. [Amtsblatt der Königlichen Regierung zu Marienwerder, nr 46, 1848](https://archive.org/details/pbc.gda.pl.Nr_046_74993) · DE  
+   Wykaz chorych na cholerę: Richnau od 24 X, dwie osoby chore, obie zmarły. — Tekst rozpoznany maszynowo · XII 2026
+
+20. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1856](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=380) · DE  
+   Emerytowany żandarm Kühn dostaje pobór myta na szosie w Richnau. — Odczyt ze skanu · XII 2026
+
+21. [H. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) · DE  
+   S. 142–143 (n227–n228), nr 262: 8656 mórg, 185 budynków, 66 domów, 533 mieszkańców, szkoła na miejscu. — Odczyt ze skanu · XII 2026
+
+22. [Historia Pułku Grenadierów Gwardii Cesarza Aleksandra nr 1, dodatek: straty w wojnie 1870/71, 1889](https://www.digitale-sammlungen.de/de/view/bsb11466144?page=481) · DE  
+   S. 441, nr 36–37: grenadierzy Johann Rahmel I i Franz Rahmel II z Richnau zmarli na tyfus 3 X i 15 XI 1870. — Odczyt ze skanu · XII 2026
+
+23. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
+   S. 486–487 (obrazy 500–501), nr 75: 75 domów, 585 mieszkańców, wyznania, umiejętność czytania. — Odczyt ze skanu · XII 2026
+
+24. [Verhandlungen des Hauses der Abgeordneten, druki sejmu pruskiego, 1878](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=976) · DE  
+   S. 12: zarzut, że wyborcy z Richnau idą przez obcy okręg do lokalu w Lichtenhagen; s. 17: landrat odpowiada, że to pomyłka; s. 19: komisja przyznaje mu rację. — Odczyt ze skanu · XII 2026
+
+25. [Geographisches Lexikon des Deutschen Reichs, 1883](https://www.digitale-sammlungen.de/de/view/bsb11609055?page=412) · DE  
+   Richnau: 672 mieszkańców (spis z 1880 r.). — Tekst rozpoznany maszynowo · XII 2026
+
+26. [Thorner Presse, nr 12, 15 I 1885](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790) · DE  
+   Człuchów, 12 I: pociąg mieszany z Chojnic do Szczecinka wykolejony w śnieżycy „unweit des Dorfes Richnau”, za „Danziger Zeitung”. — Odczyt ze skanu · XII 2026
+
+27. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
+   S. 160–161 (obrazy 174–175), nr 68: 2206 ha, 87 domów, 692 mieszkańców; Am Kreuzberge, Bei der Mühle, Im Walde, In der Hölle. — Odczyt ze skanu · XII 2026
+
+28. [Thorner Zeitung, nr 135, 13 czerwca 1885](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331463/page/n1/mode/1up) · DE  
+   S. 2 skanu, notatka „Schlochau, 9. Juni”: burza z 8 czerwca, piorun zabija parobka gospodarza Lawrenza, dwa konie i źrebię na polu koło Rychnów. — Odczyt ze skanu · XII 2026
+
+29. [Altpreussische Zeitung, Elbing, nr 247, 21 października 1897](https://archive.org/details/dlibra.bibliotekaelblaska.pl.247.14042943/page/n1/mode/1up) · DE  
+   Notatka „Schlochau, 18. Okt.”: gospodarz Franz Warnke z Rychnów zraniony nożem na polu brukwi. Strony skanu nie ustalono. — Tekst rozpoznany maszynowo · XII 2026
+
+30. [Danziger Neueste Nachrichten, nr 301, 24 grudnia 1898](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr301/page/n1/mode/1up) · DE  
+   Notatka „Schlochau, 23. December”: licytacja gospodarstwa Pawlowskiego za 44 500 marek. Strony skanu nie ustalono. — Tekst rozpoznany maszynowo · XII 2026
+
+31. [Der Gesellige, nr 255, 30 października 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_255_259316/page/n1/mode/1up) · DE  
+   Ogłoszenie sądowe: gospodarstwo Marii Rahmel, żony Franza Pawlowskiego, 152,92 ha, termin licytacji 21 XII 1898. Strony skanu nie ustalono. — Tekst rozpoznany maszynowo · XII 2026
+
+32. [Amtsblatt der Königlichen Regierung zu Marienwerder, nr 15, 1895](https://archive.org/details/pbc.gda.pl.Nr_015_76221) · DE  
+   Wywłaszczenie pasów ziemi w Richnau pod osłony od śniegu przy linii kolejowej Ruhnow–Chojnice; terminy na miejscu 22 IV. — Tekst rozpoznany maszynowo · XII 2026
+
+33. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
+   S. 158–159 (obrazy 174–175), nr 68: 711 mieszkańców, czterech Żydów, zamieszkany młyn; liczby dla czterech przysiółków. — Odczyt ze skanu · XII 2026
+
+34. [Stenographische Berichte pruskiej Izby Deputowanych, załączniki, protest wyborczy, 1899](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23) · DE  
+   Richnau (711 osób) i Niesewanz (535) przydzielone do małej wsi Briesen (317). — Odczyt ze skanu · XII 2026
+
+35. [Amtsblatt der Königlichen Regierung zu Marienwerder, nr 43, 25 X 1899](https://archive.org/details/pbc.gda.pl.Nr_043_73002) · DE  
+   S. 371: dokument o przeniesieniu ewangelików z Richnau z parafii Konitz do Schlochau. — Tekst rozpoznany maszynowo · XII 2026
+
+36. [Der Gesellige, nr 287, 7 XII 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_287_259531) · DE  
+   Notatka o przeniesieniu ewangelików z Richnau: do Człuchowa 5 km, do Chojnic prawie dwa razy dalej. — Tekst rozpoznany maszynowo · XII 2026
+
+37. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) · DE  
+   S. 114–115, nr 71: 668 mieszkańców, język, wyznania; Johannisthal. — Odczyt ze skanu · XII 2026
+
+38. [Gemeindelexikon, Regierungsbezirk Marienwerder, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) · DE  
+   S. 54–55, nr 71: 689 mieszkańców, język i wyznania. — Odczyt ze skanu · XII 2026
+
+39. [W. Kętrzyński, Nazwy miejscowe polskie Prus Zachodnich, Wschodnich i Pomorza, 1879](https://www.digitale-sammlungen.de/de/view/bsb00124666?page=61) · PL  
+   „Richnau – Rychnowy (al. Rychny)”. — Tekst rozpoznany maszynowo · XII 2026
+
+40. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   95 wpisów z miejscem urodzenia Richnau, Schlochau; około 77 osób, 15 zabitych. Druku list nie oglądano. — Opracowanie wtórne · odczyt XII 2026
+
+41. [G. Stüebs, Die Gemeinde Richnau im ehemaligen Kreis Schlochau (kopia z 21 X 2016)](http://web.archive.org/web/2016/http://gemeinde.richnau.kreis-schlochau.de/) · DE  
+   Spis z 16 VI 1925: 660 mieszkańców, 102 domy, 142 gospodarstwa domowe, wyznania; trzy miejscowości. — Opracowanie wtórne · odczyt XII 2026
+
+42. [Wykaz szkół ludowych w Prusach, stan na 1 V 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up) · DE  
+   S. 76, nr 333: szkoła symultanna, dwie klasy, 69 dzieci, dwoje nauczycieli różnych wyznań. — Odczyt ze skanu · XII 2026
+
+43. [Heimat- und Kreiskalender für den Kreis Schlochau 1928](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/) · DE  
+   Obraz 161 (s. 128): inspekcja celna w Richnau i kuratus Witt; obraz 166: 660 mieszkańców, wójt Klewin, naczelnik okręgu Stegemann z Richnau; obraz 181: „Richnau Gem. mit Helle und Wiesenfelde”. — Odczyt ze skanu · XII 2026
+
+44. [Dzień Dobry, nr 97, 8 IV 1932](https://polona.pl/preview/58c3367f-f10a-4da1-b791-cfd4aec779ea) · PL  
+   S. 3 (obraz 2): Chojniczanka – Schlochau-Richnau 3:2 na stadionie miejskim w Chojnicach. — Odczyt ze skanu · XII 2026
+
+45. [Topographische Karte 1:25 000, arkusz 2370 Schlochau, zdjęcie 1921, wydanie z 1935 r.](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) · MAPA  
+   Richnau przy szosie nr 1, Kreuz-Berg 177,1 m, Schulzen See, Wiesenfelde. — Odczyt ze skanu · XII 2026
+
+46. [M. Vollack, H. Lemke, Der Kreis Schlochau, Kilonia 1976, opis gmin na stronie ziomkostwa](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) · DE  
+   Hasło Richnau: układ wsi, 20 wybudowań, wielkość gospodarstw, Kreuzberg, 673 mieszkańców w 159 gospodarstwach domowych. — Opracowanie wtórne · odczyt XII 2026
+
+47. [Dziennik Bałtycki – Dziennik Człuchowski, 4 V 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67585) · PL  
+   Wspomnienie robotnika przymusowego z Żyrardowa, od 1941 r. w Rychnowach. — Tekst rozpoznany maszynowo · XII 2026
+
+48. [Głos Słupski, nr 228, 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71967) · PL  
+   Komunikat OKBZH: Aleksander Szczepański z Żyrardowa powieszony w Rychnowach latem 1941 lub 1942 r. — Tekst rozpoznany maszynowo · XII 2026
+
+49. [Głos Słupski, nr 288, 16 X 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70626) · PL  
+   Komunikat OKBZH: publiczne egzekucje robotników przymusowych, wśród miejsc Rychnowy. — Tekst rozpoznany maszynowo · XII 2026
+
+50. [R. Drozd, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+   S. 237 (obraz 241), tabela 1: 14 IX 1947 w Rychnowach 85 rodzin polskich i 19 ukraińskich, 18,3 procent. — Odczyt ze skanu · XII 2026
+
+51. [Dziennik Urzędowy WRN w Koszalinie, nr 17, 27 XI 1954](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) · PL  
+   S. 97 (obraz 3): gromada Rychnowy z obszarów Rychnów, Nieżywięcia i Brzeźna. — Odczyt ze skanu · XII 2026
+
+52. [Dziennik Urzędowy WRN w Koszalinie, nr 1, 5 I 1955](https://polona.pl/preview/1363b9ec-9153-4de0-8f89-fa3520c33772) · PL  
+   S. 20 (obraz 20): dziewięcioro radnych gromady Rychnowy wybranych 5 XII 1954. — Odczyt ze skanu · XII 2026
+
+53. [Dziennik Urzędowy WRN w Koszalinie, nr 3, 9 IV 1957](https://polona.pl/preview/13afa7f4-2bfd-49b6-8931-ac99204d8ee6) · PL  
+   Obraz 2, poz. 11: rozwiązanie rolniczej spółdzielni „Dobrobyt” w Rychnowach. — Odczyt ze skanu · XII 2026
+
+54. [Dziennik Urzędowy WRN w Koszalinie, nr 14, 16 XII 1961](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) · PL  
+   Zniesienie gromady Rychnowy i włączenie do gromady Człuchów. — Tekst rozpoznany maszynowo · XII 2026
+
+55. [Głos Słupski, nr 227, 22 IX 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65981) · PL  
+   Pierwsze powiatowe mistrzostwa w łucznictwie: wygrywa LZS Rychnowy, a w trzech kategoriach rodzina Żmudów. — Tekst rozpoznany maszynowo · XII 2026
+
+56. [Głos Słupski, nr 227, IX 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66756) · PL  
+   LZS SKS „Orzeł” Rychnowy drużynowym wicemistrzem Polski juniorów w Krakowie. — Tekst rozpoznany maszynowo · XII 2026
+
+57. [Głos Koszaliński, nr 235, 30 IX 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68711) · PL  
+   Drużynowe mistrzostwa w Człuchowie: Kroplewski z Rychnów bije pięć rekordów okręgu, LZS Rychnowy pierwszy. — Tekst rozpoznany maszynowo · XII 2026
+
+58. [Głos Słupski, nr 11, 12 I 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68046) · PL  
+   Od 14 I 1968 nowy numer kierunkowy do automatycznej centrali Rychnowy: 66. — Tekst rozpoznany maszynowo · XII 2026
+
+59. [Głos Słupski, nr 137, 31 V 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69873) · PL  
+   Reportaż o Henryku Fajlhauerze: pokój z kuchnią i komórką w Rychnowach zamiast pracowni. — Tekst rozpoznany maszynowo · XII 2026
+
+60. [Głos Koszaliński, nr 139, 2 VI 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69875) · PL  
+   Wybory 1 VI: w Rychnowach o 6.20 głosowało już 22 procent. — Tekst rozpoznany maszynowo · XII 2026
+
+61. [Głos Koszaliński, nr 263, X 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70071) · PL  
+   Rubryka „15 lat temu”: jesień 1954, traktorzyści z zespołu PGR Rychnowy na czele współzawodnictwa w województwie. — Tekst rozpoznany maszynowo · XII 2026
+
+62. [Rocznik Statystyczny Powiatu Człuchów, r. 1, 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
+   S. 149 (obraz 151): grunty orne Rychnów i Krzyżanek w 1970 r. według klas. — Odczyt ze skanu · XII 2026
+
+63. [Głos Koszaliński, nr 298, 25 X 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73404) · PL  
+   Ojciec i dwaj synowie Turzyńscy zakładają zespół rolniczy: dziesięć krów i plan fermy bydła rzeźnego. — Tekst rozpoznany maszynowo · XII 2026
+
+64. [Dziennik Bałtycki – Dziennik Człuchowski, 6 VII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67598) · PL  
+   650-lecie wsi: rycerze, karatecy, bryczka; ramka historyczna o szkole i krzyżu. — Tekst rozpoznany maszynowo · XII 2026
+
+65. [Dziennik Bałtycki – Dziennik Człuchowski, 28 V 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233) · PL  
+   Po niemieckiej bombie na drodze Brzeźno–Rychnowy jeżdżono latami. — Tekst rozpoznany maszynowo · XII 2026
+
+66. [Dziennik Bałtycki – Dziennik Człuchowski, 2 II 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82038) · PL  
+   Dzieci z Rychnów grają człuchowskie legendy; zamek widać ze wsi. — Tekst rozpoznany maszynowo · XII 2026
+
+67. [Dziennik Bałtycki – Dziennik Człuchowski, 11 V 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052) · PL  
+   Dziesięć lat zespołu „Szczęśliwa trzynastka”: 94 występy. — Tekst rozpoznany maszynowo · XII 2026
+
+68. [Dziennik Człuchowski, 22 II 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82495) · PL  
+   Helena Żmuda z Rychnów o ojcu, przodowniku policji Tomaszu Witczaku. — Tekst rozpoznany maszynowo · XII 2026
+
+69. [Dziennik Człuchowski, 21 III 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82499) · PL  
+   Niedziela Palmowa w Rychnowach: kilkumetrowe palmy pod krzyżem na rozstaju. — Tekst rozpoznany maszynowo · XII 2026
+
+70. [B. Gliwka, Burzliwe losy parafii i świątyni, Dziennik Człuchowski, 23 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470) · PL  
+   Dzieje kościoła: pożar 1895, budowa 1901–1902 za 17 500 marek, wikariat 1924, parafia 1973. — Tekst rozpoznany maszynowo · XII 2026
+
+71. [Rys historyczny – Rychnowy, strona Urzędu Gminy Człuchów](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html) · PL  
+   Szkic dziejów bez przypisów: lustracje 1565 i 1624, szkoła 1785, 1821, 1834, 1928, kościół 1901–1902, wojsko 26 II 1945. — Opracowanie wtórne · odczyt XII 2026
+
+72. [Rychnowy (województwo pomorskie), Wikipedia](https://pl.wikipedia.org/wiki/Rychnowy_(wojew%C3%B3dztwo_pomorskie)) · PL  
+   Dzieje szkoły i karczmy za książką „Dzieje ziemi człuchowskiej” (1975), 862 mieszkańców 31 XII 2025, sołectwo. — Opracowanie wtórne · odczyt XII 2026
+
+73. [Polska w liczbach: Rychnowy](https://www.polskawliczbach.pl/wies_Rychnowy_pomorskie) · PL  
+   Spis 2021: 872 mieszkańców; położenie i odległości. — Opracowanie wtórne · odczyt XII 2026
+
+74. [P. Jahr, zdjęcie kościoła w Rychnowach, Wikimedia Commons, 14 VII 2007](https://commons.wikimedia.org/wiki/File:Rychnowy_church.jpg) · PL  
+   Kościół z 1901–1902 r.; domena publiczna. — Sprawdzono ze źródłem · XII 2026
+
+75. [Dziennik Bałtycki – Dziennik Człuchowski, 14 IV 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81578) · PL  
+   Konkurs palmowy w Rychnowach: palma na około siedem metrów, niesiona poziomo przez czterech gimnazjalistów. — Tekst rozpoznany maszynowo · XII 2026
+
+76. [Konrad von Wallenrode, Wikipedia](https://pl.wikipedia.org/wiki/Konrad_von_Wallenrode) · PL  
+   Komtur człuchowski od 1377 roku, wielki mistrz w latach 1391–1393. — Opracowanie wtórne · odczyt XII 2026
+
+77. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 37](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   Dokument dla Bukowa z 21 IV 1352 roku, obiecany przez zmarłego komtura Günthera Snöze. — Odczyt ze skanu · XII 2026
+
+78. [Topographische Karte 1:25 000, arkusz 2270 Pollnitz, wydanie 1940](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) · MAPA  
+   Gospodarstwo Helle na północny wschód od Rychnów. — Odczyt ze skanu · XII 2026
+
+79. [Jezioro Rychnowskie, Wikipedia](https://pl.wikipedia.org/wiki/Jezioro_Rychnowskie) · PL  
+   Inne nazwy: Jezioro Człuchowskie Wielkie, Jezioro Wielkie Urzędowe. — Opracowanie wtórne · odczyt XII 2026
+
+80. [PiotrPiotrPl, droga w Rychnowach, Wikimedia Commons, 10 I 2021](https://commons.wikimedia.org/wiki/File:A_r_janv_2_2021.jpg) · PL  
+   Zdjęcie na licencji CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
+
+81. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+   Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1351 i 1379 oraz spis z 1664 roku znamy z wydań drukowanych, nie z oryginałów. Dzieje szkoły sprzed 1821 roku, karczmarza Semrana i datę 26 lutego 1945 roku znamy tylko z opracowań. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
