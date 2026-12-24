@@ -66,7 +66,7 @@ Rychnowy w spisie dóbr królewskich. Druk z 1938 roku. [6](https://polona.pl
 
 ### Umrzeć za sołtysa
 
-Sołectwo należało wtedy do szlachcica Bartłomieja Benedikta. Pracował też na zamku w Człuchowie jako podstarości, czyli zastępca [starosty](https://adamzorib.github.io/czarne/slownik.html#starosta). [6](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+W 1664 roku sołectwo należało do szlachcica Bartłomieja Benedikta. Pracował też na zamku w Człuchowie jako podstarości, czyli zastępca [starosty](https://adamzorib.github.io/czarne/slownik.html#starosta). [6](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 W 1669 roku leżał w Człuchowie chory. Odwiedził go przyjaciel, brat Joannes Ceparius od jezuitów z Chojnic. Ofiarował się, że umrze zamiast niego. Wrócił do domu i umarł. Tak zapisali jezuici w swojej kronice, a wiedzieli to od samego Benedikta. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
