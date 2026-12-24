@@ -423,7 +423,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 668 | 297 ewangelików, 371 katolików. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
 | 1910 | 689 | W tym 41 osób, które podały język polski. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
 | 1925 | 660 | 102 domy. 270 ewangelików, 390 katolików. [41](http://web.archive.org/web/2016/http://gemeinde.richnau.kreis-schlochau.de/) |
-| 1939 | 673 | 159 gospodarstw domowych. Rok jest naszym wnioskiem. [46](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) |
+| 1933 | 659 | Spis powszechny. Cała gmina. [81](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 673 | 159 gospodarstw domowych. Inny wykaz podaje 681 osób. [46](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [81](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 2021 | 872 | Spis powszechny. [73](https://www.polskawliczbach.pl/wies_Rychnowy_pomorskie) |
 
 ### Imiona i nazwiska
@@ -484,7 +485,7 @@ Wsi o nazwie Richnau było więcej, na przykład koło Torunia. Szukaj zawsze z
 
 Urząd stanu cywilnego był w Ględowie, po niemiecku Lichtenhagen. Ewangelicy i katolicy należeli do parafii w Człuchowie. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Ewangelików sprzed 1899 roku szukaj w księgach z Chojnic. [21](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) [35](https://archive.org/details/pbc.gda.pl.Nr_043_73002)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [81](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [82](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -526,7 +527,7 @@ Na tej linii, między Brzeźnem a Rychnowami, pociąg wypadł w 1885 roku z 
 
 W 1898 roku głosowano tutaj. [34](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23) W 2004 roku z drogi w tej okolicy saperzy wyjęli bombę. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
 
-**Kroniki okolicy** [Dębnica](https://adamzorib.github.io/debnica/) · [Polnica](https://adamzorib.github.io/polnica/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Słupia](https://adamzorib.github.io/slupia/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Dębnica](https://adamzorib.github.io/debnica/) · [Polnica](https://adamzorib.github.io/polnica/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Słupia](https://adamzorib.github.io/slupia/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Rychnowach z mapy
 
@@ -814,7 +815,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 80. [PiotrPiotrPl, droga w Rychnowach, Wikimedia Commons, 10 I 2021](https://commons.wikimedia.org/wiki/File:A_r_janv_2_2021.jpg) · PL  
    Zdjęcie na licencji CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
 
-81. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+81. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Richnau: 1925: 660, 1933: 659, 1939: 681. — Sprawdzono ze źródłem · XII 2026
+
+82. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
