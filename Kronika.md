@@ -214,6 +214,12 @@ Nowy kościół, z czerwonej cegły, z wysoką wieżą, zbudowano w latach 19
 
 Schody, brama z napisem i wieża z lat 1901–1902. Zdjęcie: Przemysław Jahr, domena publiczna, Wikimedia Commons. [73](https://commons.wikimedia.org/wiki/File:Rychnowy_church.jpg)
 
+### Forma z brukwi
+
+Na początku 1897 roku mały syn gospodarza R. z wybudowań pod Rychnowami chciał coś odlać z ołowiu. Formę wyciął sobie w kawałku brukwi. Przy tej robocie roztopiony metal prysnął mu w oczy. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_035_264007/page/n4)
+
+Następnego dnia obejrzał go lekarz powiatowy. Kazał go zawieźć do kliniki oczu doktora Herzoga w Grudziądzu. Była nadzieja, że chłopiec nie straci wzroku. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_035_264007/page/n4) Czy się spełniła, nie wiemy.
+
 ### Kłótnia o brukiew
 
 W październiku 1897 roku gospodarz Franz Warnke zastał na swoim polu dawnego robotnika Mausolfa z żoną. Pole było pełne brukwi. Chciał ich wypędzić. Kobieta dwa razy uderzyła go nożem w skroń. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.247.14042943/page/n1/mode/1up) Co było dalej, gazety, które czytaliśmy, nie piszą.
@@ -397,6 +403,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **27 IX 1895** — Płonie drewniany kościół. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n2)
 
 **2 XII 1895** — W Piekle mieszkają 32 osoby. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
+
+**początek 1897** — Roztopiony ołów pryska chłopcu w oczy. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_035_264007/page/n4)
 
 **16 X 1897** — Kłótnia na polu Franza Warnkego. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.247.14042943/page/n1/mode/1up)
 
@@ -901,6 +909,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 93. [H.-J. Karp, artykuł w „Zeitschrift für Ostforschung”, 1981, s. 42 i s. 46, przypis 29](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=50) · DE  
    Kuratus Aust z Rychnów odprawia w maju 1940 roku msze w Nowej Cerkwi koło Chojnic. — Odczyt ze skanu · XII 2026
+
+94. [„Der Gesellige”, Grudziądz, nr 35, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_035_264007/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 8 lutego: ołów w oczach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
