@@ -8,7 +8,7 @@ Rychnowy leżą pięć kilometrów na wschód od [Człuchowa](https://adamzorib.
 
 ### Dokument, którego nie zdążył wystawić
 
-11 kwietnia 1351 roku [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Ludolf Hake dał sołtysowi Henrykowi dokument na wieś „Rychenow”. Obiecał go poprzednik, Johannes von Barkenfelde, ale umarł. Hake napisał o nim: „niech jego dusza będzie w pokoju”. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Rok później to samo zdanie wpisał do dokumentu dla [Bukowa](https://adamzorib.github.io/bukowo/), tylko o innym zmarłym. [77](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+11 kwietnia 1351 roku [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Ludolf Hake dał sołtysowi Henrykowi dokument na wieś „Rychenow”. Obiecał go poprzednik, Johannes von Barkenfelde, ale umarł. Hake napisał o nim: „niech jego dusza będzie w pokoju”. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Rok później to samo zdanie wpisał do dokumentu dla [Bukowa](https://adamzorib.github.io/bukowo/), tylko o innym zmarłym. [76](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„Osiemdziesiąt łanów bez jednego”](assets/przywilej1351.webp)
 
@@ -110,7 +110,7 @@ Która to była bitwa? Jedni mówili, że Polaków ze Szwedami, inni, że Polak�
 
 Podanie o bitwie i czarnym krzyżu w czasopiśmie z 1830 roku. [14](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=572)
 
-Na mapie z 1935 roku przy tej szosie jest Kreuz-Berg, Krzyżowa Góra. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) To najpewniej to samo wzgórze. Książka z 1938 roku podaje, że kości znalezione przy budowie drogi pochowano tam na nowo. [3](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) W 2001 roku gazeta pisała, że na miejscu pochówku stoi krzyż. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67598)
+Na mapie z 1935 roku przy tej szosie jest Kreuz-Berg, Krzyżowa Góra. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) To najpewniej to samo wzgórze. Książka z 1938 roku podaje, że kości znalezione przy budowie drogi pochowano tam na nowo. [3](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Opis powiatu z 1976 roku mówi nawet o dwóch tysiącach poległych, ale nie podaje, skąd ta liczba. [46](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) W 2001 roku gazeta pisała, że na miejscu pochówku stoi krzyż. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67598)
 
 ### Ogień i wiatrak dla całej wsi
 
@@ -152,7 +152,7 @@ Lista zmarłych z pułku gwardii, druk z 1889 roku. [22](https://www.digitale
 
 W 1871 roku spis podał 585 mieszkańców i 75 domów. Katolików było 319, ewangelików 266. Z dorosłych i starszych dzieci 65 osób nie umiało czytać i pisać. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
-W 1887 roku do wspólnej szkoły chodziło 133 dzieci. Uczyli je katolik Bernhard Pankonin i ewangelik Emil Stein. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
+W 1887 roku do wspólnej szkoły chodziło 133 dzieci. Uczyli je katolik Bernhard Pankonin i ewangelik Emil Stein. [80](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
 
 ### Czy do urny szło się przez cudzy okręg?
 
@@ -184,7 +184,7 @@ W 1885 roku Rychnowy miały 692 mieszkańców i kilka małych osad na polach.
 
 Rychnowy mają w tym spisie numer 68. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
-Gdzie było Piekło? Na mapie z 1940 roku, niecałe cztery kilometry na północny wschód od wsi, stoi między jeziorkami gospodarstwo Helle. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) Brzmi prawie jak Hölle. W kalendarzu z 1928 roku Helle jest zapisane jako osada Rychnów. [43](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/) To najpewniej ono.
+Gdzie było Piekło? Na mapie z 1940 roku, niecałe cztery kilometry na północny wschód od wsi, stoi między jeziorkami gospodarstwo Helle. [77](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) Brzmi prawie jak Hölle. W kalendarzu z 1928 roku Helle jest zapisane jako osada Rychnów. [43](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/) To najpewniej ono.
 
 ### Nowy kościół
 
@@ -192,7 +192,7 @@ We wrześniu 1895 roku spłonął drewniany kościół Świętego Krzyża. Nowy
 
 ![Kościół na wzgórzu](assets/kosciol2007.webp)
 
-Schody, brama z napisem i wieża z lat 1901–1902. Zdjęcie: Przemysław Jahr, domena publiczna, Wikimedia Commons. [74](https://commons.wikimedia.org/wiki/File:Rychnowy_church.jpg)
+Schody, brama z napisem i wieża z lat 1901–1902. Zdjęcie: Przemysław Jahr, domena publiczna, Wikimedia Commons. [73](https://commons.wikimedia.org/wiki/File:Rychnowy_church.jpg)
 
 ### Kłótnia o brukiew
 
@@ -294,13 +294,15 @@ W 1990 roku Czerwony Krzyż napisał, że był jeńcem w Ostaszkowie i najpe
 
 ### Wieś dziś
 
-W Niedzielę Palmową uczniowie niosą palmy ze szkoły pod krzyż na rozstaju dróg. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82499) W 2006 roku trzecia klasa gimnazjum zrobiła palmę długą na około siedem metrów. Czterech chłopców niosło ją poziomo, żeby wiatr jej nie połamał. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81578)
+W Niedzielę Palmową uczniowie niosą palmy ze szkoły pod krzyż na rozstaju dróg. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82499) W 2006 roku trzecia klasa gimnazjum zrobiła palmę długą na około siedem metrów. Czterech chłopców niosło ją poziomo, żeby wiatr jej nie połamał. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81578)
 
-W spisie z 2021 roku wieś miała 872 mieszkańców, więcej niż w każdym z dawnych niemieckich spisów, które znamy. [73](https://www.polskawliczbach.pl/wies_Rychnowy_pomorskie)
+W spisie z 2021 roku wieś miała 872 mieszkańców, więcej niż w każdym z dawnych niemieckich spisów, które znamy. [82](https://www.polskawliczbach.pl/wies_Rychnowy_pomorskie)
 
 ![Styczeń w Rychnowach](assets/droga2021.webp)
 
-Droga między polami i samotne drzewo. Zdjęcie: PiotrPiotrPl, CC BY-SA 4.0, Wikimedia Commons. [80](https://commons.wikimedia.org/wiki/File:A_r_janv_2_2021.jpg)
+Droga między polami i samotne drzewo. Zdjęcie: PiotrPiotrPl, CC BY-SA 4.0, Wikimedia Commons. [79](https://commons.wikimedia.org/wiki/File:A_r_janv_2_2021.jpg)
+
+W wykazie zabytków gminy są trzy stare domy, pod numerami 42, 54 i 55. Dwa zbudowano w drugiej połowie XIX wieku, jeden około jego połowy. [84](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
 ## Kalendarium
 
@@ -398,7 +400,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 2004** — Saperzy wyjmują bombę z drogi, którą jeździli rolnicy. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
 
-**IV 2006** — Siedmiometrowa palma idzie pod krzyż. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81578)
+**IV 2006** — Siedmiometrowa palma idzie pod krzyż. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81578)
 
 **II 2007** — Dzieci grają legendy o zamku. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82038)
 
@@ -425,10 +427,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 668 | 297 ewangelików, 371 katolików. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
 | 1910 | 689 | W tym 41 osób, które podały język polski. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
 | 1925 | 660 | 102 domy. 270 ewangelików, 390 katolików. [41](http://web.archive.org/web/2016/http://gemeinde.richnau.kreis-schlochau.de/) |
-| 1933 | 659 | Spis powszechny. Cała gmina. [82](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1939 | 673 | 159 gospodarstw domowych. Inny wykaz podaje 681 osób. [46](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [82](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 2002 | 524 | Spis powszechny. [83](https://www.polskawliczbach.pl/wies_Rychnowy_pomorskie) |
-| 2021 | 872 | Spis powszechny. [73](https://www.polskawliczbach.pl/wies_Rychnowy_pomorskie) |
+| 1933 | 659 | Spis powszechny. Cała gmina. [81](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 673 | 159 gospodarstw domowych. Inny wykaz podaje 681 osób. [46](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [81](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 2002 | 524 | Spis powszechny. [82](https://www.polskawliczbach.pl/wies_Rychnowy_pomorskie) |
+| 2021 | 872 | Spis powszechny. [82](https://www.polskawliczbach.pl/wies_Rychnowy_pomorskie) |
+| 2025 | 862 | Zameldowani na stałe, dane gminy. [85](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
 
 ### Imiona i nazwiska
 
@@ -488,7 +491,7 @@ Wsi o nazwie Richnau było więcej, na przykład koło Torunia. Szukaj zawsze z
 
 Urząd stanu cywilnego był w Ględowie, po niemiecku Lichtenhagen. Ewangelicy i katolicy należeli do parafii w Człuchowie. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Ewangelików sprzed 1899 roku szukaj w księgach z Chojnic. [21](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) [35](https://archive.org/details/pbc.gda.pl.Nr_043_73002)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [84](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [83](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -504,7 +507,7 @@ Wieś leży tuż pod szosą numer 1. [45](http://maps.mapywig.org/m/German_maps/
 
 ### Helle, czyli Piekło (Helle)
 
-Najpewniej „In der Hölle” ze spisów. W 1895 roku dwa domy i 32 osoby. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
+Najpewniej „In der Hölle” ze spisów. W 1895 roku dwa domy i 32 osoby. [77](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
 ### Krzyżowa Góra (Kreuz-Berg)
 
@@ -516,7 +519,7 @@ Tu siedział komtur, tu pracował Benedikt, tu szły pociągi z Chojnic. [1](ht
 
 ### Jezioro Rychnowskie (Amts-See)
 
-Duże jezioro między miastem a wsią. Na niemieckiej mapie Jezioro Urzędowe. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [79](https://pl.wikipedia.org/wiki/Jezioro_Rychnowskie)
+Duże jezioro między miastem a wsią. Na niemieckiej mapie Jezioro Urzędowe. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [78](https://pl.wikipedia.org/wiki/Jezioro_Rychnowskie)
 
 ### Ględowo (Lichtenhagen)
 
@@ -794,41 +797,44 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 72. [Rychnowy (województwo pomorskie), Wikipedia](https://pl.wikipedia.org/wiki/Rychnowy_(wojew%C3%B3dztwo_pomorskie)) · PL  
    Dzieje szkoły i karczmy za książką „Dzieje ziemi człuchowskiej” (1975), 862 mieszkańców 31 XII 2025, sołectwo. — Opracowanie wtórne · odczyt XII 2026
 
-73. [Polska w liczbach: Rychnowy](https://www.polskawliczbach.pl/wies_Rychnowy_pomorskie) · PL  
-   Spis 2021: 872 mieszkańców; położenie i odległości. — Opracowanie wtórne · odczyt XII 2026
-
-74. [P. Jahr, zdjęcie kościoła w Rychnowach, Wikimedia Commons, 14 VII 2007](https://commons.wikimedia.org/wiki/File:Rychnowy_church.jpg) · PL  
+73. [P. Jahr, zdjęcie kościoła w Rychnowach, Wikimedia Commons, 14 VII 2007](https://commons.wikimedia.org/wiki/File:Rychnowy_church.jpg) · PL  
    Kościół z 1901–1902 r.; domena publiczna. — Sprawdzono ze źródłem · XII 2026
 
-75. [Dziennik Bałtycki – Dziennik Człuchowski, 14 IV 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81578) · PL  
+74. [Dziennik Bałtycki – Dziennik Człuchowski, 14 IV 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81578) · PL  
    Konkurs palmowy w Rychnowach: palma na około siedem metrów, niesiona poziomo przez czterech gimnazjalistów. — Tekst rozpoznany maszynowo · XII 2026
 
-76. [Konrad von Wallenrode, Wikipedia](https://pl.wikipedia.org/wiki/Konrad_von_Wallenrode) · PL  
+75. [Konrad von Wallenrode, Wikipedia](https://pl.wikipedia.org/wiki/Konrad_von_Wallenrode) · PL  
    Komtur człuchowski od 1377 roku, wielki mistrz w latach 1391–1393. — Opracowanie wtórne · odczyt XII 2026
 
-77. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 37](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+76. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 37](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
    Dokument dla Bukowa z 21 IV 1352 roku, obiecany przez zmarłego komtura Günthera Snöze. — Odczyt ze skanu · XII 2026
 
-78. [Topographische Karte 1:25 000, arkusz 2270 Pollnitz, wydanie 1940](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) · MAPA  
+77. [Topographische Karte 1:25 000, arkusz 2270 Pollnitz, wydanie 1940](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) · MAPA  
    Gospodarstwo Helle na północny wschód od Rychnów. — Odczyt ze skanu · XII 2026
 
-79. [Jezioro Rychnowskie, Wikipedia](https://pl.wikipedia.org/wiki/Jezioro_Rychnowskie) · PL  
+78. [Jezioro Rychnowskie, Wikipedia](https://pl.wikipedia.org/wiki/Jezioro_Rychnowskie) · PL  
    Inne nazwy: Jezioro Człuchowskie Wielkie, Jezioro Wielkie Urzędowe. — Opracowanie wtórne · odczyt XII 2026
 
-80. [PiotrPiotrPl, droga w Rychnowach, Wikimedia Commons, 10 I 2021](https://commons.wikimedia.org/wiki/File:A_r_janv_2_2021.jpg) · PL  
+79. [PiotrPiotrPl, droga w Rychnowach, Wikimedia Commons, 10 I 2021](https://commons.wikimedia.org/wiki/File:A_r_janv_2_2021.jpg) · PL  
    Zdjęcie na licencji CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
 
-81. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) · DE  
+80. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) · DE  
    S. 125, nr 38: szkoła wspólna dla wyznań, 2 klasy, 2 nauczycieli, 133 uczniów; Bernhard Pankonin i Emil Stein. — Odczyt ze skanu · XII 2026
 
-82. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+81. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Richnau: 1925: 660, 1933: 659, 1939: 681. — Sprawdzono ze źródłem · XII 2026
 
-83. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Rychnowy_pomorskie) · PL  
+82. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Rychnowy_pomorskie) · PL  
    Mieszkańcy w spisach powszechnych: 524 w 2002 roku i 872 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-84. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+83. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+84. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
+   Wykaz starych domów, cmentarzy i parków oraz 630 stanowisk archeologicznych w całej gminie. Skan, liczby stanowisk policzyliśmy sami. — Sprawdzono ze źródłem · XII 2026
+
+85. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
+   Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
