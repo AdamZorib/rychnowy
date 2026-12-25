@@ -132,6 +132,10 @@ List gończy za Carlem Viereckiem. [17](https://www.digitale-sammlungen.de/de/vi
 
 List gończy opisuje go od czoła po bieliznę. Czoło niskie. Stary niebieski surdut, szara kamizelka, białe spodnie. I stara czerwono-niebieska jedwabna chustka na szyi. [17](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=375)
 
+### Niezapominajki w piasku
+
+W 1847 roku nauczyciel z Chojnic wydał spis dzikich roślin z okolicy. Pod Rychnowami zapisał szczotlichę, sztywną trawę z piasków, i drobną niezapominajkę, która kwitła w maju na piaszczystych polach. [87](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n34)
+
 ### Cholera i myto
 
 W październiku 1848 roku do wsi dotarła cholera. Zachorowały dwie osoby i obie umarły. [19](https://archive.org/details/pbc.gda.pl.Nr_046_74993)
@@ -185,6 +189,10 @@ W 1885 roku Rychnowy miały 692 mieszkańców i kilka małych osad na polach.
 Rychnowy mają w tym spisie numer 68. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
 Gdzie było Piekło? Na mapie z 1940 roku, niecałe cztery kilometry na północny wschód od wsi, stoi między jeziorkami gospodarstwo Helle. [77](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) Brzmi prawie jak Hölle. W kalendarzu z 1928 roku Helle jest zapisane jako osada Rychnów. [43](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/) To najpewniej ono.
+
+### Lilie w deszczu
+
+Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 11 sierpnia pogoda była deszczowa. Mimo to obejrzał stawki na północny zachód od Rychnów. Na wodzie znalazł białe grzybienie, zwane liliami wodnymi. [88](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
 
 ### Nowy kościół
 
@@ -840,6 +848,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 86. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n5) · DE  
    Volkssturm powiatu Schlochau: Heinrich Teichgräber, ur. 21 VIII 1919, Richnau, I 1945. — Odczyt ze skanu · XII 2026
+
+87. [P. F. Haub, Plantarum, quae circa Conicium sponte crescunt (dzikie rośliny okolic Chojnic), 1847](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n34) · DE  
+   Nr 167: niezapominajka piaskowa, „in agris arenosis prope Niesewanz, Richnau”. Na piaskach pod Richnau także szczotlicha (obraz n26). — Odczyt ze skanu · XII 2026
+
+88. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100) · DE  
+   S. 88: 11 VIII 1887, deszcz, stawki na północny zachód od Richnau. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
