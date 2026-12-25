@@ -100,6 +100,12 @@ Z lewej Schlochau, czyli Człuchów, z jeziorem. Na prawo od jeziora Richnau. 
 
 Ogłoszenie sołtysa Stephanniego w urzędowym dzienniku. [13](https://www.digitale-sammlungen.de/de/view/bsb10795734?page=156)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Richnau”, najpewniej szkoła wiejska w Rychnowach. [89](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) Pierwszą szkołę, o której wiemy, gospodarze postawili sami w 1785 roku.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [89](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Diabelska Góra
 
 W 1826 roku budowano szosę z Człuchowa do Chojnic. Koło Rychnów przecięła wzgórze, które nazywano Teufelsberg, Diabelska Góra. Ludzie opowiadali, że była tu bitwa i że leży tu wielu poległych. Dlatego postawiono wysoki czarny krzyż. [14](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=572)
@@ -343,6 +349,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1789** — 28 domów z kominami i katolicki kościół. [10](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=333)
 
 **1 II 1823** — Sołtys Stephanni wystawia gospodarstwo na sprzedaż. [13](https://www.digitale-sammlungen.de/de/view/bsb10795734?page=156)
+
+**1823** — Szkoła w Rychnowach zamawia kronikę wydaną w Królewcu. [89](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
 
 **1826** — Przy budowie szosy staje czarny krzyż. [14](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=572)
 
@@ -854,6 +862,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 88. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100) · DE  
    S. 88: 11 VIII 1887, deszcz, stawki na północny zachód od Richnau. — Odczyt ze skanu · XII 2026
+
+89. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
+   S. XXX: „Die Dorfschule zu Richnau”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
