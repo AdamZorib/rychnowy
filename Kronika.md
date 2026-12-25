@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Szesnaście łanów ponad miarę
 
-Rychnowy leżą pięć kilometrów na wschód od Człuchowa, przy starej szosie z Berlina do Królewca. Dziś jest to droga krajowa numer 22. Po niemiecku wieś nazywała się Richnau. [72](https://pl.wikipedia.org/wiki/Rychnowy_(wojew%C3%B3dztwo_pomorskie)) [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Rychnowy leżą pięć kilometrów na wschód od [Człuchowa](https://adamzorib.github.io/czluchow/), przy starej szosie z Berlina do Królewca. Dziś jest to droga krajowa numer 22. Po niemiecku wieś nazywała się Richnau. [72](https://pl.wikipedia.org/wiki/Rychnowy_(wojew%C3%B3dztwo_pomorskie)) [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Dokument, którego nie zdążył wystawić
 
@@ -530,7 +530,7 @@ Na tej linii, między Brzeźnem a Rychnowami, pociąg wypadł w 1885 roku z 
 
 W 1898 roku głosowano tutaj. [34](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23) W 2004 roku z drogi w tej okolicy saperzy wyjęli bombę. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
 
-**Kroniki okolicy** [Ględowo](https://adamzorib.github.io/gledowo/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Polnica](https://adamzorib.github.io/polnica/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Ględowo](https://adamzorib.github.io/gledowo/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Człuchów](https://adamzorib.github.io/czluchow/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Polnica](https://adamzorib.github.io/polnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Rychnowach z mapy
 
