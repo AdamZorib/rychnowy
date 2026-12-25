@@ -240,6 +240,8 @@ Latem 1941 albo 1942 roku Niemcy powiesili w Rychnowach Aleksandra Szczepańsk
 
 26 lutego 1945 roku wieś zajęły wojska radzieckiej 19. Armii. [71](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html)
 
+Na powojennej liście zaginionych jest rolnik Heinrich Teichgräber z Rychnów. Miał 25 lat. Służył w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Ostatni raz wiedziano o nim w styczniu, w samej wsi. [86](https://archive.org/details/vc-vermiss/page/n5) Innych śladów z tamtej zimy nie znaleźliśmy.
+
 ## Od 1945 · Łucznicy, plastycy i trzynastka
 
 ### 104 rodziny
@@ -835,6 +837,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 85. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
+
+86. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n5) · DE  
+   Volkssturm powiatu Schlochau: Heinrich Teichgräber, ur. 21 VIII 1919, Richnau, I 1945. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
