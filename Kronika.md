@@ -202,7 +202,13 @@ Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy pow
 
 ### Nowy kościół
 
-We wrześniu 1895 roku spłonął drewniany kościół Świętego Krzyża. Nowy, z czerwonej cegły, z wysoką wieżą, zbudowano w latach 1901–1902 za 17,5 tysiąca marek. [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78) [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470) Ewangelicy ze wsi w 1899 roku zmienili parafię. Woleli należeć do Człuchowa, bo do Chojnic mieli prawie dwa razy dalej. [35](https://archive.org/details/pbc.gda.pl.Nr_043_73002) [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_287_259531)
+W piątek 27 września 1895 roku, po południu, w Rychnowach wybuchł duży pożar. Spłonął drewniany kościół Świętego Krzyża. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n2) [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78) Spłonęły też całe gospodarstwa Pawlowskiego i Domkego, a u Beckera tylne budynki. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n2) Od czego się zaczęło, gazeta nie napisała.
+
+![Pożar po południu](assets/pozar1895.webp)
+
+Cała wiadomość o pożarze kościoła i gospodarstw w Rychnowach. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n2)
+
+Nowy kościół, z czerwonej cegły, z wysoką wieżą, zbudowano w latach 1901–1902 za 17,5 tysiąca marek. [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78) [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470) Ewangelicy ze wsi w 1899 roku zmienili parafię. Woleli należeć do Człuchowa, bo do Chojnic mieli prawie dwa razy dalej. [35](https://archive.org/details/pbc.gda.pl.Nr_043_73002) [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_287_259531)
 
 ![Kościół na wzgórzu](assets/kosciol2007.webp)
 
@@ -215,6 +221,14 @@ W październiku 1897 roku gospodarz Franz Warnke zastał na swoim polu dawnego
 ### Dwór pod młotkiem
 
 W grudniu 1898 roku sprzedano na przymusowej licytacji gospodarstwo Marii Rahmel, żony Franza Pawlowskiego. Miało prawie 153 hektary. Kupił je za 44 500 marek gospodarz Koehn z Henningsdorfu. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_255_259316/page/n1/mode/1up) [30](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr301/page/n1/mode/1up) Czy to dawny dwór okradzionego sołtysa, nie wiemy.
+
+Trzy lata wcześniej gospodarstwo Pawlowskiego spłonęło w tym samym pożarze co kościół. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n2) To najpewniej ta sama rodzina. Czy pożar doprowadził do licytacji, nie wiemy.
+
+### Cegły i mleko
+
+W 1863 roku gospodarz Johann Kleist zapowiedział, że na swoich polach za wsią zbuduje cegielnię. Miał 464 morgi. [92](https://archive.org/details/pbc.gda.pl.Nr_19_74761/page/n3) W 1900 roku cegielnię za wsią miał Köhn, najpewniej ten sam, który dwa lata wcześniej kupił gospodarstwo na licytacji. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_217_260894/page/n4) [30](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr301/page/n1/mode/1up)
+
+We wrześniu 1900 roku Köhn sprzedał grunt w samej wsi komuś ze Śląska. Nowy właściciel chciał tam urządzić mleczarnię. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_217_260894/page/n4) Czy ją otworzył, nie wiemy.
 
 ### Wojna
 
@@ -239,6 +253,10 @@ Wiosną 1932 roku piłkarze z Człuchowa i Rychnów zagrali na stadionie miej
 ![„Zwyciężyła Chojniczanka 3:2”](assets/mecz1932.webp)
 
 Notatka w warszawskiej gazecie „Dzień Dobry”. [44](https://polona.pl/preview/58c3367f-f10a-4da1-b791-cfd4aec779ea)
+
+### Osiemnaście dni
+
+Po napaści na Polskę Hitler postanowił zniszczyć polskie duchowieństwo. Na miejsce polskich księży mieli przychodzić niemieccy. W wielu parafiach za dawną granicą brakowało księży. [93](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=50) 9 maja 1940 roku ksiądz Aust z Rychnów dostał pozwolenie, żeby spowiadać i głosić kazania w diecezji chełmińskiej. Miał też odprawiać msze w parafii, którą Niemcy nazywali „Kgl. Neukirch”. To najpewniej Nowa Cerkiew koło Chojnic. Trwało to do 27 maja, kiedy sprawę urządzono inaczej. [93](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=50)
 
 ### Para chodaków na rok
 
@@ -364,6 +382,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1856** — Myto na szosie pobiera były żandarm Kühn. [20](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=380)
 
+**1863** — Johann Kleist chce zbudować cegielnię. [92](https://archive.org/details/pbc.gda.pl.Nr_19_74761/page/n3)
+
 **X i XI 1870** — Johann i Franz Rahmelowie umierają na tyfus. [22](https://www.digitale-sammlungen.de/de/view/bsb11466144?page=481)
 
 **1 XII 1871** — Spis: 585 osób i 75 domów. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
@@ -374,7 +394,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **8 VI 1885** — Piorun zabija parobka, dwa konie i źrebię. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331463/page/n1/mode/1up)
 
-**27 IX 1895** — Płonie drewniany kościół. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470)
+**27 IX 1895** — Płonie drewniany kościół. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n2)
 
 **2 XII 1895** — W Piekle mieszkają 32 osoby. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
@@ -384,6 +404,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1899** — Ewangelicy przechodzą do parafii w Człuchowie. [35](https://archive.org/details/pbc.gda.pl.Nr_043_73002)
 
+**IX 1900** — Köhn sprzedaje grunt pod mleczarnię. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_217_260894/page/n4)
+
 **1902** — Kończy się budowa nowego kościoła. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470)
 
 **VII 1918** — Arthur Rahmel na liście zabitych. [40](https://doi.org/10.5281/zenodo.18330751)
@@ -391,6 +413,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1927** — Wspólna szkoła ma 69 dzieci. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
 
 **IV 1932** — Mecz z Chojniczanką, 3:2 dla Chojnic. [44](https://polona.pl/preview/58c3367f-f10a-4da1-b791-cfd4aec779ea)
+
+**9 V 1940** — Ksiądz Aust ma odprawiać msze za dawną granicą. [93](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=50)
 
 **1941** — Zdzisław z Żyrardowa trafia do pracy przymusowej. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67585)
 
@@ -865,6 +889,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 89. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
    S. XXX: „Die Dorfschule zu Richnau”. — Odczyt ze skanu · XII 2026
+
+90. [Der Gesellige nr 229, 29 IX 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n2) · DE  
+   Wiadomość z Człuchowa z 27 września: w Rychnowach spłonął kościół i gospodarstwa. — Odczyt ze skanu · XII 2026
+
+91. [Der Gesellige nr 217, 16 IX 1900, drugi arkusz](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_217_260894/page/n4) · DE  
+   Właściciel cegielni Köhn sprzedał grunt we wsi. Kupiec chce tam urządzić mleczarnię. — Odczyt ze skanu · XII 2026
+
+92. [Dodatek ogłoszeniowy do dziennika urzędowego w Kwidzynie nr 19, 1863, s. 238](https://archive.org/details/pbc.gda.pl.Nr_19_74761/page/n3) · DE  
+   Landrat ogłasza, że Johann Kleist chce zbudować cegielnię na polach Rychnów. — Odczyt ze skanu · XII 2026
+
+93. [H.-J. Karp, artykuł w „Zeitschrift für Ostforschung”, 1981, s. 42 i s. 46, przypis 29](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=50) · DE  
+   Kuratus Aust z Rychnów odprawia w maju 1940 roku msze w Nowej Cerkwi koło Chojnic. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
