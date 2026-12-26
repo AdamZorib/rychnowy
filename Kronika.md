@@ -136,6 +136,8 @@ Wykaz szkód ogniowych. Ostatni wiersz, „Die Kommune”, to dom całej wsi. [1
 
 Osiem lat później cała wieś ogłosiła, że chce zbudować wiatrak na polach od strony Ględowa. Kto miał coś przeciwko temu, dostał osiem tygodni na sprzeciw. [16](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=748)
 
+W 1842 roku urząd wydrukował nową listę odszkodowań za pożary. Jest na niej Martin Warnke z Rychnów. Stracił dom, stodołę i stajnię. Przyznano mu 230 talarów. [130](https://archive.org/details/bub_gb_r8kDAAAAcAAJ/page/n249/mode/1up)
+
 ### Konie sołtysa Rahmela
 
 1 maja 1844 roku sołtysowi Rahmelowi zniknęły dwa konie z wozem. Zabrał je 22-letni parobek Carl Viereck z [Przechlewa](https://adamzorib.github.io/przechlewo/). Był już kilka razy karany za kradzież. Dojechał do [Gwieździna](https://adamzorib.github.io/gwiezdzin/). Tam wydał się komuś podejrzany i odebrano mu zaprzęg. On sam uciekł. [17](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=375)
@@ -473,6 +475,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1833** — Płoną domy pięciu gospodarzy i dom gminny. [15](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=195)
 
 **1841** — Cała wieś chce zbudować wiatrak. [16](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=748)
+
+**1842** — Odszkodowanie za pożar dla Martina Warnkego. [130](https://archive.org/details/bub_gb_r8kDAAAAcAAJ/page/n249/mode/1up)
 
 **1 V 1844** — Carl Viereck ucieka z końmi sołtysa. [17](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=375)
 
@@ -1143,6 +1147,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 129. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 IV 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621) · PL  
    S. 3: plan budowy boiska przy szkole w Rychnowach. — Tekst rozpoznany maszynowo · XII 2026
+
+130. [Amtsblatt der Regierung zu Marienwerder, 1842](https://archive.org/details/bub_gb_r8kDAAAAcAAJ/page/n249/mode/1up) · DE  
+   S. 100: lista odszkodowań za pożary. Martin Warnke, dom, stodoła i stajnia, 230 talarów. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
