@@ -310,6 +310,10 @@ W 1925 roku mieszkało tu 660 osób. [41](http://web.archive.org/web/2016/htt
 
 W styczniu 1932 roku Bruno Giersche opisał stary zwyczaj z Rychnów i trzech innych wsi powiatu. Pisał, że takie zwyczaje wciąż żyją. Artykuł wyszedł w dodatku do pisma „Ostland”. Wydawał je niemiecki związek, który chciał odzyskać ziemie oddane Polsce. W sylwestra gospodarz sypał w kąt trochę owsa albo grochu dla myszy, żeby zostawiły jego zbiory w spokoju. [99](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192/page/n6) Więcej jest o tym w [kronice Kiełpina](https://adamzorib.github.io/kielpin/#myszy).
 
+### Prąd dla wsi
+
+5 września 1921 roku mieszkańcy spisali statut spółdzielni. Miała kupować prąd do światła i maszyn i rozdzielać go między członków. Udziałów mogło być najwyżej trzydzieści. Na czele stanął Johann Köhn z Wiesenfeld. Czy to ten sam Köhn, który miał pszenicę w Helle, nie wiemy. Zastępował go Otto Heldt z Rychnów. Sprawy prowadził Hermann Buchholz, też stąd. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VMKRWFV2WQRWXBENPZWBNRKKDSF6FPHH?issuepage=23) Kiedy w domach zapaliły się pierwsze żarówki, nie wiemy.
+
 ### Pszenica z Piekła
 
 Wiosną 1922 roku urzędowa gazeta wydrukowała spis pól, z których ziarno nadawało się do siewu. Był na nim Köhn z „Richnau-Helle” i jego pół hektara pszenicy. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X74G6I2B422W4TVJGQPWGSPHDUDHF54E?issuepage=5) Helle to najpewniej dawne Piekło.
@@ -525,6 +529,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1914** — Majątek Nelkego sprzedany za 145 000 marek. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4S6PS234MS5427ZEUBAMP33PKCZLBZID?issuepage=2)
 
 **VII 1918** — Arthur Rahmel na liście zabitych. [40](https://doi.org/10.5281/zenodo.18330751)
+
+**5 IX 1921** — Statut spółdzielni, która ma sprowadzać prąd. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VMKRWFV2WQRWXBENPZWBNRKKDSF6FPHH?issuepage=23)
 
 **III 1922** — Pszenica Köhna z Helle na liście ziarna do siewu. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X74G6I2B422W4TVJGQPWGSPHDUDHF54E?issuepage=5)
 
@@ -1150,6 +1156,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 130. [Amtsblatt der Regierung zu Marienwerder, 1842](https://archive.org/details/bub_gb_r8kDAAAAcAAJ/page/n249/mode/1up) · DE  
    S. 100: lista odszkodowań za pożary. Martin Warnke, dom, stodoła i stajnia, 230 talarów. — Odczyt ze skanu · XII 2026
+
+131. [Deutscher Reichsanzeiger, 13 X 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VMKRWFV2WQRWXBENPZWBNRKKDSF6FPHH?issuepage=23) · DE  
+   S. 23: wpis spółdzielni, która ma sprowadzać prąd do Rychnów, cel, zarząd, statut. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
