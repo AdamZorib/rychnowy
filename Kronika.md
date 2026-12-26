@@ -52,7 +52,7 @@ W 1570 roku pisarz podatkowy zanotował po łacinie, że szesnaście łanów �
 
 ### Co czwarta niedziela
 
-Kościół był, ale wieś straciła własnego proboszcza. W 1617 roku arcybiskup połączył Rychnowy z Kiełpinem i [Polnicą](https://adamzorib.github.io/polnica/) w jedną parafię. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) W 1653 roku nabożeństwo odprawiano co czwartą niedzielę. Kościół miał ściany z belek i gliny, jeden ołtarz i dwa dzwony. [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78)
+Kościół był, ale wieś straciła własnego proboszcza. W 1617 roku arcybiskup połączył Rychnowy z Kiełpinem i Polnicą w jedną parafię. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) W 1653 roku nabożeństwo odprawiano co czwartą niedzielę. Kościół miał ściany z belek i gliny, jeden ołtarz i dwa dzwony. [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78)
 
 Przed 1695 rokiem uderzył w niego piorun „i zrujnował”. Ziemię plebana dzierżawili wtedy Dawid Prich i Marcin Bawenty. Każdy, oprócz pieniędzy, dawał rocznie jedną gęś i cztery kury. [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78) W nowszych opracowaniach czyta się, że kościół spalili Szwedzi. [72](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html) W spisie z 1664 roku nie ma o tym słowa. [6](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
@@ -338,6 +338,10 @@ Wiosną 1932 roku piłkarze z Człuchowa i Rychnów zagrali na stadionie miej
 
 Notatka w warszawskiej gazecie „Dzień Dobry”. [45](https://polona.pl/preview/58c3367f-f10a-4da1-b791-cfd4aec779ea)
 
+### Sześć miesięcy za krytykę Hitlera
+
+W sierpniu 1939 roku sąd nadzwyczajny w Pile skazał młodego Niemca z Rychnów na sześć miesięcy więzienia. Göring przemawiał wcześniej do legionu Condor, czyli niemieckich lotników i żołnierzy, którzy walczyli w Hiszpanii. Przy tej okazji młody człowiek ostro skrytykował politykę Hitlera. Podała to polska gazeta, za gazetami z Niemiec. [133](https://archive.org/details/kpbc.umk.pl.publikacja39189_186365/page/n3) Nazwiska ani powiatu nie podała. Najpewniej chodzi o nasze Rychnowy, bo tuż obok jest wyrok na mieszkańca [Polnicy](https://adamzorib.github.io/polnica/#wyrok1939). Co młody człowiek dokładnie powiedział, nie wiemy.
+
 ### Osiemnaście dni
 
 Po napaści na Polskę Hitler postanowił zniszczyć polskie duchowieństwo. Na miejsce polskich księży mieli przychodzić niemieccy. W wielu parafiach za dawną granicą brakowało księży. [94](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=50) 9 maja 1940 roku kuratus Aust, ksiądz z Rychnów, dostał pozwolenie, żeby spowiadać i głosić kazania w diecezji chełmińskiej. Miał też odprawiać msze w parafii, którą Niemcy nazywali „Kgl. Neukirch”. To najpewniej Nowa Cerkiew koło Chojnic. Trwało to do 27 maja, kiedy sprawę urządzono inaczej. [94](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=50)
@@ -549,6 +553,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1930** — Od kuźni zapala się dom gminny, giną dwie osoby. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RFSUHGXXJDD3AJ2NQXQWOJG3OK6BW2PW?issuepage=4) [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/74J25ZCGIJD6O3VBIHT5JUVTM45KNWD2?issuepage=11)
 
 **IV 1932** — Mecz z Chojniczanką, 3:2 dla Chojnic. [45](https://polona.pl/preview/58c3367f-f10a-4da1-b791-cfd4aec779ea)
+
+**VIII 1939** — Młody Niemiec, najpewniej stąd, dostaje sześć miesięcy więzienia za krytykę Hitlera. [133](https://archive.org/details/kpbc.umk.pl.publikacja39189_186365/page/n3)
 
 **9 V 1940** — Ksiądz Aust ma odprawiać msze za dawną granicą. [94](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=50)
 
@@ -1170,6 +1176,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 132. [Deutscher Reichsanzeiger, 13 X 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VMKRWFV2WQRWXBENPZWBNRKKDSF6FPHH?issuepage=23) · DE  
    S. 23: wpis spółdzielni, która ma sprowadzać prąd do Rychnów, cel, zarząd, statut. — Odczyt ze skanu · XII 2026
+
+133. [Dziennik Bydgoski, 19 VIII 1939](https://archive.org/details/kpbc.umk.pl.publikacja39189_186365/page/n3) · PL  
+   S. 4: trzy wyroki sądu nadzwyczajnego w Pile, za gazetami niemieckimi. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
