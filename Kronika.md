@@ -360,9 +360,9 @@ Był tu też zespół [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr)
 
 ### Rodzina z łukami
 
-We wrześniu 1965 roku odbyły się pierwsze mistrzostwa powiatu w łucznictwie. Wśród seniorów wygrał Zygmunt Żmuda z Rychnów. Wśród seniorek jego żona Helena. Wśród juniorów ich syn Zdzisław. Drużynowo też wygrały Rychnowy. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65981)
+W niedzielę 12 września 1965 roku łucznicy z Rychnów zdobyli w Człuchowie puchar na pierwszych mistrzostwach okręgu, czyli całego województwa. Startowało 35 osób. Drugi był Piast Człuchów. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65947) W tym samym miesiącu gazeta pisała też o pierwszych mistrzostwach powiatu. Wśród seniorów wygrał Zygmunt Żmuda z Rychnów. Wśród seniorek jego żona Helena. Wśród juniorów ich syn Zdzisław. Drużynowo też wygrały Rychnowy. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65981)
 
-Dwa lata później klub „Orzeł” Rychnowy pojechał na mistrzostwa Polski juniorów do Krakowa. Trzej chłopcy, Kroplewski, Kuczyński i Żmuda, wrócili ze srebrnym medalem drużynowym. Lepszy był tylko Marymont Warszawa. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66756) W 1968 roku Kroplewski w jednych zawodach pobił pięć rekordów okręgu. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68711)
+Dwa lata później klub „Orzeł” Rychnowy pojechał na mistrzostwa Polski juniorów do Krakowa. Trzej chłopcy, Kroplewski, Kuczyński i Żmuda, wrócili ze srebrnym medalem drużynowym. Lepszy był tylko Marymont Warszawa. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66756) Latem 1968 roku młody łucznik z Rychnów został w Kielcach wicemistrzem Polski młodzików, czyli zawodników młodszych od juniorów. Wyprzedził go tylko łucznik z Katowic. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68638) W tym samym roku Kroplewski w jednych zawodach pobił pięć rekordów okręgu. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68711)
 
 ### Pokój, kuchnia i komórka
 
@@ -382,9 +382,23 @@ W styczniu 1968 roku wieś miała już automatyczną centralę telefoniczną. 
 
 W 1997 roku grupa mieszkańców chciała zaśpiewać proboszczowi, który od dwudziestu lat był księdzem. Jeden raz, w prezencie. Zaśpiewali jednak znowu. Na jednym z pierwszych występów ksiądz ich policzył i powiedział: „szczęśliwa trzynastka”. Tak już zostało. Po dziesięciu latach zespół miał za sobą 94 występy. Śpiewały prawie same kobiety. Jedyny mężczyzna grał na gitarze. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
 
+### Angielski bez polskiego
+
+W wakacje 2000 roku dzieci z Rychnów i okolic uczyły się angielskiego. Zajęcia prowadziła Amerykanka, która, jak napisała gazeta, „w ogóle nie zna języka polskiego”. Przygotowali je szkoła i ośrodek doradztwa rolniczego. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59871) Dwa tygodnie później gazeta pisała o obozach w szkołach w [Czarnem](https://adamzorib.github.io/czarne/miasto/), Rychnowach i [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). Jako organizatora podała Fundację Edukacyjną 4-H. Nauczycielka była wolontariuszką Amerykańskiego Korpusu Pokoju. „My staramy się dotrzeć przede wszystkim do dzieci wiejskich”, mówiła prezes fundacji. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59873)
+
 ### 650 lat
 
 Latem 2001 roku wieś świętowała rocznicę dokumentu Henryka. Rycerze z czarnymi krzyżami występowali tylko na scenie. Na placu walczyli karatecy. „Po dzisiejszym dniu ludzie będą mówili, że Człuchów leży koło Rychnów”, zażartował burmistrz Człuchowa. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67598)
+
+### Siłownia w szkole
+
+We wrześniu 2002 roku gazeta opisała szkołę w Rychnowach. Zaczęła działać 1 września 1945 roku i miała 22 uczniów. W 1970 roku dobudowano pawilon z siedmioma klasami, a w 1998 roku trzy sale. W 2002 roku uczyło się tu 165 dzieci, a 38 chodziło do zerówki. Były dwie pracownie komputerowe i siłownia, jedna z nielicznych w szkołach powiatu. Sala gimnastyczna była tylko zastępcza. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67419)
+
+### Trzy godziny na drodze
+
+W środę 12 lutego 2003 roku około trzydziestu rolników przez trzy godziny blokowało drogę w Rychnowach. Chcieli poprzeć protesty rolników w całej Polsce. Co piętnaście minut przepuszczali samochody. Policja nie interweniowała, bo nie było potrzeby. Gazeta rozmawiała z rolnikami z [Dębnicy](https://adamzorib.github.io/debnica/) i Jęcznik. Blokada sprzed czterech lat była dużo większa. Na następny dzień zapowiadano drugą, koło firmy Canpol. Gazeta nazwała ją protestem Samoobrony. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74536)
+
+Rolnicy skarżyli się, że mało wiedzą o Unii Europejskiej, do której Polska miała wejść. Pytali, „czy będą dopłaty, co mamy posiać, za ile będziemy mogli sprzedać”. Nie podobało im się też, że prezydent zawetował ustawę o biopaliwach. Kazałaby ona dodawać do paliwa spirytus albo olej rzepakowy. Zwolennicy ustawy mówili, że pomoże to rolnictwu. Przeciwnicy odpowiadali, że takie paliwo może szkodzić silnikom, a kierowca nie miałby wyboru. [124](https://www.bankier.pl/wiadomosc/Prezydent-Aleksander-Kwasniewski-zawetowal-ustawe-o-biopaliwach-603538.html) Gazeta z Człuchowa podała tylko zdanie rolników. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74536)
 
 ### Bomba w drodze
 
@@ -518,11 +532,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **26 II 1945** — Wieś zajmuje radziecka 19. Armia. [71](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html)
 
+**1 IX 1945** — Rusza polska szkoła, 22 uczniów. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67419)
+
 **14 IX 1947** — 85 rodzin polskich i 19 ukraińskich. [50](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 **5 XII 1954** — Wybór dziewięciorga radnych gromady. [52](https://polona.pl/preview/1363b9ec-9153-4de0-8f89-fa3520c33772)
 
 **1957** — Rozwiązanie spółdzielni „Dobrobyt”. [53](https://polona.pl/preview/13afa7f4-2bfd-49b6-8931-ac99204d8ee6)
+
+**12 IX 1965** — Puchar na pierwszych mistrzostwach okręgu w łucznictwie. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65947)
 
 **IX 1965** — Rychnowy wygrywają mistrzostwa powiatu w łucznictwie. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65981)
 
@@ -530,13 +548,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **14 I 1968** — Automatyczna centrala we wsi dostaje nowy numer, 66. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68046)
 
+**VII 1968** — Łucznik z Rychnów wicemistrzem Polski młodzików. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68638)
+
 **1 VI 1969** — O 6.20 rano głosowało już 22 procent. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69875)
 
 **1970** — W Rychnowach nie ma ziemi pierwszej ani drugiej klasy. [62](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
 **1973** — Rychnowy znów są parafią. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470)
 
+**VII 2000** — Kolonie językowe z nauczycielką z Ameryki. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59871)
+
 **VII 2001** — Gazeta opisuje obchody 650-lecia wsi. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67598)
+
+**12 II 2003** — Rolnicy przez trzy godziny blokują drogę. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74536)
 
 **V 2004** — Saperzy wyjmują bombę z drogi, którą jeździli rolnicy. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
 
@@ -1074,6 +1098,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 118. [National-Zeitung (Berlin), 12 I 1885](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRSKAPCZKCWL33EVCESUXEOBAS5BXYG5?issuepage=2) · DE  
    s. 2: wiadomość ze Szczecinka z 11 stycznia o pociągu z Chojnic wykolejonym w śniegu koło Ględowa — Odczyt ze skanu · XII 2026
+
+119. [Głos Koszaliński / Głos Słupski, 15 IX 1965, nr 221 (4047)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65947) · PL  
+   S. 6: „Pierwsze w województwie łucznicze mistrzostwa okręgu” w Człuchowie, 12 września 1965. Puchar dla Rychnów. — Tekst rozpoznany maszynowo · XII 2026
+
+120. [Głos Koszaliński / Głos Słupski, 31 VII 1968, nr 183 (4903)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68638) · PL  
+   S. 6: mistrzostwa Polski młodzików w łucznictwie w Kielcach. — Tekst rozpoznany maszynowo · XII 2026
+
+121. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 VII 2000, nr 28/89](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59871) · PL  
+   S. 2: podpis pod zdjęciem o koloniach językowych w Rychnowach. — Tekst rozpoznany maszynowo · XII 2026
+
+122. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 VII 2000, nr 30/91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59873) · PL  
+   S. 7: obozy językowe w szkołach w Czarnem, Rychnowach i Myśligoszczy. — Tekst rozpoznany maszynowo · XII 2026
+
+123. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 IX 2002, nr 39/204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67419) · PL  
+   S. 9: szkoła w Rychnowach, jej historia i liczby. — Tekst rozpoznany maszynowo · XII 2026
+
+124. [Bankier.pl: „Prezydent Aleksander Kwaśniewski zawetował ustawę o biopaliwach”, 17 I 2003](https://www.bankier.pl/wiadomosc/Prezydent-Aleksander-Kwasniewski-zawetowal-ustawe-o-biopaliwach-603538.html) · PL  
+   Co przewidywała ustawa, racje zwolenników i przeciwników. — Sprawdzono ze źródłem · XII 2026
+
+125. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 II 2003, nr 7/224](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74536) · PL  
+   S. 1: rolnicy blokują drogę w Rychnowach. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
