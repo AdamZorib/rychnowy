@@ -110,13 +110,21 @@ Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [89](https://w
 
 W 1826 roku budowano szosę z Człuchowa do Chojnic. Koło Rychnów przecięła wzgórze, które nazywano Teufelsberg, Diabelska Góra. Ludzie opowiadali, że była tu bitwa i że leży tu wielu poległych. Dlatego postawiono wysoki czarny krzyż. [14](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=572)
 
-Która to była bitwa? Jedni mówili, że Polaków ze Szwedami, inni, że Polaków z Krzyżakami. Autor, który opisał to cztery lata później, myślał o bitwie z 1454 roku albo o potyczce z 1656 roku. Dopuszczał też, że chodzi o jeszcze inną wojnę. [14](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=572) My też nie umiemy.
+Która to była bitwa? Jedni mówili, że Polaków ze Szwedami, inni, że Polaków z Krzyżakami. Autor, który opisał to cztery lata później, myślał o bitwie z 1454 roku albo o potyczce z 1656 roku. Dopuszczał też, że chodzi o jeszcze inną wojnę. [14](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=572) My też nie umiemy tego rozstrzygnąć.
 
 ![Diabelska Góra](assets/teufelsberg1830.webp)
 
 Podanie o bitwie i czarnym krzyżu w czasopiśmie z 1830 roku. [14](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=572)
 
-Na mapie z 1935 roku przy tej szosie jest Kreuz-Berg, Krzyżowa Góra. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) To najpewniej to samo wzgórze. Książka z 1938 roku podaje, że kości znalezione przy budowie drogi pochowano tam na nowo. [3](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Opis powiatu z 1976 roku mówi nawet o dwóch tysiącach poległych, ale nie podaje, skąd ta liczba. [46](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) W 2001 roku gazeta pisała, że na miejscu pochówku stoi krzyż. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67598)
+Na mapie z 1935 roku przy tej szosie jest Kreuz-Berg, Krzyżowa Góra. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) To najpewniej to samo wzgórze.
+
+Najpewniej ten sam pagórek narysował Robert Budzinski, malarz i grafik. Rysunek „Krzyżowa Góra w powiecie człuchowskim” wydrukowała w lipcu 1925 roku niemiecka gazeta. Wsi nie podała. Widać na nim kępę drzew bez liści, a między pniami krzyż. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGLCRTWTZOKKKOKYDSM4VLYHKAMLSPZX?issuepage=13)
+
+![Krzyżowa Góra na rysunku](assets/ry_kreuzberg1925.webp)
+
+„Der Kreuzberg im Kreise Schlochau”. Rysunek Roberta Budzinskiego (1874–1955) z gazety z 16 lipca 1925 roku. Najpewniej wzgórze przy szosie koło Rychnów. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGLCRTWTZOKKKOKYDSM4VLYHKAMLSPZX?issuepage=13)
+
+Książka z 1938 roku podaje, że kości znalezione przy budowie drogi pochowano tam na nowo. [3](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Opis powiatu z 1976 roku mówi nawet o dwóch tysiącach poległych, ale nie podaje, skąd ta liczba. [46](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) W 2001 roku gazeta pisała, że na miejscu pochówku stoi krzyż. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67598)
 
 ### Ogień i wiatrak dla całej wsi
 
@@ -491,6 +499,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1918** — Arthur Rahmel na liście zabitych. [40](https://doi.org/10.5281/zenodo.18330751)
 
 **III 1922** — Pszenica Köhna z Helle na liście ziarna do siewu. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X74G6I2B422W4TVJGQPWGSPHDUDHF54E?issuepage=5)
+
+**16 VII 1925** — Gazeta drukuje rysunek „Krzyżowa Góra w powiecie człuchowskim”. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGLCRTWTZOKKKOKYDSM4VLYHKAMLSPZX?issuepage=13)
 
 **1927** — Wspólna szkoła ma 69 dzieci. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
 
@@ -1058,6 +1068,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 116. [Wittener Volkswacht, 10 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/74J25ZCGIJD6O3VBIHT5JUVTM45KNWD2?issuepage=11) · DE  
    S. 11, wiadomość z Piły z 9 VII: ogień z kuźni, straż ratuje dwa sąsiednie gospodarstwa. — Tekst rozpoznany maszynowo · XII 2026
+
+117. [Der Rottumbote, 16 VII 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGLCRTWTZOKKKOKYDSM4VLYHKAMLSPZX?issuepage=13) · DE  
+   S. 13, artykuł o prowincji Grenzmark Posen-Westpreußen z rysunkami Roberta Budzinskiego (1874–1955), między innymi „Der Kreuzberg im Kreise Schlochau”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
