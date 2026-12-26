@@ -452,6 +452,12 @@ Pod koniec października nowy odcinek już był. Czytelnik zauważył jednak prz
 
 Wcześniej, w kwietniu 2010 roku, gazeta zapowiadała też boisko ze sztuczną trawą dla szkoły w Rychnowach, z trybuną na sto osób. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621)
 
+### „Świrek”
+
+W marcu 2001 roku wyszedł pierwszy numer szkolnej gazetki w Rychnowach. Nazywała się „Świrek” i ukazywała się raz w miesiącu. W roku szkolnym 2007/08 miała tytuł „Gazetka szkolna”, a od października 2008 roku „Co słychać w szkole?”. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82662)
+
+Jesienią 2010 roku robili ją szóstoklasiści. Na ośmiu stronach były wywiady, przepisy, wiadomości ze szkoły, horoskopy i krzyżówka, a dla młodszych wykreślanka. Sprzedawali około trzydziestu egzemplarzy po 50 groszy. Za te pieniądze kupowano nagrody dla tych, którzy rozwiązali zadania z ostatniej strony. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82662)
+
 ### Wieś dziś
 
 W Niedzielę Palmową uczniowie niosą palmy ze szkoły pod krzyż na rozstaju dróg. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82499) W 2006 roku trzecia klasa gimnazjum zrobiła palmę długą na około siedem metrów. Czterech chłopców niosło ją poziomo, żeby wiatr jej nie połamał. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81578)
@@ -625,6 +631,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **II 2008** — Helena Żmuda opowiada o ojcu. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82495)
 
 **X 2010** — Gazeta o przerwie w nowej ścieżce do Człuchowa. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82651)
+
+**XI 2010** — Gazeta opisuje szkolną gazetkę, która wychodzi od 2001 roku. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82662)
 
 ## Liczby, nazwy, osoby
 
@@ -1208,6 +1216,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 136. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 II 2005, nr 5 (329)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81768) · PL  
    S. 12: o feriach w szkołach gminy Człuchów, rozmowa z dyrektorką szkoły w Rychnowach. — Tekst rozpoznany maszynowo · XII 2026
+
+137. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 26 XI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82662) · PL  
+   S. 6: „Mają gazetkę od 9 lat”, o gazetce szkolnej w Rychnowach. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
