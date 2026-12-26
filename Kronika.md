@@ -1055,16 +1055,16 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Zwyczaje sylwestrowe z Nieżywięcia, Jęcznik, Rychnów i Kiełpina: ziarno dla myszy i chleb dla bydła. „Ostland” wydawał Deutscher Ostbund, związek, który chciał odzyskać ziemie oddane Polsce. — Odczyt ze skanu · XII 2026
 
 100. [Ostpreußische Zeitung, 5 III 1853](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BBT5XBNQQ5FP57FU76DZABBLVKHNLPTR?issuepage=3) · DE  
-   S. 3: gdzie w rejencji kwidzyńskiej staną państwowe ogiery. — Tekst rozpoznany maszynowo · XII 2026
+   S. 3: gdzie w rejencji kwidzyńskiej staną państwowe ogiery. — Odczyt ze skanu · XII 2026
 
 101. [Ostpreußische Zeitung, 10 IV 1853](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZJDPTZBXLB5EF5UZKEET3MBAODMCV6VX?issuepage=4) · DE  
-   S. 4: Zielke zostaje poborcą opłat na szosie w Rychnowach. — Tekst rozpoznany maszynowo · XII 2026
+   S. 4: Zielke zostaje poborcą opłat na szosie w Rychnowach. — Odczyt ze skanu · XII 2026
 
 102. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 19 I 1864](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CT3WF3OGUWK7FDQAV6CYREIVTMKY2NYK?issuepage=2) · DE  
-   S. 2, lista odznaczonych: Kühn, poborca opłat w Rychnowach. — Tekst rozpoznany maszynowo · XII 2026
+   S. 2, lista odznaczonych: Kühn, poborca opłat w Rychnowach. — Odczyt ze skanu · XII 2026
 
 103. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 7 VII 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SKJWOYL3CX365PRADB6JHG4SINXL7IRQ?issuepage=11) · DE  
-   S. 11: sąd w Człuchowie wzywa Friedricha Domkego z Rychnów. — Tekst rozpoznany maszynowo · XII 2026
+   S. 11: sąd w Człuchowie wzywa Friedricha Domkego z Rychnów. — Odczyt ze skanu · XII 2026
 
 104. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 25 V 1892](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7BB7Q3KGKJ6FSIT7YA3ABBPQ3TE6VHK7?issuepage=10) · DE  
    S. 10: wyrok z 28 IV 1892, Friedrich Domke uznany za zmarłego. — Odczyt ze skanu · XII 2026
@@ -1076,7 +1076,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 3, wiadomość z Chojnic z 23 V: „wczoraj” rewizja u Leskego. — Tekst rozpoznany maszynowo · XII 2026
 
 107. [Staatsbürger-Zeitung, 25 V 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/33ZSWBDXWHEP7BVQEVHMT6GL3SNXV7IZ?issuepage=1) · DE  
-   S. 1: ta sama rewizja. Gazeta antysemicka, oskarżała Żydów o zabójstwo w Chojnicach. — Tekst rozpoznany maszynowo · XII 2026
+   S. 1: ta sama rewizja. Gazeta antysemicka, oskarżała Żydów o zabójstwo w Chojnicach. — Odczyt ze skanu · XII 2026
 
 108. [Konitzer Mordaffäre, niemiecka Wikipedia (za Ch. Nonnem i H. W. Smithem)](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re) · DE  
    Śmierć Ernsta Wintera w Chojnicach w 1900 roku, fałszywe oskarżenie Żydów, sprawa nigdy niewyjaśniona. — Opracowanie wtórne · odczyt XII 2026
@@ -1088,7 +1088,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 2: ceny majątków na wschodzie Prus, wśród nich majątek w Rychnowach. — Odczyt ze skanu · XII 2026
 
 111. [Deutsche Tageszeitung, 8 VIII 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X6QYBGDSMKOEI2UQAKBA7FARH7FMRGJ7?issuepage=4) · DE  
-   S. 4: Rutz z wybudowań Rychnów sprzedaje ziemię karczmarzowi Ewaldowi. — Tekst rozpoznany maszynowo · XII 2026
+   S. 4: Rutz z wybudowań Rychnów sprzedaje ziemię karczmarzowi Ewaldowi. — Odczyt ze skanu · XII 2026
 
 112. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 31 III 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X74G6I2B422W4TVJGQPWGSPHDUDHF54E?issuepage=5) · DE  
    S. 5: spis uznanych zbóż do siewu, Köhn z „Richnau-Helle”. — Odczyt ze skanu · XII 2026
@@ -1097,13 +1097,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 14, spis upadłości: spadek po Johannesie Köhnie, zgłoszenia do 4 V. — Tekst rozpoznany maszynowo · XII 2026
 
 114. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 23 XI 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NFEZVRXEOZ2OLYMJFUQHZVIASK23IY2W?issuepage=22) · DE  
-   S. 22: data śmierci Köhna i ostatni termin w sprawie upadłości, 15 XII 1928. — Tekst rozpoznany maszynowo · XII 2026
+   S. 22: data śmierci Köhna i ostatni termin w sprawie upadłości, 15 XII 1928. — Odczyt ze skanu · XII 2026
 
 115. [Harburger Tageblatt, 10 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RFSUHGXXJDD3AJ2NQXQWOJG3OK6BW2PW?issuepage=4) · DE  
    S. 4: pożar domu gminnego krytego strzechą w Rychnowach. — Odczyt ze skanu · XII 2026
 
 116. [Wittener Volkswacht, 10 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/74J25ZCGIJD6O3VBIHT5JUVTM45KNWD2?issuepage=11) · DE  
-   S. 11, wiadomość z Piły z 9 VII: ogień z kuźni, straż ratuje dwa sąsiednie gospodarstwa. — Tekst rozpoznany maszynowo · XII 2026
+   S. 11, wiadomość z Piły z 9 VII: ogień z kuźni, straż ratuje dwa sąsiednie gospodarstwa. — Odczyt ze skanu · XII 2026
 
 117. [Der Rottumbote, 16 VII 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGLCRTWTZOKKKOKYDSM4VLYHKAMLSPZX?issuepage=13) · DE  
    S. 13, artykuł o prowincji Grenzmark Posen-Westpreußen z rysunkami Roberta Budzinskiego (1874–1955), między innymi „Der Kreuzberg im Kreise Schlochau”. — Odczyt ze skanu · XII 2026
