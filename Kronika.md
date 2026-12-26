@@ -400,6 +400,8 @@ W środę 12 lutego 2003 roku około trzydziestu rolników przez trzy godziny 
 
 Rolnicy skarżyli się, że mało wiedzą o Unii Europejskiej, do której Polska miała wejść. Pytali, „czy będą dopłaty, co mamy posiać, za ile będziemy mogli sprzedać”. Nie podobało im się też, że prezydent zawetował ustawę o biopaliwach. Kazałaby ona dodawać do paliwa spirytus albo olej rzepakowy. Zwolennicy ustawy mówili, że pomoże to rolnictwu. Przeciwnicy odpowiadali, że takie paliwo może szkodzić silnikom, a kierowca nie miałby wyboru. [124](https://www.bankier.pl/wiadomosc/Prezydent-Aleksander-Kwasniewski-zawetowal-ustawe-o-biopaliwach-603538.html) Gazeta z Człuchowa podała tylko zdanie rolników. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74536)
 
+W marcu 2003 roku gazeta przedstawiła Francuza, którego spotkała na blokadzie w Rychnowach. Na której, nie napisała. Był fotografem prasowym z Lyonu. Do Polski przyjechał pierwszy raz w 1982 roku, a w 1999 roku towarzyszył rolnikom na blokadach. Miał swoje zdanie: zagraniczne supermarkety uważał za niebezpieczne dla Polski, a pracę po dwanaście godzin za 600 złotych nazwał skandalem. Podobała mu się polska gościnność. W polskich gospodarstwach zaskoczyły go „bardzo... czyste... świnie”. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74540)
+
 ### Bomba w drodze
 
 W 2004 roku saperzy wyjęli z drogi niemiecką bombę lotniczą. Rolnicy z okolic Brzeźna i Rychnów jeździli po niej kilkadziesiąt lat. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
@@ -413,6 +415,14 @@ Zimą 2007 roku kilkudziesięcioro dzieci zagrało w szkole człuchowskie lege
 Helena Żmuda z Rychnów, ta sama, najpewniej, która wygrała zawody w 1965 roku, przez kilkadziesiąt lat szukała ojca. Tomasz Witczak był komendantem posterunku policji w Chojnicach. W 1938 roku na dworcu stanął tam pociąg z Żydami, których wyrzucili Niemcy. Polska nie chciała ich wpuścić. Witczak brał z domu chleb i im nosił. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82495) Ostatni raz widziała go 3 września 1939 roku, u wuja w Tupadłach koło Inowrocławia. Przyjechał rowerem z Chojnic i przywiózł rodzinie pensję. „Zdejmij mundur, przebierz się i uciekaj”, namawiał go wuj. Odpowiedział, że to niemożliwe. Wiózł jeszcze pieniądze dla swoich policjantów. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82495)
 
 W 1990 roku Czerwony Krzyż napisał, że był jeńcem w Ostaszkowie i najpewniej zginął. Pewność przyszła dopiero na początku 2008 roku. Rosjanie go zamordowali. Leży w Miednoje. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82495)
+
+### Brakujące trzysta metrów
+
+W lipcu 2010 roku gazeta pisała, że zaczęła się budowa ścieżki dla pieszych i rowerów z Człuchowa do Rychnów. Miała kosztować ponad 815 tysięcy złotych. Płaciła państwowa dyrekcja dróg, a projekt opłaciła gmina. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82636)
+
+Pod koniec października nowy odcinek już był. Czytelnik zauważył jednak przerwę. Między klubem żeglarskim w Człuchowie a restauracją przy szosie brakowało około trzystu metrów ścieżki i trzeba było iść poboczem. Burmistrz Człuchowa odpowiedział, że to słuszna uwaga, ale droga należy do dyrekcji dróg, a ten kawałek leży w gminie wiejskiej. Sekretarz gminy obiecał rozmowy z dyrekcją. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82651) Czy przerwę zamknięto, nie wiemy.
+
+Wcześniej, w kwietniu 2010 roku, gazeta zapowiadała też boisko ze sztuczną trawą dla szkoły w Rychnowach, z trybuną na sto osób. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621)
 
 ### Wieś dziś
 
@@ -571,6 +581,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 2007** — „Szczęśliwa trzynastka” śpiewa już dziesięć lat. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
 
 **II 2008** — Helena Żmuda opowiada o ojcu. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82495)
+
+**X 2010** — Gazeta o przerwie w nowej ścieżce do Człuchowa. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82651)
 
 ## Liczby, nazwy, osoby
 
@@ -1119,6 +1131,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 125. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 II 2003, nr 7/224](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74536) · PL  
    S. 1: rolnicy blokują drogę w Rychnowach. — Tekst rozpoznany maszynowo · XII 2026
+
+126. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 III 2003, nr 10 (227)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74540) · PL  
+   S. 2: rozmowa z francuskim fotografem prasowym na blokadzie w Rychnowach. — Tekst rozpoznany maszynowo · XII 2026
+
+127. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 VII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82636) · PL  
+   S. 4: nowe ścieżki rowerowe pod Człuchowem, długość i koszt ścieżki do Rychnów. — Tekst rozpoznany maszynowo · XII 2026
+
+128. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 29 X 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82651) · PL  
+   S. 2: skarga czytelnika na przerwę w ścieżce, odpowiedzi burmistrza i sekretarza gminy. — Tekst rozpoznany maszynowo · XII 2026
+
+129. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 IV 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621) · PL  
+   S. 3: plan budowy boiska przy szkole w Rychnowach. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
