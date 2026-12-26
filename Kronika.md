@@ -148,6 +148,12 @@ W październiku 1848 roku do wsi dotarła cholera. Zachorowały dwie osoby i 
 
 Za jazdę szosą płaciło się myto. W 1856 roku posadę poborcy w Rychnowach dostał emerytowany żandarm Kühn. [20](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=380) W 1868 roku drukowano, że wieś ma 66 domów i 533 mieszkańców. Katolików było niewiele więcej niż ewangelików. [21](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up)
 
+Kühn miał poprzednika. Wiosną 1853 roku posadę dostał emerytowany wachmistrz żandarmerii Zielke. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZJDPTZBXLB5EF5UZKEET3MBAODMCV6VX?issuepage=4) Kühn pobierał myto jeszcze w styczniu 1864 roku. Wydrukowano go wtedy na liście odznaczonych. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CT3WF3OGUWK7FDQAV6CYREIVTMKY2NYK?issuepage=2)
+
+### Ogiery zza Wisły
+
+Zimą 1853 roku państwo wysyłało ogiery do wybranych wsi, żeby hodowcy mogli z nich korzystać. W całym powiecie człuchowskim wyznaczono jedno takie miejsce, Rychnowy. Konie szły z Kwidzyna. Na najdalszej stacji miały być 28 lutego. Przeprawa przez Wisłę mogła zmienić ten dzień o kilka dni w jedną albo w drugą stronę. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BBT5XBNQQ5FP57FU76DZABBLVKHNLPTR?issuepage=3) Kiedy doszły, nie wiemy.
+
 ## 1871–1918 · Pięć wagonów w śniegu
 
 ### Johann i Franz
@@ -200,6 +206,16 @@ Gdzie było Piekło? Na mapie z 1940 roku, niecałe cztery kilometry na półn
 
 Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 11 sierpnia pogoda była deszczowa. Mimo to obejrzał stawki na północny zachód od Rychnów. Na wodzie znalazł białe grzybienie, zwane liliami wodnymi. [88](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
 
+### Uznany za zmarłego
+
+Friedrich Domke, syn gospodarza z Rychnów, wyjechał do Ameryki. W lipcu 1891 roku nie było go już ponad dwadzieścia lat. Jego macocha, wdowa Auguste Caroline Domke, poprosiła sąd w Człuchowie, żeby uznał go za zmarłego. Wezwano go przez gazetę. Miał się zgłosić do 28 kwietnia 1892 roku o jedenastej, w pokoju numer 10. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SKJWOYL3CX365PRADB6JHG4SINXL7IRQ?issuepage=11)
+
+Tego dnia sąd uznał Friedricha Domkego za zmarłego. Koszty miała zapłacić macocha, ale mogła je wziąć ze spadku po nim. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7BB7Q3KGKJ6FSIT7YA3ABBPQ3TE6VHK7?issuepage=10) Po co prosiła o ten wyrok, gazeta nie pisze. Najpewniej chodziło właśnie o spadek. Co się z Friedrichem naprawdę stało, nie wiemy. Trzy lata później ogień, który strawił kościół, wyszedł ze stodoły Domkego. To najpewniej ta sama rodzina.
+
+![Uznany za zmarłego](assets/u_domke1892.webp)
+
+Początek wyroku w sprawie Friedricha Domkego, ogłoszonego 28 kwietnia 1892 roku. Richnau to Rychnowy. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7BB7Q3KGKJ6FSIT7YA3ABBPQ3TE6VHK7?issuepage=10)
+
 ### Trzy zagrody jednej nocy
 
 We wrześniu 1893 roku, około osiemnastego, w Rychnowach wybuchł w nocy duży pożar. Właściciel gospody Marotzki stracił dom i chlew, a w nim sześć świń. Szewcowi Lawrenzowi spłonęły dom i stodoła, a Dobeckowi dom. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_222_246293/page/n2) Skąd wziął się ogień, gazeta nie napisała.
@@ -228,6 +244,8 @@ Nowy kościół, z czerwonej cegły, z wysoką wieżą, zbudowano w latach 19
 
 Schody, brama z napisem i wieża z lat 1901–1902. Zdjęcie: Przemysław Jahr, domena publiczna, Wikimedia Commons. [73](https://commons.wikimedia.org/wiki/File:Rychnowy_church.jpg)
 
+Kamień węgielny położono w czwartek, najpewniej 30 maja 1901 roku. Nowy kościół miał stanąć na miejscu starego. Gazeta nazwała go „kościółkiem”. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6H5AGT3YNDB5ROWBIMLMYVYXHHJLREKZ?issuepage=3)
+
 ### Forma z brukwi
 
 Na początku 1897 roku mały syn gospodarza R. z wybudowań pod Rychnowami chciał coś odlać z ołowiu. Formę wyciął sobie w kawałku brukwi. Przy tej robocie roztopiony metal prysnął mu w oczy. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_035_264007/page/n4)
@@ -244,6 +262,12 @@ W grudniu 1898 roku sprzedano na przymusowej licytacji gospodarstwo Marii Rahm
 
 Trzy lata wcześniej gospodarstwo Pawlowskiego spłonęło w tym samym pożarze co kościół. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n2) To najpewniej ta sama rodzina. Czy pożar doprowadził do licytacji, nie wiemy.
 
+### Rewizja u handlarza
+
+W marcu 1900 roku zabito w Chojnicach gimnazjalistę Ernsta Wintera. Antysemici, czyli ludzie wrodzy Żydom, rozgłaszali, że chłopca zabili Żydzi dla swoich obrzędów. To było kłamstwo, powtarzane w Europie od średniowiecza. Sprawcy nigdy nie znaleziono. [108](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re) Policja szukała także po wsiach. 22 albo 23 maja przeszukała w Rychnowach dom handlarza Leskego. Jedna z gazet dodała, że „o ile wiemy”, jest Żydem. Podobno zabrano kilka rzeczy. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTLLXTWYT6WFX6OOCT7TSPZIQVYUU6C2?issuepage=7) [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QYS3OKPX5Q7MCTPFUV5Z4GKE7TD3AQG4?issuepage=3) Co to było, czego szukano i kto kazał zrobić rewizję, gazety nie napisały.
+
+Gazety, które oskarżały Żydów, wydrukowały tę wiadomość obok swoich podejrzeń. Żadnego dowodu przeciw Leskemu nie podały. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/33ZSWBDXWHEP7BVQEVHMT6GL3SNXV7IZ?issuepage=1) Nie znaleźliśmy śladu, żeby go o cokolwiek oskarżono.
+
 ### Cegły i mleko
 
 W 1863 roku gospodarz Johann Kleist zapowiedział, że na swoich polach za wsią zbuduje cegielnię. Miał 464 morgi. [92](https://archive.org/details/pbc.gda.pl.Nr_19_74761/page/n3) W 1900 roku cegielnię za wsią miał Köhn, najpewniej ten sam, który dwa lata wcześniej kupił gospodarstwo na licytacji. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_217_260894/page/n4) [30](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr301/page/n1/mode/1up)
@@ -251,6 +275,12 @@ W 1863 roku gospodarz Johann Kleist zapowiedział, że na swoich polach za wsi
 We wrześniu 1900 roku Köhn sprzedał grunt w samej wsi komuś ze Śląska. Nowy właściciel chciał tam urządzić mleczarnię. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_217_260894/page/n4) Czy ją otworzył, nie wiemy.
 
 W październiku 1914 roku w spisie telefonów były z Rychnów dwa nazwiska. Kurkowski miał numer 98, a Köhn z wybudowań numer 99. Obaj mieli majątki, a łączyła ich centrala w Człuchowie. [97](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246) Możliwe, że to ten sam Köhn, który miał cegielnię.
+
+### Prawie dwa razy drożej
+
+Na początku stycznia 1914 roku gazeta podała, że majątek w Rychnowach zmienił właściciela. Rolnik Nelke dostał za niego 145 000 marek. Pięć lat wcześniej zapłacono za tę samą ziemię 75 000. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4S6PS234MS5427ZEUBAMP33PKCZLBZID?issuepage=2) Nowego właściciela gazeta nie wymieniła.
+
+8 sierpnia, tydzień po wybuchu wojny, inna gazeta napisała o drugiej sprzedaży. Rutz z wybudowań Rychnów oddał swoją ziemię za 106 000 marek karczmarzowi Ewaldowi spod Wałcza. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X6QYBGDSMKOEI2UQAKBA7FARH7FMRGJ7?issuepage=4)
 
 ### Wojna
 
@@ -269,6 +299,18 @@ Na prawo u góry Kreuz-Berg, na dole Schulzen See, Jezioro Sołtysie. [45](http
 W 1925 roku mieszkało tu 660 osób. [41](http://web.archive.org/web/2016/http://gemeinde.richnau.kreis-schlochau.de/) Dwa lata później wspólna szkoła dla katolików i ewangelików miała dwie klasy i 69 dzieci. Uczyło dwóch nauczycieli, każdy innego wyznania. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
 
 W styczniu 1932 roku Bruno Giersche opisał stary zwyczaj z Rychnów i trzech innych wsi powiatu. Pisał, że takie zwyczaje wciąż żyją. Artykuł wyszedł w dodatku do pisma „Ostland”. Wydawał je niemiecki związek, który chciał odzyskać ziemie oddane Polsce. W sylwestra gospodarz sypał w kąt trochę owsa albo grochu dla myszy, żeby zostawiły jego zbiory w spokoju. [99](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192/page/n6) Więcej jest o tym w [kronice Kiełpina](https://adamzorib.github.io/kielpin/#myszy).
+
+### Pszenica z Piekła
+
+Wiosną 1922 roku urzędowa gazeta wydrukowała spis pól, z których ziarno nadawało się do siewu. Był na nim Köhn z „Richnau-Helle” i jego pół hektara pszenicy. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X74G6I2B422W4TVJGQPWGSPHDUDHF54E?issuepage=5) Helle to najpewniej dawne Piekło.
+
+Johannes Köhn z Helle, najpewniej ten sam człowiek, zmarł 20 listopada 1927 roku. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NFEZVRXEOZ2OLYMJFUQHZVIASK23IY2W?issuepage=22) Zostały po nim długi. Wierzyciele mieli się zgłaszać do sądu w Człuchowie do 4 maja 1928 roku. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/T32IMRQTKMVUMDQRVXQNETGFOB3EWXOL?issuepage=14) Ostatnie zebranie w tej sprawie wyznaczono na 15 grudnia. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NFEZVRXEOZ2OLYMJFUQHZVIASK23IY2W?issuepage=22) Kto wziął potem gospodarstwo, nie wiemy.
+
+### Pożar domu gminnego
+
+W lipcu 1930 roku zapaliło się w Rychnowach u kowala. Ogień przeszedł na sąsiedni dom gminny, kryty strzechą. Podobno dach zajął się od płonących wiórów z komina kuźni. Dwie osoby zginęły. Straż uratowała dwa sąsiednie gospodarstwa. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RFSUHGXXJDD3AJ2NQXQWOJG3OK6BW2PW?issuepage=4) [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/74J25ZCGIJD6O3VBIHT5JUVTM45KNWD2?issuepage=11) Wiadomość wysłano z Piły 9 lipca. Którego dnia się paliło, nie napisano.
+
+Dom należący do całej wsi spłonął też w 1833 roku.
 
 ### Mecz
 
@@ -404,6 +446,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1848** — Cholera: dwie osoby chore, obie umierają. [19](https://archive.org/details/pbc.gda.pl.Nr_046_74993)
 
+**28 II 1853** — Tego dnia ogiery z Kwidzyna mają być na najdalszej stacji. Czy to Rychnowy, nie wiemy. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BBT5XBNQQ5FP57FU76DZABBLVKHNLPTR?issuepage=3)
+
 **1856** — Myto na szosie pobiera były żandarm Kühn. [20](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=380)
 
 **1863** — Johann Kleist chce zbudować cegielnię. [92](https://archive.org/details/pbc.gda.pl.Nr_19_74761/page/n3)
@@ -417,6 +461,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **12 I 1885** — Pociąg wypada z szyn w śnieżycy. [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790)
 
 **8 VI 1885** — Piorun zabija parobka, dwa konie i źrebię. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331463/page/n1/mode/1up)
+
+**28 IV 1892** — Sąd uznaje Friedricha Domkego za zmarłego. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7BB7Q3KGKJ6FSIT7YA3ABBPQ3TE6VHK7?issuepage=10)
 
 **IX 1893** — Nocny pożar trzech zagród. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_222_246293/page/n2)
 
@@ -432,13 +478,25 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1899** — Ewangelicy przechodzą do parafii w Człuchowie. [35](https://archive.org/details/pbc.gda.pl.Nr_043_73002)
 
+**V 1900** — Po zabójstwie w Chojnicach i kłamliwych oskarżeniach Żydów policja przeszukuje dom handlarza Leskego. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTLLXTWYT6WFX6OOCT7TSPZIQVYUU6C2?issuepage=7)
+
 **IX 1900** — Köhn sprzedaje grunt pod mleczarnię. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_217_260894/page/n4)
+
+**30 V 1901** — Najpewniej tego dnia położono kamień węgielny kościoła. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6H5AGT3YNDB5ROWBIMLMYVYXHHJLREKZ?issuepage=3)
 
 **1902** — Kończy się budowa nowego kościoła. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470)
 
+**I 1914** — Majątek Nelkego sprzedany za 145 000 marek. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4S6PS234MS5427ZEUBAMP33PKCZLBZID?issuepage=2)
+
 **VII 1918** — Arthur Rahmel na liście zabitych. [40](https://doi.org/10.5281/zenodo.18330751)
 
+**III 1922** — Pszenica Köhna z Helle na liście ziarna do siewu. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X74G6I2B422W4TVJGQPWGSPHDUDHF54E?issuepage=5)
+
 **1927** — Wspólna szkoła ma 69 dzieci. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
+
+**20 XI 1927** — Umiera Johannes Köhn z Helle. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NFEZVRXEOZ2OLYMJFUQHZVIASK23IY2W?issuepage=22)
+
+**VII 1930** — Od kuźni zapala się dom gminny, giną dwie osoby. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RFSUHGXXJDD3AJ2NQXQWOJG3OK6BW2PW?issuepage=4) [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/74J25ZCGIJD6O3VBIHT5JUVTM45KNWD2?issuepage=11)
 
 **IV 1932** — Mecz z Chojniczanką, 3:2 dla Chojnic. [44](https://polona.pl/preview/58c3367f-f10a-4da1-b791-cfd4aec779ea)
 
@@ -949,6 +1007,57 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 99. [Bruno Giersche, Die Jahreswende im Volksleben der Grenzmark Posen-Westpreußen, „Ostland-Kultur”, dodatek do „Ostland” nr 2, 8 I 1932](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192/page/n6) · DE  
    Zwyczaje sylwestrowe z Nieżywięcia, Jęcznik, Rychnów i Kiełpina: ziarno dla myszy i chleb dla bydła. „Ostland” wydawał Deutscher Ostbund, związek, który chciał odzyskać ziemie oddane Polsce. — Odczyt ze skanu · XII 2026
+
+100. [Ostpreußische Zeitung, 5 III 1853](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BBT5XBNQQ5FP57FU76DZABBLVKHNLPTR?issuepage=3) · DE  
+   S. 3: gdzie w rejencji kwidzyńskiej staną państwowe ogiery. — Tekst rozpoznany maszynowo · XII 2026
+
+101. [Ostpreußische Zeitung, 10 IV 1853](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZJDPTZBXLB5EF5UZKEET3MBAODMCV6VX?issuepage=4) · DE  
+   S. 4: Zielke zostaje poborcą opłat na szosie w Rychnowach. — Tekst rozpoznany maszynowo · XII 2026
+
+102. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 19 I 1864](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CT3WF3OGUWK7FDQAV6CYREIVTMKY2NYK?issuepage=2) · DE  
+   S. 2, lista odznaczonych: Kühn, poborca opłat w Rychnowach. — Tekst rozpoznany maszynowo · XII 2026
+
+103. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 7 VII 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SKJWOYL3CX365PRADB6JHG4SINXL7IRQ?issuepage=11) · DE  
+   S. 11: sąd w Człuchowie wzywa Friedricha Domkego z Rychnów. — Tekst rozpoznany maszynowo · XII 2026
+
+104. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 25 V 1892](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7BB7Q3KGKJ6FSIT7YA3ABBPQ3TE6VHK7?issuepage=10) · DE  
+   S. 10: wyrok z 28 IV 1892, Friedrich Domke uznany za zmarłego. — Odczyt ze skanu · XII 2026
+
+105. [Der Reichsbote, 26 V 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTLLXTWYT6WFX6OOCT7TSPZIQVYUU6C2?issuepage=7) · DE  
+   S. 7, dział „Aus Konitz”: rewizja u handlarza Leskego w Rychnowach. — Odczyt ze skanu · XII 2026
+
+106. [Hohenstein-Ernstthaler Tageblatt, 26 V 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QYS3OKPX5Q7MCTPFUV5Z4GKE7TD3AQG4?issuepage=3) · DE  
+   S. 3, wiadomość z Chojnic z 23 V: „wczoraj” rewizja u Leskego. — Tekst rozpoznany maszynowo · XII 2026
+
+107. [Staatsbürger-Zeitung, 25 V 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/33ZSWBDXWHEP7BVQEVHMT6GL3SNXV7IZ?issuepage=1) · DE  
+   S. 1: ta sama rewizja. Gazeta antysemicka, oskarżała Żydów o zabójstwo w Chojnicach. — Tekst rozpoznany maszynowo · XII 2026
+
+108. [Konitzer Mordaffäre, niemiecka Wikipedia (za Ch. Nonnem i H. W. Smithem)](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re) · DE  
+   Śmierć Ernsta Wintera w Chojnicach w 1900 roku, fałszywe oskarżenie Żydów, sprawa nigdy niewyjaśniona. — Opracowanie wtórne · odczyt XII 2026
+
+109. [Staatsbürger-Zeitung, 4 VI 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6H5AGT3YNDB5ROWBIMLMYVYXHHJLREKZ?issuepage=3) · DE  
+   S. 3, wiadomość z Człuchowa z 2 VI: kamień węgielny kościoła w Rychnowach. — Odczyt ze skanu · XII 2026
+
+110. [Hamburger Echo, 3 I 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4S6PS234MS5427ZEUBAMP33PKCZLBZID?issuepage=2) · DE  
+   S. 2: ceny majątków na wschodzie Prus, wśród nich majątek w Rychnowach. — Odczyt ze skanu · XII 2026
+
+111. [Deutsche Tageszeitung, 8 VIII 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X6QYBGDSMKOEI2UQAKBA7FARH7FMRGJ7?issuepage=4) · DE  
+   S. 4: Rutz z wybudowań Rychnów sprzedaje ziemię karczmarzowi Ewaldowi. — Tekst rozpoznany maszynowo · XII 2026
+
+112. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 31 III 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X74G6I2B422W4TVJGQPWGSPHDUDHF54E?issuepage=5) · DE  
+   S. 5: spis uznanych zbóż do siewu, Köhn z „Richnau-Helle”. — Odczyt ze skanu · XII 2026
+
+113. [Dresdner Nachrichten, 14 IV 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/T32IMRQTKMVUMDQRVXQNETGFOB3EWXOL?issuepage=14) · DE  
+   S. 14, spis upadłości: spadek po Johannesie Köhnie, zgłoszenia do 4 V. — Tekst rozpoznany maszynowo · XII 2026
+
+114. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 23 XI 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NFEZVRXEOZ2OLYMJFUQHZVIASK23IY2W?issuepage=22) · DE  
+   S. 22: data śmierci Köhna i ostatni termin w sprawie upadłości, 15 XII 1928. — Tekst rozpoznany maszynowo · XII 2026
+
+115. [Harburger Tageblatt, 10 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RFSUHGXXJDD3AJ2NQXQWOJG3OK6BW2PW?issuepage=4) · DE  
+   S. 4: pożar domu gminnego krytego strzechą w Rychnowach. — Odczyt ze skanu · XII 2026
+
+116. [Wittener Volkswacht, 10 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/74J25ZCGIJD6O3VBIHT5JUVTM45KNWD2?issuepage=11) · DE  
+   S. 11, wiadomość z Piły z 9 VII: ogień z kuźni, straż ratuje dwa sąsiednie gospodarstwa. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
