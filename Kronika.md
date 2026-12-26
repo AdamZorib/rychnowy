@@ -226,7 +226,7 @@ W październiku 1897 roku gospodarz Franz Warnke zastał na swoim polu dawnego
 
 ### Dwór pod młotkiem
 
-W grudniu 1898 roku sprzedano na przymusowej licytacji gospodarstwo Marii Rahmel, żony Franza Pawlowskiego. Miało prawie 153 hektary. Kupił je za 44 500 marek gospodarz Koehn z Henningsdorfu. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_255_259316/page/n1/mode/1up) [30](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr301/page/n1/mode/1up) Czy to dawny dwór okradzionego sołtysa, nie wiemy.
+W grudniu 1898 roku sprzedano na przymusowej licytacji gospodarstwo Marii Rahmel, żony Franza Pawlowskiego. Miało prawie 153 hektary. Kupił je za 44 500 marek gospodarz Koehn z Henningsdorfu. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_255_259316/page/n1/mode/1up) [30](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr301/page/n1/mode/1up) Czy to dawny dwór okradzionego sołtysa, nie wiemy.
 
 Trzy lata wcześniej gospodarstwo Pawlowskiego spłonęło w tym samym pożarze co kościół. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n2) To najpewniej ta sama rodzina. Czy pożar doprowadził do licytacji, nie wiemy.
 
@@ -238,7 +238,7 @@ We wrześniu 1900 roku Köhn sprzedał grunt w samej wsi komuś ze Śląska. N
 
 ### Wojna
 
-Na listach strat z pierwszej wojny jest około 77 ludzi z Rychnów, w tym piętnastu zabitych. Arthur Rahmel trafił na nie dwa razy. W kwietniu 1918 roku jako ranny, w lipcu jako zabity. [40](https://doi.org/10.5281/zenodo.18330751)
+Na listach strat z pierwszej wojny jest około 77 ludzi z Rychnów, w tym piętnastu zabitych. Arthur Rahmel trafił na nie dwa razy. W kwietniu 1918 roku jako ranny, w lipcu jako zabity. Gustav Ramel był w styczniu 1915 roku wśród zabitych, a później Gustav Rahmel jest cztery razy wśród rannych. To pomyłka albo dwóch ludzi. [40](https://doi.org/10.5281/zenodo.18330751)
 
 ## 1918–1945 · 3:2 i drewniane chodaki
 
@@ -719,7 +719,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Notatka „Schlochau, 18. Okt.”: gospodarz Franz Warnke z Rychnów zraniony nożem na polu brukwi. Strony skanu nie ustalono. — Tekst rozpoznany maszynowo · XII 2026
 
 30. [Danziger Neueste Nachrichten, nr 301, 24 grudnia 1898](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr301/page/n1/mode/1up) · DE  
-   Notatka „Schlochau, 23. December”: licytacja gospodarstwa Pawlowskiego za 44 500 marek. Strony skanu nie ustalono. — Tekst rozpoznany maszynowo · XII 2026
+   Notatka „Schlochau, 23. December”: licytacja gospodarstwa Pawlowskiego za 44 500 marek. Strony skanu nie ustalono. — Tekst rozpoznany maszynowo · XII 2026
 
 31. [Der Gesellige, nr 255, 30 października 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_255_259316/page/n1/mode/1up) · DE  
    Ogłoszenie sądowe: gospodarstwo Marii Rahmel, żony Franza Pawlowskiego, 152,92 ha, termin licytacji 21 XII 1898. Strony skanu nie ustalono. — Tekst rozpoznany maszynowo · XII 2026
@@ -839,7 +839,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Niedziela Palmowa w Rychnowach: kilkumetrowe palmy pod krzyżem na rozstaju. — Tekst rozpoznany maszynowo · XII 2026
 
 70. [B. Gliwka, Burzliwe losy parafii i świątyni, Dziennik Człuchowski, 23 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470) · PL  
-   Dzieje kościoła: pożar 1895, budowa 1901–1902 za 17 500 marek, wikariat 1924, parafia 1973. — Tekst rozpoznany maszynowo · XII 2026
+   Dzieje kościoła: pożar 1895, budowa 1901–1902 za 17 500 marek, wikariat 1924, parafia 1973. — Tekst rozpoznany maszynowo · XII 2026
 
 71. [Rys historyczny – Rychnowy, strona Urzędu Gminy Człuchów](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html) · PL  
    Szkic dziejów bez przypisów: lustracje 1565 i 1624, szkoła 1785, 1821, 1834, 1928, kościół 1901–1902, wojsko 26 II 1945. — Opracowanie wtórne · odczyt XII 2026
