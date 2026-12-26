@@ -20,7 +20,7 @@ Na mapie z 1935 roku pod wsią są dwa jeziora. Jedno nazywa się Schulzen See
 
 ### „Z powodu lekkości ziemi”
 
-Najciekawsze jest dalej. Ziemia była tu słaba, więc komtur sprzedał sołtysowi i mieszkańcom jeszcze szesnaście łanów, poza granicami wsi. Od nich samych czynszu nie było. Za to z każdego innego łanu trzeba było odtąd płacić o jedną czwartą więcej i dawać dwie kury. Obiecał też, że gdyby ktoś kiedyś mierzył wieś, tych szesnastu łanów ma nie liczyć. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Ziemia była tu słaba, więc komtur sprzedał sołtysowi i mieszkańcom jeszcze szesnaście łanów, poza granicami wsi. Od nich samych czynszu nie było. Za to z każdego innego łanu trzeba było odtąd płacić o jedną czwartą więcej i dawać dwie kury. Obiecał też, że gdyby ktoś kiedyś mierzył wieś, tych szesnastu łanów ma nie liczyć. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Pracy dla zamku było trzy dni w roku i tylko na zamkowych polach. Gdyby jej tam zabrakło, wolno było wysłać ludzi gdzie indziej, ale najwyżej pół mili od zamku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -56,7 +56,7 @@ Kościół był, ale wieś straciła własnego proboszcza. W 1617 roku arcybis
 
 Przed 1695 rokiem uderzył w niego piorun „i zrujnował”. Ziemię plebana dzierżawili wtedy Dawid Prich i Marcin Bawenty. Każdy, oprócz pieniędzy, dawał rocznie jedną gęś i cztery kury. [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78) W nowszych opracowaniach czyta się, że kościół spalili Szwedzi. [72](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html) W spisie z 1664 roku nie ma o tym słowa. [6](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-### Jeden
+### Wieś po wojnie ze Szwedami
 
 W 1664 roku, po wojnie ze Szwedami, urzędnicy zapisali: „Gburow bywało 18, teraz nie masz tylko jeden”. Czterech dawnych gburów zostało ogrodnikami i „tylko ręczną odprawują robotę”. Druga karczma „spustoszała”. Kowal dopiero w tym roku przyszedł. [6](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
@@ -156,7 +156,7 @@ W 1847 roku nauczyciel z Chojnic wydał spis dzikich roślin z okolicy. Pod 
 
 W październiku 1848 roku do wsi dotarła cholera. Zachorowały dwie osoby i obie umarły. [19](https://archive.org/details/pbc.gda.pl.Nr_046_74993)
 
-Za jazdę szosą płaciło się myto. W 1856 roku posadę poborcy w Rychnowach dostał emerytowany żandarm Kühn. [21](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=380) W 1868 roku drukowano, że wieś ma 66 domów i 533 mieszkańców. Katolików było niewiele więcej niż ewangelików. [22](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up)
+Za jazdę szosą płaciło się myto. W 1856 roku posadę poborcy w Rychnowach dostał emerytowany żandarm Kühn. [21](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=380)
 
 Kühn miał poprzednika. Wiosną 1853 roku posadę dostał emerytowany wachmistrz żandarmerii Zielke. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZJDPTZBXLB5EF5UZKEET3MBAODMCV6VX?issuepage=4) Najpewniej zastąpił Schmeichela, którego w tym samym roku przeniesiono do Kałdowa pod Malborkiem. [20](https://www.digitale-sammlungen.de/de/view/bsb10694685?page=70) Kühn pobierał myto jeszcze w styczniu 1864 roku. Wydrukowano go wtedy na liście odznaczonych. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CT3WF3OGUWK7FDQAV6CYREIVTMKY2NYK?issuepage=2)
 
@@ -176,7 +176,7 @@ Lista zmarłych z pułku gwardii, druk z 1889 roku. [23](https://www.digitale
 
 ### 585 osób
 
-W 1871 roku spis podał 585 mieszkańców i 75 domów. Katolików było 319, ewangelików 266. Z dorosłych i starszych dzieci 65 osób nie umiało czytać i pisać. [24](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
+Druk z 1868 roku podaje, że wieś miała 66 domów i 533 mieszkańców. Katolików było niewiele więcej niż ewangelików. [22](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) W 1871 roku spis podał 585 mieszkańców i 75 domów. Katolików było 319, ewangelików 266. Z dorosłych i starszych dzieci 65 osób nie umiało czytać i pisać. [24](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
 W 1887 roku do wspólnej szkoły chodziło 133 dzieci. Uczyli je katolik Bernhard Pankonin i ewangelik Emil Stein. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
 
@@ -184,9 +184,9 @@ W 1887 roku do wspólnej szkoły chodziło 133 dzieci. Uczyli je katolik Bernh
 
 W 1878 roku sejm w Berlinie rozpatrywał skargę na okręgi wyborcze. Był w niej zarzut, że wyborcy z Rychnów, żeby zagłosować w Ględowie, muszą przejść przez cudzy okręg. Landrat odpowiedział, że to pomyłka, bo pola Rychnów i Ględowa stykają się na długim odcinku. Komisja przyznała mu rację. [25](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=976) Dwadzieścia lat później był podobny protest. Dwie duże wsie, Rychnowy i Nieżywięć, posłano głosować do małego Brzeźna. Autorzy skargi twierdzili, że zrobiono to celowo, żeby utrudnić głosowanie zwolennikom katolickiej partii Centrum. [35](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
 
-### 11 stycznia 1885 roku
+### Pociąg w śnieżycy
 
-Pociąg wyjechał z Chojnic o 9.14, w gęstą śnieżycę. Niedaleko Rychnów z szyn wypadło wszystkich pięć wagonów osobowych. Lokomotywa ciągnęła je jeszcze kilkaset kroków po nasypie, zanim maszynista zobaczył, co się dzieje, i zatrzymał skład. Nikomu nic się nie stało. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790)
+11 stycznia 1885 roku pociąg wyjechał z Chojnic o 9.14, w gęstą śnieżycę. Niedaleko Rychnów z szyn wypadło wszystkich pięć wagonów osobowych. Lokomotywa ciągnęła je jeszcze kilkaset kroków po nasypie, zanim maszynista zobaczył, co się dzieje, i zatrzymał skład. Nikomu nic się nie stało. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790)
 
 ![„Entgleisung”, czyli wykolejenie](assets/wykolejenie1885.webp)
 
@@ -234,7 +234,7 @@ We wrześniu 1893 roku, około osiemnastego, w Rychnowach wybuchł w nocy du�
 
 Po polsku: większy pożar. Richnau to dawna nazwa Rychnów. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_222_246293/page/n2)
 
-### Nowy kościół
+### Pożar kościoła
 
 W piątek 27 września 1895 roku, po południu, w Rychnowach wybuchł duży pożar. Spłonął drewniany kościół Świętego Krzyża. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n2) [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78) Spłonęły też całe gospodarstwa Pawlowskiego i Domkego, a u Beckera tylne budynki. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n2)
 
@@ -247,14 +247,6 @@ W następnym numerze gazeta podała więcej. Ogień wyszedł ze stodoły Domkeg
 ![„Kamen die Glocken völlig geschmolzen hernieder”](assets/u_dzwony1895.webp)
 
 Po polsku: dzwony spadły całkiem stopione. Druga wiadomość o pożarze kościoła. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_230_257522/page/n2)
-
-Nowy kościół, z czerwonej cegły, z wysoką wieżą, zbudowano w latach 1901–1902 za 17,5 tysiąca marek. [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78) [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470) Ewangelicy ze wsi w 1899 roku zmienili parafię. Woleli należeć do Człuchowa, bo do Chojnic mieli prawie dwa razy dalej. [36](https://archive.org/details/pbc.gda.pl.Nr_043_73002) [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_287_259531)
-
-![Kościół na wzgórzu](assets/kosciol2007.webp)
-
-Schody, brama z napisem i wieża z lat 1901–1902. Zdjęcie: Przemysław Jahr, domena publiczna, Wikimedia Commons. [74](https://commons.wikimedia.org/wiki/File:Rychnowy_church.jpg)
-
-Kamień węgielny położono w czwartek, najpewniej 30 maja 1901 roku. Nowy kościół miał stanąć na miejscu starego. Gazeta nazwała go „kościółkiem”. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6H5AGT3YNDB5ROWBIMLMYVYXHHJLREKZ?issuepage=3)
 
 ### Forma z brukwi
 
@@ -272,11 +264,25 @@ W grudniu 1898 roku sprzedano na przymusowej licytacji gospodarstwo Marii Rahm
 
 Trzy lata wcześniej gospodarstwo Pawlowskiego spłonęło w tym samym pożarze co kościół. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n2) To najpewniej ta sama rodzina. Czy pożar doprowadził do licytacji, nie wiemy.
 
+### Ewangelicy zmieniają parafię
+
+W 1899 roku ewangelicy ze wsi zmienili parafię. Woleli należeć do Człuchowa niż do Chojnic, bo do Chojnic mieli prawie dwa razy dalej. [36](https://archive.org/details/pbc.gda.pl.Nr_043_73002) [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_287_259531)
+
 ### Rewizja u handlarza
 
 W marcu 1900 roku zabito w Chojnicach gimnazjalistę Ernsta Wintera. Antysemici, czyli ludzie wrodzy Żydom, rozgłaszali, że chłopca zabili Żydzi dla swoich obrzędów. To było kłamstwo, powtarzane w Europie od średniowiecza. Sprawcy nigdy nie znaleziono. [109](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re) Policja szukała także po wsiach. 22 albo 23 maja przeszukała w Rychnowach dom handlarza Leskego. Jedna z gazet dodała, że „o ile wiemy”, jest Żydem. Podobno zabrano kilka rzeczy. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTLLXTWYT6WFX6OOCT7TSPZIQVYUU6C2?issuepage=7) [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QYS3OKPX5Q7MCTPFUV5Z4GKE7TD3AQG4?issuepage=3) Co to było, czego szukano i kto kazał zrobić rewizję, gazety nie napisały.
 
 Gazety, które oskarżały Żydów, wydrukowały tę wiadomość obok swoich podejrzeń. Żadnego dowodu przeciw Leskemu nie podały. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/33ZSWBDXWHEP7BVQEVHMT6GL3SNXV7IZ?issuepage=1) Nie znaleźliśmy śladu, żeby go o cokolwiek oskarżono.
+
+### Nowy kościół
+
+Kamień węgielny nowego kościoła położono w czwartek, najpewniej 30 maja 1901 roku. Miał stanąć na miejscu tego, który spłonął w 1895 roku. Gazeta nazwała go „kościółkiem”. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6H5AGT3YNDB5ROWBIMLMYVYXHHJLREKZ?issuepage=3)
+
+Kościół z czerwonej cegły, z wysoką wieżą, zbudowano w latach 1901–1902 za 17,5 tysiąca marek. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470)
+
+![Kościół na wzgórzu](assets/kosciol2007.webp)
+
+Schody, brama z napisem i wieża z lat 1901–1902. Zdjęcie: Przemysław Jahr, domena publiczna, Wikimedia Commons. [74](https://commons.wikimedia.org/wiki/File:Rychnowy_church.jpg)
 
 ### Cegły i mleko
 
@@ -292,7 +298,7 @@ Na początku stycznia 1914 roku gazeta podała, że majątek w Rychnowach zmie
 
 8 sierpnia, tydzień po wybuchu wojny, inna gazeta napisała o drugiej sprzedaży. Rutz z wybudowań Rychnów oddał swoją ziemię za 106 000 marek karczmarzowi Ewaldowi spod Wałcza. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X6QYBGDSMKOEI2UQAKBA7FARH7FMRGJ7?issuepage=4)
 
-### Wojna
+### Listy strat
 
 Na listach strat z pierwszej wojny jest około 77 ludzi z Rychnów, w tym piętnastu zabitych. Arthur Rahmel trafił na nie dwa razy. W kwietniu 1918 roku jako ranny, w lipcu jako zabity. Gustav Ramel był w styczniu 1915 roku wśród zabitych, a później Gustav Rahmel jest cztery razy wśród rannych. To pomyłka albo dwóch ludzi. [41](https://doi.org/10.5281/zenodo.18330751)
 
@@ -305,10 +311,6 @@ Po 1920 roku wieś została w Niemczech, ale granica z Polską stanęła kilk
 ![Wieś przy szosie numer 1](assets/mapa1935.webp)
 
 Na prawo u góry Kreuz-Berg, na dole Schulzen See, Jezioro Sołtysie. [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
-
-W 1925 roku mieszkało tu 660 osób. [42](http://web.archive.org/web/2016/http://gemeinde.richnau.kreis-schlochau.de/) Dwa lata później wspólna szkoła dla katolików i ewangelików miała dwie klasy i 69 dzieci. Uczyło dwóch nauczycieli, każdy innego wyznania. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
-
-W styczniu 1932 roku Bruno Giersche opisał stary zwyczaj z Rychnów i trzech innych wsi powiatu. Pisał, że takie zwyczaje wciąż żyją. Artykuł wyszedł w dodatku do pisma „Ostland”. Wydawał je niemiecki związek, który chciał odzyskać ziemie oddane Polsce. W sylwestra gospodarz sypał w kąt trochę owsa albo grochu dla myszy, żeby zostawiły jego zbiory w spokoju. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192/page/n6) Więcej jest o tym w [kronice Kiełpina](https://adamzorib.github.io/kielpin/#myszy).
 
 ### Prąd dla wsi
 
@@ -324,13 +326,21 @@ Johannes Köhn z Helle, najpewniej ten sam człowiek, zmarł 20 listopada 1927�
 
 W 1924 roku w Rychnowach powstał samodzielny wikariat. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470) Wieś znowu miała księdza na miejscu, choć nie była jeszcze parafią. Takiego księdza nazywano kuratusem. Kalendarz powiatowy na 1928 rok podaje jego nazwisko: Witt. [44](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/)
 
+### Wspólna szkoła
+
+W 1925 roku mieszkało tu 660 osób. [42](http://web.archive.org/web/2016/http://gemeinde.richnau.kreis-schlochau.de/) Dwa lata później wspólna szkoła dla katolików i ewangelików miała dwie klasy i 69 dzieci. Uczyło dwóch nauczycieli, każdy innego wyznania. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
+
 ### Pożar domu gminnego
 
 W lipcu 1930 roku zapaliło się w Rychnowach u kowala. Ogień przeszedł na sąsiedni dom gminny, kryty strzechą. Podobno dach zajął się od płonących wiórów z komina kuźni. Dwie osoby zginęły. Straż uratowała dwa sąsiednie gospodarstwa. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RFSUHGXXJDD3AJ2NQXQWOJG3OK6BW2PW?issuepage=4) [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/74J25ZCGIJD6O3VBIHT5JUVTM45KNWD2?issuepage=11) Wiadomość wysłano z Piły 9 lipca. Którego dnia się paliło, nie napisano.
 
 Dom należący do całej wsi spłonął też w 1833 roku.
 
-### Mecz
+### Owies dla myszy
+
+W styczniu 1932 roku Bruno Giersche opisał stary zwyczaj z Rychnów i trzech innych wsi powiatu. Pisał, że takie zwyczaje wciąż żyją. Artykuł wyszedł w dodatku do pisma „Ostland”. Wydawał je niemiecki związek, który chciał odzyskać ziemie oddane Polsce. W sylwestra gospodarz sypał w kąt trochę owsa albo grochu dla myszy, żeby zostawiły jego zbiory w spokoju. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192/page/n6) Więcej jest o tym w [kronice Kiełpina](https://adamzorib.github.io/kielpin/#myszy).
+
+### Mecz przez granicę
 
 Wiosną 1932 roku piłkarze z Człuchowa i Rychnów zagrali na stadionie miejskim w Chojnicach. W polskiej gazecie nazwano ich „niemiecką drużyną Schlochau-Richnau”. Chojniczanka wygrała 3:2. [45](https://polona.pl/preview/58c3367f-f10a-4da1-b791-cfd4aec779ea) Strzelców bramek gazeta nie podała.
 
@@ -342,7 +352,7 @@ Notatka w warszawskiej gazecie „Dzień Dobry”. [45](https://polona.pl/previ
 
 W sierpniu 1939 roku sąd nadzwyczajny w Pile skazał młodego Niemca z Rychnów na sześć miesięcy więzienia. Göring przemawiał wcześniej do legionu Condor, czyli niemieckich lotników i żołnierzy, którzy walczyli w Hiszpanii. Przy tej okazji młody człowiek ostro skrytykował politykę Hitlera. Podała to polska gazeta, za gazetami z Niemiec. [133](https://archive.org/details/kpbc.umk.pl.publikacja39189_186365/page/n3) Nazwiska ani powiatu nie podała. Najpewniej chodzi o nasze Rychnowy, bo tuż obok jest wyrok na mieszkańca [Polnicy](https://adamzorib.github.io/polnica/#wyrok1939). Co młody człowiek dokładnie powiedział, nie wiemy.
 
-### Osiemnaście dni
+### Ksiądz z Rychnów za dawną granicą
 
 Po napaści na Polskę Hitler postanowił zniszczyć polskie duchowieństwo. Na miejsce polskich księży mieli przychodzić niemieccy. W wielu parafiach za dawną granicą brakowało księży. [94](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=50) 9 maja 1940 roku kuratus Aust, ksiądz z Rychnów, dostał pozwolenie, żeby spowiadać i głosić kazania w diecezji chełmińskiej. Miał też odprawiać msze w parafii, którą Niemcy nazywali „Kgl. Neukirch”. To najpewniej Nowa Cerkiew koło Chojnic. Trwało to do 27 maja, kiedy sprawę urządzono inaczej. [94](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=50)
 
@@ -356,7 +366,7 @@ Był z nimi Polak z Sosnowca, który pasł krowy. Gospodarz poskarżył się n
 
 Latem 1941 albo 1942 roku Niemcy powiesili w Rychnowach Aleksandra Szczepańskiego z Żyrardowa. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71967) „Musieliśmy też być obecni przy wieszaniu jednego z Polaków w Rychnowach”, mówił Zdzisław. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67585) Najpewniej chodziło o tego samego człowieka. W latach siedemdziesiątych śledczy szukali świadków przez gazetę. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70626) [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71967)
 
-### Luty 1945
+### Wchodzi Armia Czerwona
 
 26 lutego 1945 roku wieś zajęły wojska radzieckiej 19. Armii. [72](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html)
 
@@ -377,6 +387,8 @@ W marcu 1947 roku dziennik urzędowy ze Szczecina wydrukował wykaz przedsięb
 ### 104 rodziny
 
 We wrześniu 1947 roku mieszkało w Rychnowach 85 rodzin polskich i 19 ukraińskich. [51](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Ukraińców przywieziono tu w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). Pod koniec tego lata wędrowali przez Rychnowy harcerze z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) Wcześniej pod Nieżywięciem [obrzucono ich kamieniami](https://adamzorib.github.io/niezywiec/#harcerze).
+
+### Siedziba gromady i PGR
 
 W 1954 roku wieś została siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada) razem z Nieżywięciem i Brzeźnem. Rada miała dziewięcioro członków, w tym dwie kobiety, Bronisławę Augustowską i Helenę Narloch. [52](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) [53](https://polona.pl/preview/1363b9ec-9153-4de0-8f89-fa3520c33772) Gromada przetrwała siedem lat. [55](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) Spółdzielnię rolniczą „Dobrobyt” rozwiązano już w 1957 roku. [54](https://polona.pl/preview/13afa7f4-2bfd-49b6-8931-ac99204d8ee6)
 
@@ -402,15 +414,21 @@ Około 1965 roku do Rychnów przyjechało młode małżeństwo plastyków po st
 
 „Sądziłem, że będzie tu duże zapotrzebowanie na plastykę. Nie sprawdziło się”, powiedział po czterech latach. Mieszkał już wtedy w Człuchowie. Dziennikarka znalazła jego adres w katalogu międzynarodowego biennale ekslibrisów, wśród nagrodzonych. W Człuchowie nikt się nim przed nią nie pochwalił. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69873)
 
+### Nowa centrala i poranne głosowanie
+
+W styczniu 1968 roku wieś miała już automatyczną centralę telefoniczną. Od 14 stycznia dzwoniło się do niej przez nowy numer, 66. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68046)
+
+1 czerwca 1969 roku były wybory. O 6.20 rano głos oddało w Rychnowach już 22 procent uprawnionych i trafiło to do gazety. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69875)
+
 ### Znowu parafia
 
-W styczniu 1968 roku wieś miała już automatyczną centralę telefoniczną. Od 14 stycznia dzwoniło się do niej przez nowy numer, 66. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68046) W 1973 roku z wikariatu zrobiono parafię. Po ponad 350 latach Rychnowy znów miały własną. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470) W 1980 roku kościół powiększono. [72](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html)
+W 1973 roku z wikariatu zrobiono parafię. Po ponad 350 latach Rychnowy znów miały własną. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470) W 1980 roku kościół powiększono. [72](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html)
 
 ### Ojciec i dwaj synowie
 
-1 czerwca 1969 roku były wybory. O 6.20 rano głos oddało w Rychnowach już 22 procent uprawnionych i trafiło to do gazety. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69875) W 1973 roku ojciec i dwaj synowie Turzyńscy łączyli siły na dwóch gospodarstwach. W jednym mieli dziesięć krów, w drugim planowali nowoczesną fermę. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73404)
+W 1973 roku ojciec i dwaj synowie Turzyńscy łączyli siły na dwóch gospodarstwach. W jednym mieli dziesięć krów, w drugim planowali nowoczesną fermę. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73404)
 
-### Miało być jeden raz
+### Zespół „Szczęśliwa trzynastka”
 
 W 1997 roku grupa mieszkańców chciała zaśpiewać proboszczowi, który od dwudziestu lat był księdzem. Jeden raz, w prezencie. Zaśpiewali jednak znowu. Na jednym z pierwszych występów ksiądz ich policzył i powiedział: „szczęśliwa trzynastka”. Tak już zostało. Po dziesięciu latach zespół miał za sobą 94 występy. Śpiewały prawie same kobiety. Jedyny mężczyzna grał na gitarze. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
 
@@ -426,13 +444,13 @@ Innym gospodarz rysował plany wycieczek rowerowych. Kiedy padało, zapraszał n
 
 ### 650 lat
 
-Latem 2001 roku wieś świętowała rocznicę dokumentu Henryka. Rycerze z czarnymi krzyżami występowali tylko na scenie. Na placu walczyli karatecy. „Po dzisiejszym dniu ludzie będą mówili, że Człuchów leży koło Rychnów”, zażartował burmistrz Człuchowa. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67598)
+Latem 2001 roku wieś świętowała rocznicę dokumentu sołtysa Henryka z 1351 roku. Rycerze z czarnymi krzyżami występowali tylko na scenie. Na placu walczyli karatecy. „Po dzisiejszym dniu ludzie będą mówili, że Człuchów leży koło Rychnów”, zażartował burmistrz Człuchowa. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67598)
 
 ### Siłownia w szkole
 
 We wrześniu 2002 roku gazeta opisała szkołę w Rychnowach. Zaczęła działać 1 września 1945 roku i miała 22 uczniów. W 1970 roku dobudowano pawilon z siedmioma klasami, a w 1998 roku trzy sale. W 2002 roku uczyło się tu 165 dzieci, a 38 chodziło do zerówki. Były dwie pracownie komputerowe i siłownia, jedna z nielicznych w szkołach powiatu. Sala gimnastyczna była tylko zastępcza. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67419)
 
-### Trzy godziny na drodze
+### Rolnicy blokują drogę
 
 W środę 12 lutego 2003 roku około trzydziestu rolników przez trzy godziny blokowało drogę w Rychnowach. Chcieli poprzeć protesty rolników w całej Polsce. Co piętnaście minut przepuszczali samochody. Policja nie interweniowała, bo nie było potrzeby. Gazeta rozmawiała z rolnikami z [Dębnicy](https://adamzorib.github.io/debnica/) i Jęcznik. Blokada sprzed czterech lat była dużo większa. Na następny dzień zapowiadano drugą, koło firmy Canpol. Gazeta nazwała ją protestem Samoobrony. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74536)
 
@@ -454,19 +472,21 @@ Zimą 2007 roku kilkudziesięcioro dzieci zagrało w szkole człuchowskie lege
 
 ### Ojciec na rowerze
 
-Helena Żmuda z Rychnów, ta sama, najpewniej, która wygrała zawody w 1965 roku, przez kilkadziesiąt lat szukała ojca. Tomasz Witczak był komendantem posterunku policji w Chojnicach. W 1938 roku na dworcu stanął tam pociąg z Żydami, których wyrzucili Niemcy. Polska nie chciała ich wpuścić. Witczak brał z domu chleb i im nosił. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82495) Ostatni raz widziała go 3 września 1939 roku, u wuja w Tupadłach koło Inowrocławia. Przyjechał rowerem z Chojnic i przywiózł rodzinie pensję. „Zdejmij mundur, przebierz się i uciekaj”, namawiał go wuj. Odpowiedział, że to niemożliwe. Wiózł jeszcze pieniądze dla swoich policjantów. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82495)
+Helena Żmuda z Rychnów, najpewniej ta sama, która wygrała zawody w 1965 roku, przez kilkadziesiąt lat szukała ojca. Tomasz Witczak był komendantem posterunku policji w Chojnicach. W 1938 roku na dworcu stanął tam pociąg z Żydami, których wyrzucili Niemcy. Polska nie chciała ich wpuścić. Witczak brał z domu chleb i im nosił. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82495) Ostatni raz widziała go 3 września 1939 roku, u wuja w Tupadłach koło Inowrocławia. Przyjechał rowerem z Chojnic i przywiózł rodzinie pensję. „Zdejmij mundur, przebierz się i uciekaj”, namawiał go wuj. Odpowiedział, że to niemożliwe. Wiózł jeszcze pieniądze dla swoich policjantów. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82495)
 
 W 1990 roku Czerwony Krzyż napisał, że był jeńcem w Ostaszkowie i najpewniej zginął. Pewność przyszła dopiero na początku 2008 roku. Rosjanie go zamordowali. Leży w Miednoje. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82495)
 
-### Brakujące trzysta metrów
+### Boisko dla szkoły
+
+W kwietniu 2010 roku gazeta zapowiadała boisko ze sztuczną trawą dla szkoły w Rychnowach, z trybuną na sto osób. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621)
+
+### Ścieżka do Człuchowa
 
 W lipcu 2010 roku gazeta pisała, że zaczęła się budowa ścieżki dla pieszych i rowerów z Człuchowa do Rychnów. Miała kosztować ponad 815 tysięcy złotych. Płaciła państwowa dyrekcja dróg, a projekt opłaciła gmina. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82636)
 
 Pod koniec października nowy odcinek już był. Czytelnik zauważył jednak przerwę. Między klubem żeglarskim w Człuchowie a restauracją przy szosie brakowało około trzystu metrów ścieżki i trzeba było iść poboczem. Burmistrz Człuchowa odpowiedział, że to słuszna uwaga, ale droga należy do dyrekcji dróg, a ten kawałek leży w gminie wiejskiej. Sekretarz gminy obiecał rozmowy z dyrekcją. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82651) Czy przerwę zamknięto, nie wiemy.
 
-Wcześniej, w kwietniu 2010 roku, gazeta zapowiadała też boisko ze sztuczną trawą dla szkoły w Rychnowach, z trybuną na sto osób. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621)
-
-### „Świrek”
+### Szkolna gazetka „Świrek”
 
 W marcu 2001 roku wyszedł pierwszy numer szkolnej gazetki w Rychnowach. Nazywała się „Świrek” i ukazywała się raz w miesiącu. W roku szkolnym 2007/08 miała tytuł „Gazetka szkolna”, a od października 2008 roku „Co słychać w szkole?”. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82662)
 
@@ -528,8 +548,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1848** — Cholera: dwie osoby chore, obie umierają. [19](https://archive.org/details/pbc.gda.pl.Nr_046_74993)
 
-**28 II 1853** — Tego dnia ogiery z Kwidzyna mają być na najdalszej stacji. Czy to Rychnowy, nie wiemy. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BBT5XBNQQ5FP57FU76DZABBLVKHNLPTR?issuepage=3)
-
 **1856** — Myto na szosie pobiera były żandarm Kühn. [21](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=380)
 
 **1863** — Johann Kleist chce zbudować cegielnię. [93](https://archive.org/details/pbc.gda.pl.Nr_19_74761/page/n3)
@@ -552,37 +570,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2 XII 1895** — W Piekle mieszkają 32 osoby. [34](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
-**początek 1897** — Roztopiony ołów pryska chłopcu w oczy. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_035_264007/page/n4)
-
-**16 X 1897** — Kłótnia na polu Franza Warnkego. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.247.14042943/page/n1/mode/1up)
-
 **XII 1898** — Gospodarstwo Marii Rahmel idzie na licytację. [31](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr301/page/n1/mode/1up)
 
 **1899** — Ewangelicy przechodzą do parafii w Człuchowie. [36](https://archive.org/details/pbc.gda.pl.Nr_043_73002)
 
 **V 1900** — Po zabójstwie w Chojnicach i kłamliwych oskarżeniach Żydów policja przeszukuje dom handlarza Leskego. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTLLXTWYT6WFX6OOCT7TSPZIQVYUU6C2?issuepage=7)
 
-**IX 1900** — Köhn sprzedaje grunt pod mleczarnię. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_217_260894/page/n4)
-
 **30 V 1901** — Najpewniej tego dnia położono kamień węgielny kościoła. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6H5AGT3YNDB5ROWBIMLMYVYXHHJLREKZ?issuepage=3)
 
 **1902** — Kończy się budowa nowego kościoła. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470)
-
-**I 1914** — Majątek Nelkego sprzedany za 145 000 marek. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4S6PS234MS5427ZEUBAMP33PKCZLBZID?issuepage=2)
 
 **VII 1918** — Arthur Rahmel na liście zabitych. [41](https://doi.org/10.5281/zenodo.18330751)
 
 **5 IX 1921** — Statut spółdzielni, która ma sprowadzać prąd. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VMKRWFV2WQRWXBENPZWBNRKKDSF6FPHH?issuepage=23)
 
-**III 1922** — Pszenica Köhna z Helle na liście ziarna do siewu. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X74G6I2B422W4TVJGQPWGSPHDUDHF54E?issuepage=5)
-
 **1924** — W Rychnowach powstaje samodzielny wikariat. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470)
 
-**16 VII 1925** — Gazeta drukuje rysunek „Krzyżowa Góra w powiecie człuchowskim”. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGLCRTWTZOKKKOKYDSM4VLYHKAMLSPZX?issuepage=13)
-
 **1927** — Wspólna szkoła ma 69 dzieci. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
-
-**20 XI 1927** — Umiera Johannes Köhn z Helle. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NFEZVRXEOZ2OLYMJFUQHZVIASK23IY2W?issuepage=22)
 
 **VII 1930** — Od kuźni zapala się dom gminny, giną dwie osoby. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RFSUHGXXJDD3AJ2NQXQWOJG3OK6BW2PW?issuepage=4) [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/74J25ZCGIJD6O3VBIHT5JUVTM45KNWD2?issuepage=11)
 
@@ -594,7 +598,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1941** — Zdzisław z Żyrardowa trafia do pracy przymusowej. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67585)
 
-**1942** — Telefony na wybudowaniach i w osadzie Helle. [99](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1310)
+**1941 albo 1942** — Niemcy wieszają we wsi robotnika przymusowego, Aleksandra Szczepańskiego. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71967)
 
 **26 II 1945** — Wieś zajmuje radziecka 19. Armia. [72](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html)
 
@@ -608,19 +612,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1957** — Rozwiązanie spółdzielni „Dobrobyt”. [54](https://polona.pl/preview/13afa7f4-2bfd-49b6-8931-ac99204d8ee6)
 
-**1959** — Pierwszy wyścig kolarza, który w 2007 roku gospodarował w Rychnowach. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82261)
-
 **12 IX 1965** — Puchar na pierwszych mistrzostwach okręgu w łucznictwie. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65947)
 
 **IX 1965** — Rychnowy wygrywają mistrzostwa powiatu w łucznictwie. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65981)
 
 **IX 1967** — „Orzeł” wicemistrzem Polski juniorów. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66756)
 
-**14 I 1968** — Automatyczna centrala we wsi dostaje nowy numer, 66. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68046)
-
 **VII 1968** — Łucznik z Rychnów wicemistrzem Polski młodzików. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68638)
-
-**1 VI 1969** — O 6.20 rano głosowało już 22 procent. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69875)
 
 **1970** — W Rychnowach nie ma ziemi pierwszej ani drugiej klasy. [63](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
@@ -628,15 +626,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 2000** — Kolonie językowe z nauczycielką z Ameryki. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59871)
 
-**VI 2001** — Gazeta opisuje gospodarstwo, do którego przyjeżdżają letnicy. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67597)
-
 **VII 2001** — Gazeta opisuje obchody 650-lecia wsi. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67598)
 
 **12 II 2003** — Rolnicy przez trzy godziny blokują drogę. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74536)
 
 **V 2004** — Saperzy wyjmują bombę z drogi, którą jeździli rolnicy. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
-
-**II 2005** — Gazeta: rodzice kupili szkole piętnaście par sanek. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81768)
 
 **IV 2006** — Siedmiometrowa palma idzie pod krzyż. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81578)
 
@@ -647,8 +641,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **II 2008** — Helena Żmuda opowiada o ojcu. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82495)
 
 **X 2010** — Gazeta o przerwie w nowej ścieżce do Człuchowa. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82651)
-
-**XI 2010** — Gazeta opisuje szkolną gazetkę, która wychodzi od 2001 roku. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82662)
 
 ## Liczby, nazwy, osoby
 
