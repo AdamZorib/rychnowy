@@ -610,7 +610,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1823 | 242 | Rok wydania spisu miejscowości. [12](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=151) |
 | 1847 | 281 | 42 domy. Rok wydania leksykonu, dane są starsze. [18](https://www.digitale-sammlungen.de/de/view/bsb11416183?page=506) |
-| przed 1867 | 533 | 66 domów. 258 ewangelików, 275 katolików. Druk z 1868 roku. [22](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) |
+| 1864 | 533 | 66 domów. 258 ewangelików, 275 katolików. Druk z 1868 roku. [22](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) |
 | 1867 | 535 | Spis powszechny. [24](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1871 | 585 | 75 domów. 266 ewangelików, 319 katolików. [24](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1880 | 672 | Za leksykonem z 1883 roku. [26](https://www.digitale-sammlungen.de/de/view/bsb11609055?page=412) |
