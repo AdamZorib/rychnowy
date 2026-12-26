@@ -134,7 +134,7 @@ W 1833 roku spłonęło sześć domów, pięć stodół i trzy budynki dla zw
 
 Wykaz szkód ogniowych. Ostatni wiersz, „Die Kommune”, to dom całej wsi. [15](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=195)
 
-Osiem lat później cała wieś ogłosiła, że chce zbudować wiatrak na polach od strony [Ględowa](https://adamzorib.github.io/gledowo/). Kto miał coś przeciwko temu, dostał osiem tygodni na sprzeciw. [16](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=748)
+Osiem lat później cała wieś ogłosiła, że chce zbudować wiatrak na polach od strony Ględowa. Kto miał coś przeciwko temu, dostał osiem tygodni na sprzeciw. [16](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=748)
 
 ### Konie sołtysa Rahmela
 
@@ -182,7 +182,7 @@ W 1887 roku do wspólnej szkoły chodziło 133 dzieci. Uczyli je katolik Bernh
 
 W 1878 roku sejm w Berlinie rozpatrywał skargę na okręgi wyborcze. Był w niej zarzut, że wyborcy z Rychnów, żeby zagłosować w Ględowie, muszą przejść przez cudzy okręg. Landrat odpowiedział, że to pomyłka, bo pola Rychnów i Ględowa stykają się na długim odcinku. Komisja przyznała mu rację. [24](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=976) Dwadzieścia lat później był podobny protest. Dwie duże wsie, Rychnowy i [Nieżywięć](https://adamzorib.github.io/niezywiec/), posłano głosować do małego Brzeźna. Autorzy skargi twierdzili, że zrobiono to celowo, żeby utrudnić głosowanie zwolennikom katolickiej partii Centrum. [34](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
 
-### 12 stycznia 1885 roku
+### 11 stycznia 1885 roku
 
 Pociąg wyjechał z Chojnic o 9.14, w gęstą śnieżycę. Niedaleko Rychnów z szyn wypadło wszystkich pięć wagonów osobowych. Lokomotywa ciągnęła je jeszcze kilkaset kroków po nasypie, zanim maszynista zobaczył, co się dzieje, i zatrzymał skład. Nikomu nic się nie stało. [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790)
 
@@ -190,7 +190,7 @@ Pociąg wyjechał z Chojnic o 9.14, w gęstą śnieżycę. Niedaleko Rychnów
 
 Notatka z Człuchowa w gazecie toruńskiej. [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790)
 
-Około dwudziestu pasażerów przesadzono do wagonu bagażowego, bo tylko on został na torach. Tak dojechali do Człuchowa. Kto chciał jechać dalej, czekał do wieczora. [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790) Druga wersja, w tej samej gazecie, mówi o okolicach Brzeźna. Dziesięć lat później kolej przejmowała tu pasy pól pod osłony od śniegu. [32](https://archive.org/details/pbc.gda.pl.Nr_015_76221)
+Około dwudziestu pasażerów przesadzono do wagonu bagażowego, bo tylko on został na torach. Tak dojechali do Człuchowa. Kto chciał jechać dalej, czekał do wieczora. [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790) Druga wersja, w tej samej gazecie, mówi o okolicach Brzeźna. [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790) Gazeta z Torunia podała datę 12 stycznia. Berlińska wydrukowała jednak wiadomość o tym pociągu z 11 stycznia, więc jej data jest pewniejsza. Według niej stało się to koło [Ględowa](https://adamzorib.github.io/gledowo/), a podróżnych zabrała druga lokomotywa. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRSKAPCZKCWL33EVCESUXEOBAS5BXYG5?issuepage=2) Dziesięć lat później kolej przejmowała tu pasy pól pod osłony od śniegu. [32](https://archive.org/details/pbc.gda.pl.Nr_015_76221)
 
 ### Burza
 
@@ -466,7 +466,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1878** — Skarga na drogę do urny w Ględowie okazuje się pomyłką. [24](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=976)
 
-**12 I 1885** — Pociąg wypada z szyn w śnieżycy. [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790)
+**11 I 1885** — Pociąg wypada z szyn w śnieżycy. [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790) [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRSKAPCZKCWL33EVCESUXEOBAS5BXYG5?issuepage=2)
 
 **8 VI 1885** — Piorun zabija parobka, dwa konie i źrebię. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331463/page/n1/mode/1up)
 
@@ -711,7 +711,7 @@ W tę stronę szli wyborcy. [24](https://www.digitale-sammlungen.de/de/view/bsb
 
 Rychnowy, bis 1945 Richnau, liegt fünf Kilometer östlich von Schlochau an der alten Reichsstraße 1. Am 11. April 1351 stellte der Komtur Ludolf Hake die Handfeste aus, die sein verstorbener Vorgänger Johannes von Barkenfelde versprochen hatte. Das Dorf bekam 79 Hufen. Wegen des leichten Bodens verkaufte der Komtur den Bewohnern 16 Hufen dazu, gegen höheren Zins. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-1570 waren 16 Hufen durch die Pest verödet, 37 weitere lagen leer. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n238/mode/1up) 1664 war von achtzehn Bauern einer übrig. [6](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) 1826 errichtete man beim Bau der Chaussee auf dem Teufelsberg ein hohes schwarzes Kreuz. [14](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=572) Am 12. Januar 1885 entgleiste bei Richnau im Schneesturm der Zug von Konitz nach Schlochau. Verletzt wurde niemand. [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790) Die heutige Kirche stammt aus den Jahren 1901 und 1902. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470)
+1570 waren 16 Hufen durch die Pest verödet, 37 weitere lagen leer. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n238/mode/1up) 1664 war von achtzehn Bauern einer übrig. [6](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) 1826 errichtete man beim Bau der Chaussee auf dem Teufelsberg ein hohes schwarzes Kreuz. [14](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=572) Am 11. Januar 1885 entgleiste bei Richnau im Schneesturm der Zug von Konitz nach Schlochau. Verletzt wurde niemand. [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790) [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRSKAPCZKCWL33EVCESUXEOBAS5BXYG5?issuepage=2) Die heutige Kirche stammt aus den Jahren 1901 und 1902. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470)
 
 Einwohner: 585 im Jahr 1871, 692 im Jahr 1885, 711 im Jahr 1895, 689 im Jahr 1910, 660 im Jahr 1925. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [41](http://web.archive.org/web/2016/http://gemeinde.richnau.kreis-schlochau.de/)
 
@@ -1071,6 +1071,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 117. [Der Rottumbote, 16 VII 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGLCRTWTZOKKKOKYDSM4VLYHKAMLSPZX?issuepage=13) · DE  
    S. 13, artykuł o prowincji Grenzmark Posen-Westpreußen z rysunkami Roberta Budzinskiego (1874–1955), między innymi „Der Kreuzberg im Kreise Schlochau”. — Odczyt ze skanu · XII 2026
+
+118. [National-Zeitung (Berlin), 12 I 1885](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRSKAPCZKCWL33EVCESUXEOBAS5BXYG5?issuepage=2) · DE  
+   s. 2: wiadomość ze Szczecinka z 11 stycznia o pociągu z Chojnic wykolejonym w śniegu koło Ględowa — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
