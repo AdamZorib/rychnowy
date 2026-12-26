@@ -364,6 +364,10 @@ Na powojennej liście zaginionych jest rolnik Heinrich Teichgräber z Rychnów.
 
 ## Od 1945 · Łucznicy, plastycy i trzynastka
 
+### Młyn i piekarnia
+
+W marcu 1947 roku dziennik urzędowy ze Szczecina wydrukował wykaz przedsiębiorstw, które przechodziły na własność państwa. Z Rychnów jest tam piekarnia, bez nazwiska właściciela. Jest też młyn elektryczny w „Rychnowie”, który miał Paul „Brendenburg”. [134](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) Najpewniej chodzi o Rychnowy.
+
 ### 104 rodziny
 
 We wrześniu 1947 roku mieszkało w Rychnowach 85 rodzin polskich i 19 ukraińskich. [51](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Ukraińców przywieziono tu w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja).
@@ -565,6 +569,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **26 II 1945** — Wieś zajmuje radziecka 19. Armia. [72](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html)
 
 **1 IX 1945** — Rusza polska szkoła, 22 uczniów. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67419)
+
+**15 III 1947** — Młyn i piekarnia na wykazie przedsiębiorstw, które przejmuje państwo. [134](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
 
 **14 IX 1947** — 85 rodzin polskich i 19 ukraińskich. [51](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -1179,6 +1185,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 133. [Dziennik Bydgoski, 19 VIII 1939](https://archive.org/details/kpbc.umk.pl.publikacja39189_186365/page/n3) · PL  
    S. 4: trzy wyroki sądu nadzwyczajnego w Pile, za gazetami niemieckimi. — Odczyt ze skanu · XII 2026
+
+134. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
+   Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 158, nr 4148: młyn elektryczny, „Rychnowo”, Brendenburg Paul; s. 147, nr 3740: piekarnia, „Richenau, Rychnowy”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
