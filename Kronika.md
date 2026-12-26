@@ -52,7 +52,7 @@ W 1570 roku pisarz podatkowy zanotował po łacinie, że szesnaście łanów �
 
 ### Co czwarta niedziela
 
-Kościół był, ale wieś straciła własnego proboszcza. W 1617 roku arcybiskup połączył Rychnowy z [Kiełpinem](https://adamzorib.github.io/kielpin/) i [Polnicą](https://adamzorib.github.io/polnica/) w jedną parafię. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) W 1653 roku nabożeństwo odprawiano co czwartą niedzielę. Kościół miał ściany z belek i gliny, jeden ołtarz i dwa dzwony. [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78)
+Kościół był, ale wieś straciła własnego proboszcza. W 1617 roku arcybiskup połączył Rychnowy z Kiełpinem i [Polnicą](https://adamzorib.github.io/polnica/) w jedną parafię. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) W 1653 roku nabożeństwo odprawiano co czwartą niedzielę. Kościół miał ściany z belek i gliny, jeden ołtarz i dwa dzwony. [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78)
 
 Przed 1695 rokiem uderzył w niego piorun „i zrujnował”. Ziemię plebana dzierżawili wtedy Dawid Prich i Marcin Bawenty. Każdy, oprócz pieniędzy, dawał rocznie jedną gęś i cztery kury. [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78) W nowszych opracowaniach czyta się, że kościół spalili Szwedzi. [71](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html) W spisie z 1664 roku nie ma o tym słowa. [6](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
@@ -166,7 +166,7 @@ W 1887 roku do wspólnej szkoły chodziło 133 dzieci. Uczyli je katolik Bernh
 
 ### Czy do urny szło się przez cudzy okręg?
 
-W 1878 roku sejm w Berlinie rozpatrywał skargę na okręgi wyborcze. Był w niej zarzut, że wyborcy z Rychnów, żeby zagłosować w Ględowie, muszą przejść przez cudzy okręg. Landrat odpowiedział, że to pomyłka, bo pola Rychnów i Ględowa stykają się na długim odcinku. Komisja przyznała mu rację. [24](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=976) Dwadzieścia lat później był podobny protest. Dwie duże wsie, Rychnowy i [Nieżywięć](https://adamzorib.github.io/niezywiec/), posłano głosować do małego [Brzeźna](https://adamzorib.github.io/brzezno/). Autorzy skargi twierdzili, że zrobiono to celowo, żeby utrudnić głosowanie zwolennikom katolickiej partii Centrum. [34](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
+W 1878 roku sejm w Berlinie rozpatrywał skargę na okręgi wyborcze. Był w niej zarzut, że wyborcy z Rychnów, żeby zagłosować w Ględowie, muszą przejść przez cudzy okręg. Landrat odpowiedział, że to pomyłka, bo pola Rychnów i Ględowa stykają się na długim odcinku. Komisja przyznała mu rację. [24](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=976) Dwadzieścia lat później był podobny protest. Dwie duże wsie, Rychnowy i [Nieżywięć](https://adamzorib.github.io/niezywiec/), posłano głosować do małego Brzeźna. Autorzy skargi twierdzili, że zrobiono to celowo, żeby utrudnić głosowanie zwolennikom katolickiej partii Centrum. [34](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
 
 ### 12 stycznia 1885 roku
 
@@ -194,19 +194,33 @@ W 1885 roku Rychnowy miały 692 mieszkańców i kilka małych osad na polach.
 
 Rychnowy mają w tym spisie numer 68. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
-Gdzie było Piekło? Na mapie z 1940 roku, niecałe cztery kilometry na północny wschód od wsi, stoi między jeziorkami gospodarstwo Helle. [77](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) Brzmi prawie jak Hölle. W kalendarzu z 1928 roku Helle jest zapisane jako osada Rychnów. [43](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/) To najpewniej ono.
+Gdzie było Piekło? Na mapie z 1940 roku, niecałe cztery kilometry na północny wschód od wsi, stoi między jeziorkami gospodarstwo Helle. [77](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) Brzmi prawie jak Hölle. W kalendarzu z 1928 roku Helle jest zapisane jako osada Rychnów. [43](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/) To najpewniej ono. W książce telefonicznej z 1942 roku też jest „Richnau Helle”. Telefon miał tam rolnik Theodor Lawrenz. Łączyła go centrala w [Brzeźnie](https://adamzorib.github.io/brzezno/#telefon1942), tak samo jak Johannesa Ziegenhagena z wybudowań Rychnów. [98](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1310)
 
 ### Lilie w deszczu
 
 Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 11 sierpnia pogoda była deszczowa. Mimo to obejrzał stawki na północny zachód od Rychnów. Na wodzie znalazł białe grzybienie, zwane liliami wodnymi. [88](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
 
+### Trzy zagrody jednej nocy
+
+We wrześniu 1893 roku, około osiemnastego, w Rychnowach wybuchł w nocy duży pożar. Właściciel gospody Marotzki stracił dom i chlew, a w nim sześć świń. Szewcowi Lawrenzowi spłonęły dom i stodoła, a Dobeckowi dom. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_222_246293/page/n2) Skąd wziął się ogień, gazeta nie napisała.
+
+![„Ein größeres Feuer”](assets/u_pozar1893.webp)
+
+Po polsku: większy pożar. Richnau to dawna nazwa Rychnów. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_222_246293/page/n2)
+
 ### Nowy kościół
 
-W piątek 27 września 1895 roku, po południu, w Rychnowach wybuchł duży pożar. Spłonął drewniany kościół Świętego Krzyża. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n2) [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78) Spłonęły też całe gospodarstwa Pawlowskiego i Domkego, a u Beckera tylne budynki. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n2) Od czego się zaczęło, gazeta nie napisała.
+W piątek 27 września 1895 roku, po południu, w Rychnowach wybuchł duży pożar. Spłonął drewniany kościół Świętego Krzyża. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n2) [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78) Spłonęły też całe gospodarstwa Pawlowskiego i Domkego, a u Beckera tylne budynki. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n2)
 
 ![Pożar po południu](assets/pozar1895.webp)
 
 Cała wiadomość o pożarze kościoła i gospodarstw w Rychnowach. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n2)
+
+W następnym numerze gazeta podała więcej. Ogień wyszedł ze stodoły Domkego. Kościół stał tuż obok. Ściany miał obite drewnem, a dach i wieżę kryte gontem. Zdążono wynieść z niego najcenniejsze rzeczy. Zanim runęła wieża, spadły z niej dzwony, całkiem stopione. W dwie godziny spłonęły kościół i budynki obu gospodarzy, a z nimi zbiory i maszyny. Domke stracił też dom. O domu Pawlowskiego ten numer nie wspomina. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_230_257522/page/n2) Dlaczego zapaliła się stodoła, nie napisano.
+
+![„Kamen die Glocken völlig geschmolzen hernieder”](assets/u_dzwony1895.webp)
+
+Po polsku: dzwony spadły całkiem stopione. Druga wiadomość o pożarze kościoła. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_230_257522/page/n2)
 
 Nowy kościół, z czerwonej cegły, z wysoką wieżą, zbudowano w latach 1901–1902 za 17,5 tysiąca marek. [8](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=78) [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470) Ewangelicy ze wsi w 1899 roku zmienili parafię. Woleli należeć do Człuchowa, bo do Chojnic mieli prawie dwa razy dalej. [35](https://archive.org/details/pbc.gda.pl.Nr_043_73002) [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_287_259531)
 
@@ -236,6 +250,8 @@ W 1863 roku gospodarz Johann Kleist zapowiedział, że na swoich polach za wsi
 
 We wrześniu 1900 roku Köhn sprzedał grunt w samej wsi komuś ze Śląska. Nowy właściciel chciał tam urządzić mleczarnię. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_217_260894/page/n4) Czy ją otworzył, nie wiemy.
 
+W październiku 1914 roku w spisie telefonów były z Rychnów dwa nazwiska. Kurkowski miał numer 98, a Köhn z wybudowań numer 99. Obaj mieli majątki, a łączyła ich centrala w Człuchowie. [97](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246) Możliwe, że to ten sam Köhn, który miał cegielnię.
+
 ### Wojna
 
 Na listach strat z pierwszej wojny jest około 77 ludzi z Rychnów, w tym piętnastu zabitych. Arthur Rahmel trafił na nie dwa razy. W kwietniu 1918 roku jako ranny, w lipcu jako zabity. Gustav Ramel był w styczniu 1915 roku wśród zabitych, a później Gustav Rahmel jest cztery razy wśród rannych. To pomyłka albo dwóch ludzi. [40](https://doi.org/10.5281/zenodo.18330751)
@@ -251,6 +267,8 @@ Po 1920 roku wieś została w Niemczech, ale granica z Polską stanęła kilk
 Na prawo u góry Kreuz-Berg, na dole Schulzen See, Jezioro Sołtysie. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 W 1925 roku mieszkało tu 660 osób. [41](http://web.archive.org/web/2016/http://gemeinde.richnau.kreis-schlochau.de/) Dwa lata później wspólna szkoła dla katolików i ewangelików miała dwie klasy i 69 dzieci. Uczyło dwóch nauczycieli, każdy innego wyznania. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
+
+W styczniu 1932 roku Bruno Giersche opisał stary zwyczaj z Rychnów i trzech innych wsi powiatu. Pisał, że takie zwyczaje wciąż żyją. Artykuł wyszedł w dodatku do pisma „Ostland”. Wydawał je niemiecki związek, który chciał odzyskać ziemie oddane Polsce. W sylwestra gospodarz sypał w kąt trochę owsa albo grochu dla myszy, żeby zostawiły jego zbiory w spokoju. [99](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192/page/n6) Więcej jest o tym w [kronice Kiełpina](https://adamzorib.github.io/kielpin/#myszy).
 
 ### Mecz
 
@@ -400,6 +418,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **8 VI 1885** — Piorun zabija parobka, dwa konie i źrebię. [28](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331463/page/n1/mode/1up)
 
+**IX 1893** — Nocny pożar trzech zagród. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_222_246293/page/n2)
+
 **27 IX 1895** — Płonie drewniany kościół. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n2)
 
 **2 XII 1895** — W Piekle mieszkają 32 osoby. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
@@ -425,6 +445,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **9 V 1940** — Ksiądz Aust ma odprawiać msze za dawną granicą. [93](https://www.digitale-sammlungen.de/de/view/bsb00054682?page=50)
 
 **1941** — Zdzisław z Żyrardowa trafia do pracy przymusowej. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67585)
+
+**1942** — Telefony na wybudowaniach i w osadzie Helle. [98](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1310)
 
 **26 II 1945** — Wieś zajmuje radziecka 19. Armia. [71](http://archiwum.ugczluchow.pl/rys-historyczny-rychnowy.html)
 
@@ -912,6 +934,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 94. [„Der Gesellige”, Grudziądz, nr 35, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_035_264007/page/n4) · DE  
    Wiadomość z powiatu człuchowskiego z 8 lutego: ołów w oczach — Odczyt ze skanu · XII 2026
+
+95. [„Der Gesellige”, Grudziądz, nr 222, 21 IX 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_222_246293/page/n2) · DE  
+   Wiadomość z Człuchowa z 19 września: nocny pożar trzech zagród w Rychnowach — Odczyt ze skanu · XII 2026
+
+96. [„Der Gesellige”, Grudziądz, nr 230, 1 X 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_230_257522/page/n2) · DE  
+   Wiadomość z Chojnic z 28 września: ogień ze stodoły Domkego, kościół obity deskami i kryty gontem, stopione dzwony — Odczyt ze skanu · XII 2026
+
+97. [Spis abonentów telefonicznych okręgów Bydgoszcz, Gdańsk, Gąbin, Królewiec i Koszalin, październik 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246) · DE  
+   Centrala Schlochau: Kurkowski, właściciel ziemski, Richnau, numer 98; Köhn, właściciel ziemski, wybudowania Richnau, numer 99 — Odczyt ze skanu · XII 2026
+
+98. [Reichstelefonbuch, 1942, tom 2 (Berlin–Dotterwies), s. 1273, hasło „Deutsch Briesen”](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1310) · DE  
+   Lawrenz, Theodor, rolnik, Richnau Helle; Ziegenhagen, Johannes, Richnau-Abbau. Oba telefony przez centralę Deutsch Briesen — Odczyt ze skanu · XII 2026
+
+99. [Bruno Giersche, Die Jahreswende im Volksleben der Grenzmark Posen-Westpreußen, „Ostland-Kultur”, dodatek do „Ostland” nr 2, 8 I 1932](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.6561192/page/n6) · DE  
+   Zwyczaje sylwestrowe z Nieżywięcia, Jęcznik, Rychnów i Kiełpina: ziarno dla myszy i chleb dla bydła. „Ostland” wydawał Deutscher Ostbund, związek, który chciał odzyskać ziemie oddane Polsce. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
