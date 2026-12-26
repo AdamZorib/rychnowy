@@ -378,13 +378,13 @@ W styczniu 1968 roku wieś miała już automatyczną centralę telefoniczną. 
 
 1 czerwca 1969 roku były wybory. O 6.20 rano głos oddało w Rychnowach już 22 procent uprawnionych i trafiło to do gazety. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69875) W 1973 roku ojciec i dwaj synowie Turzyńscy łączyli siły na dwóch gospodarstwach. W jednym mieli dziesięć krów, w drugim planowali nowoczesną fermę. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73404)
 
-### 650 lat
-
-Latem 2001 roku wieś świętowała rocznicę dokumentu Henryka. Rycerze z czarnymi krzyżami występowali tylko na scenie. Na placu walczyli karatecy. „Po dzisiejszym dniu ludzie będą mówili, że Człuchów leży koło Rychnów”, zażartował burmistrz Człuchowa. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67598)
-
 ### Miało być jeden raz
 
 W 1997 roku grupa mieszkańców chciała zaśpiewać proboszczowi, który od dwudziestu lat był księdzem. Jeden raz, w prezencie. Zaśpiewali jednak znowu. Na jednym z pierwszych występów ksiądz ich policzył i powiedział: „szczęśliwa trzynastka”. Tak już zostało. Po dziesięciu latach zespół miał za sobą 94 występy. Śpiewały prawie same kobiety. Jedyny mężczyzna grał na gitarze. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
+
+### 650 lat
+
+Latem 2001 roku wieś świętowała rocznicę dokumentu Henryka. Rycerze z czarnymi krzyżami występowali tylko na scenie. Na placu walczyli karatecy. „Po dzisiejszym dniu ludzie będą mówili, że Człuchów leży koło Rychnów”, zażartował burmistrz Człuchowa. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67598)
 
 ### Bomba w drodze
 
