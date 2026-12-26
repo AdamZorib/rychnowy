@@ -404,6 +404,12 @@ W 1997 roku grupa mieszkańców chciała zaśpiewać proboszczowi, który od d
 
 W wakacje 2000 roku dzieci z Rychnów i okolic uczyły się angielskiego. Zajęcia prowadziła Amerykanka, która, jak napisała gazeta, „w ogóle nie zna języka polskiego”. Przygotowali je szkoła i ośrodek doradztwa rolniczego. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59871) Dwa tygodnie później gazeta pisała o obozach w szkołach w [Czarnem](https://adamzorib.github.io/czarne/miasto/), Rychnowach i [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). Jako organizatora podała Fundację Edukacyjną 4-H. Nauczycielka była wolontariuszką Amerykańskiego Korpusu Pokoju. „My staramy się dotrzeć przede wszystkim do dzieci wiejskich”, mówiła prezes fundacji. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59873)
 
+### Górnik nad wodą
+
+W czerwcu 2001 roku gazeta opisała gospodarstwo w Rychnowach, w którym nocowali letnicy. Pierwsi przyjechali w 1995 roku. Gospodarz zrobił dla nich plac zabaw i dwa oczka wodne. Jeden z gości, górnik, siedział nad takim stawkiem po pięć, sześć godzin dziennie. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67597)
+
+Innym gospodarz rysował plany wycieczek rowerowych. Kiedy padało, zapraszał na werandę, rozpalał grill i gawędził. Dobrze znał historię okolicy. Gości było jednak coraz mniej. „Wydaje mi się, że agroturystyka jest modna tylko w mediach”, powiedział. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67597)
+
 ### 650 lat
 
 Latem 2001 roku wieś świętowała rocznicę dokumentu Henryka. Rycerze z czarnymi krzyżami występowali tylko na scenie. Na placu walczyli karatecy. „Po dzisiejszym dniu ludzie będą mówili, że Człuchów leży koło Rychnów”, zażartował burmistrz Człuchowa. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67598)
@@ -423,6 +429,10 @@ W marcu 2003 roku gazeta przedstawiła Francuza, którego spotkała na blokadz
 ### Bomba w drodze
 
 W 2004 roku saperzy wyjęli z drogi niemiecką bombę lotniczą. Rolnicy z okolic Brzeźna i Rychnów jeździli po niej kilkadziesiąt lat. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
+
+### Piętnaście par sanek
+
+Zimą 2005 roku gmina Człuchów po raz trzeci urządziła „Ferie na wsi”, czyli ferie w szkołach. Do szkoły w Rychnowach przychodziły „straszne ilości dzieci”, jak mówiła ze śmiechem dyrektorka. Przychodzili także ci, którzy na co dzień „niechętnie chodzą do szkoły”. Był śnieg, więc komitet rodzicielski kupił piętnaście par sanek. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81768)
 
 ### Zamek widać ze wsi
 
@@ -596,11 +606,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 2000** — Kolonie językowe z nauczycielką z Ameryki. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59871)
 
+**VI 2001** — Gazeta opisuje gospodarstwo, do którego przyjeżdżają letnicy. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67597)
+
 **VII 2001** — Gazeta opisuje obchody 650-lecia wsi. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67598)
 
 **12 II 2003** — Rolnicy przez trzy godziny blokują drogę. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74536)
 
 **V 2004** — Saperzy wyjmują bombę z drogi, którą jeździli rolnicy. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
+
+**II 2005** — Gazeta: rodzice kupili szkole piętnaście par sanek. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81768)
 
 **IV 2006** — Siedmiometrowa palma idzie pod krzyż. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81578)
 
@@ -1188,6 +1202,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 134. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
    Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 158, nr 4148: młyn elektryczny, „Rychnowo”, Brendenburg Paul; s. 147, nr 3740: piekarnia, „Richenau, Rychnowy”. — Odczyt ze skanu · XII 2026
+
+135. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 29 VI 2001, nr 26 (139)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67597) · PL  
+   S. 4: „Gospodarstwa gościnne”, o gospodarstwach pod Polnicą i w Rychnowach, które przyjmowały letników. — Tekst rozpoznany maszynowo · XII 2026
+
+136. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 II 2005, nr 5 (329)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81768) · PL  
+   S. 12: o feriach w szkołach gminy Człuchów, rozmowa z dyrektorką szkoły w Rychnowach. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
