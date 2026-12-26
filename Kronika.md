@@ -374,13 +374,13 @@ W styczniu 1968 roku wieś miała już automatyczną centralę telefoniczną. 
 
 Latem 2001 roku wieś świętowała rocznicę dokumentu Henryka. Rycerze z czarnymi krzyżami występowali tylko na scenie. Na placu walczyli karatecy. „Po dzisiejszym dniu ludzie będą mówili, że Człuchów leży koło Rychnów”, zażartował burmistrz Człuchowa. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67598)
 
-### Bomba w drodze
-
-W 2004 roku saperzy wyjęli z drogi niemiecką bombę lotniczą. Rolnicy z okolic Brzeźna i Rychnów jeździli po niej kilkadziesiąt lat. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
-
 ### Miało być jeden raz
 
 W 1997 roku grupa mieszkańców chciała zaśpiewać proboszczowi, który od dwudziestu lat był księdzem. Jeden raz, w prezencie. Zaśpiewali jednak znowu. Na jednym z pierwszych występów ksiądz ich policzył i powiedział: „szczęśliwa trzynastka”. Tak już zostało. Po dziesięciu latach zespół miał za sobą 94 występy. Śpiewały prawie same kobiety. Jedyny mężczyzna grał na gitarze. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
+
+### Bomba w drodze
+
+W 2004 roku saperzy wyjęli z drogi niemiecką bombę lotniczą. Rolnicy z okolic Brzeźna i Rychnów jeździli po niej kilkadziesiąt lat. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78233)
 
 ### Zamek widać ze wsi
 
