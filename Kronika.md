@@ -182,7 +182,7 @@ W 1887 roku do wspólnej szkoły chodziło 133 dzieci. Uczyli je katolik Bernh
 
 ### Czy do urny szło się przez cudzy okręg?
 
-W 1878 roku sejm w Berlinie rozpatrywał skargę na okręgi wyborcze. Był w niej zarzut, że wyborcy z Rychnów, żeby zagłosować w Ględowie, muszą przejść przez cudzy okręg. Landrat odpowiedział, że to pomyłka, bo pola Rychnów i Ględowa stykają się na długim odcinku. Komisja przyznała mu rację. [25](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=976) Dwadzieścia lat później był podobny protest. Dwie duże wsie, Rychnowy i [Nieżywięć](https://adamzorib.github.io/niezywiec/), posłano głosować do małego Brzeźna. Autorzy skargi twierdzili, że zrobiono to celowo, żeby utrudnić głosowanie zwolennikom katolickiej partii Centrum. [35](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
+W 1878 roku sejm w Berlinie rozpatrywał skargę na okręgi wyborcze. Był w niej zarzut, że wyborcy z Rychnów, żeby zagłosować w Ględowie, muszą przejść przez cudzy okręg. Landrat odpowiedział, że to pomyłka, bo pola Rychnów i Ględowa stykają się na długim odcinku. Komisja przyznała mu rację. [25](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=976) Dwadzieścia lat później był podobny protest. Dwie duże wsie, Rychnowy i Nieżywięć, posłano głosować do małego Brzeźna. Autorzy skargi twierdzili, że zrobiono to celowo, żeby utrudnić głosowanie zwolennikom katolickiej partii Centrum. [35](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
 
 ### 11 stycznia 1885 roku
 
@@ -364,17 +364,31 @@ Na powojennej liście zaginionych jest rolnik Heinrich Teichgräber z Rychnów.
 
 ## Od 1945 · Łucznicy, plastycy i trzynastka
 
+### Ucieczka piwnicami
+
+Po wojnie zamieszkało w Rychnowach małżeństwo, ona z Mazowsza, on z Tucholi. Po trzech latach, w 1948 roku, przenieśli się do Człuchowa. W 2000 roku opowiedzieli gazecie, co przeżyli wcześniej. Miała szesnaście lat, gdy w 1940 roku wywieziono ją na roboty, najpierw do niemieckiego majątku, potem do fabryki. „Myśleliśmy, że Rosjanie nas wyzwolą, a oni zebrali nas razem z Niemcami. Strasznie nas bili”, wspominała. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59855)
+
+On w czasie wojny pracował w piekarni w Elblągu. Jak opowiadał, w 1945 roku aresztowali go Rosjanie. Miał im wskazać kościoły i inne miejsca, w których mogli się schronić Polacy. Uciekł, gdy prowadzili go żołnierze, i przez pewien czas ukrywał się w piwnicach. „Niemcy budowali piwnice tak, że jedna znajdowała się obok drugiej”, mówił. Można było nimi przejść całą ulicę. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59855) Znamy to tylko z jego słów.
+
 ### Młyn i piekarnia
 
 W marcu 1947 roku dziennik urzędowy ze Szczecina wydrukował wykaz przedsiębiorstw, które przechodziły na własność państwa. Z Rychnów jest tam piekarnia, bez nazwiska właściciela. Jest też młyn elektryczny w „Rychnowie”, który miał Paul „Brendenburg”. [134](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) Najpewniej chodzi o Rychnowy.
 
 ### 104 rodziny
 
-We wrześniu 1947 roku mieszkało w Rychnowach 85 rodzin polskich i 19 ukraińskich. [51](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Ukraińców przywieziono tu w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja).
+We wrześniu 1947 roku mieszkało w Rychnowach 85 rodzin polskich i 19 ukraińskich. [51](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Ukraińców przywieziono tu w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). Pod koniec tego lata wędrowali przez Rychnowy harcerze z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) Wcześniej pod Nieżywięciem [obrzucono ich kamieniami](https://adamzorib.github.io/niezywiec/#harcerze).
 
 W 1954 roku wieś została siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada) razem z Nieżywięciem i Brzeźnem. Rada miała dziewięcioro członków, w tym dwie kobiety, Bronisławę Augustowską i Helenę Narloch. [52](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) [53](https://polona.pl/preview/1363b9ec-9153-4de0-8f89-fa3520c33772) Gromada przetrwała siedem lat. [55](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) Spółdzielnię rolniczą „Dobrobyt” rozwiązano już w 1957 roku. [54](https://polona.pl/preview/13afa7f4-2bfd-49b6-8931-ac99204d8ee6)
 
 Był tu też zespół [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). Jesienią 1954 roku jego trzej traktorzyści, Józef Januszewski, Jan Fedorowicz i Jan Borowiak, prowadzili we współzawodnictwie w całym województwie. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70071)
+
+### Kolarz z Rychnów
+
+W 2007 roku gazeta opisała rolnika z Rychnów, który był kiedyś kolarzem. Miał 68 lat. Ścigać się zaczął w 1959 roku. W wyścigu z Chojnic do Człuchowa i z powrotem był trzeci. Następny, z Rzeczenicy przez Człuchów i Przechlewo do Rzeczenicy, wygrał. Czy mieszkał już wtedy w Rychnowach, gazeta nie podała. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82261)
+
+Startował potem w Chojniczance i w dwóch klubach z Bydgoszczy, do połowy lat siedemdziesiątych. Ostatni wyścig pojechał na ulicach Człuchowa. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82261)
+
+Na rowerze jeździł nadal. „Do dziś mam wysłużonego jaguara, na którym startowałem. A nawet koszulkę, buty i spodenki”, mówił o swoim rowerze. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82261) Kilka lat wcześniej układał trasy wycieczek letnikom, którzy u niego nocowali. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67597)
 
 ### Rodzina z łukami
 
@@ -593,6 +607,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **5 XII 1954** — Wybór dziewięciorga radnych gromady. [53](https://polona.pl/preview/1363b9ec-9153-4de0-8f89-fa3520c33772)
 
 **1957** — Rozwiązanie spółdzielni „Dobrobyt”. [54](https://polona.pl/preview/13afa7f4-2bfd-49b6-8931-ac99204d8ee6)
+
+**1959** — Pierwszy wyścig kolarza, który w 2007 roku gospodarował w Rychnowach. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82261)
 
 **12 IX 1965** — Puchar na pierwszych mistrzostwach okręgu w łucznictwie. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65947)
 
@@ -1219,6 +1235,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 137. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 26 XI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82662) · PL  
    S. 6: „Mają gazetkę od 9 lat”, o gazetce szkolnej w Rychnowach. — Tekst rozpoznany maszynowo · XII 2026
+
+138. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 IV 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59855) · PL  
+   S. 6: „Między złotem a brylantem”, wspomnienie małżeństwa, które po wojnie mieszkało w Rychnowach. W tekście maszynowym polskie litery są zepsute. — Tekst rozpoznany maszynowo · XII 2026
+
+139. [„Dziennik Człuchowski”, 14 IX 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82261) · PL  
+   S. 8: rolnik z Rychnów wspomina wyścigi kolarskie. — Tekst rozpoznany maszynowo · XII 2026
+
+140. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 25 X 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) · PL  
+   S. 10 dodatku: „Harcerskie początki z kamieniem w tle”, wspomnienie nauczyciela z Rzeczenicy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
