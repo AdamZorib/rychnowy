@@ -28,7 +28,7 @@ Ziemia się nie zmieniła. W 1970 roku urzędnicy policzyli pola według jako�
 
 ### Drewno suche i leżące
 
-13 stycznia 1379 roku komtur Konrad von Wallenrode, później wielki mistrz, nadał młyn „uczciwemu człowiekowi Clawsowi”. Na naprawy młynarz mógł brać drewno z lasu za darmo. Na opał tylko to, co suche i leży na ziemi. Płacił trzy [grzywny](https://adamzorib.github.io/czarne/slownik.html#grzywna) rocznie, pół na Boże Narodzenie i pół na świętego Jana. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+13 stycznia 1379 roku komtur Konrad von Wallenrode, późniejszy wielki mistrz krzyżaków, [75](https://pl.wikipedia.org/wiki/Konrad_von_Wallenrode) nadał młyn „uczciwemu człowiekowi Clawsowi”. Na naprawy młynarz mógł brać drewno z lasu za darmo. Na opał tylko to, co suche i leży na ziemi. Płacił trzy [grzywny](https://adamzorib.github.io/czarne/slownik.html#grzywna) rocznie, pół na Boże Narodzenie i pół na świętego Jana. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„Uczciwemu człowiekowi Clawsowi młynarzowi”](assets/wiatrak1379.webp)
 
