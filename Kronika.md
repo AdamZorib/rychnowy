@@ -140,7 +140,7 @@ W 1842 roku urząd wydrukował nową listę odszkodowań za pożary. Jest na n
 
 ### Konie sołtysa Rahmela
 
-1 maja 1844 roku sołtysowi Rahmelowi zniknęły dwa konie z wozem. Zabrał je 22-letni parobek Carl Viereck z [Przechlewa](https://adamzorib.github.io/przechlewo/). Był już kilka razy karany za kradzież. Dojechał do [Gwieździna](https://adamzorib.github.io/gwiezdzin/). Tam wydał się komuś podejrzany i odebrano mu zaprzęg. On sam uciekł. [17](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=375)
+1 maja 1844 roku sołtysowi Rahmelowi zniknęły dwa konie z wozem. Zabrał je 22-letni parobek Carl Viereck z [Przechlewa](https://adamzorib.github.io/przechlewo/). Był już kilka razy karany za kradzież. Dojechał do [Gwieździna](https://adamzorib.github.io/gwiezdzin/#skladnice). Tam wydał się komuś podejrzany i odebrano mu zaprzęg. On sam uciekł. [17](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=375)
 
 ![„Czerwono-niebieska jedwabna chustka”](assets/listgonczy1844.webp)
 
@@ -196,7 +196,7 @@ Około dwudziestu pasażerów przesadzono do wagonu bagażowego, bo tylko on zos
 
 ### Burza
 
-8 czerwca 1885 roku był wielki upał, a potem przyszła burza. Na polu za wsią piorun zabił parobka gospodarza Lawrenza, dwa konie i źrebię. Gazeta napisała, że konie były cenne. Jak nazywał się parobek, nie napisała. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331463/page/n1/mode/1up)
+8 czerwca 1885 roku był wielki upał, a potem przyszła burza. Na polu za wsią piorun zabił parobka gospodarza Lawrenza, dwa konie i źrebię. Gazeta napisała, że konie były cenne. Jak nazywał się parobek, nie napisała. Burza szła tego popołudnia prawie nad całym powiatem. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331463/page/n1/mode/1up) W Peterhofie koło Stołczna [grad zabił 38 kur](https://adamzorib.github.io/stolczno/#grad).
 
 ![„Po niezwykle gorącym dniu”](assets/burza1885.webp)
 
