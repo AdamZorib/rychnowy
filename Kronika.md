@@ -10,6 +10,8 @@ Rychnowy leżą pięć kilometrów na wschód od [Człuchowa](https://adamzorib.
 
 11 kwietnia 1351 roku [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Ludolf Hake dał sołtysowi Henrykowi dokument na wieś „Rychenow”. Obiecał go poprzednik, Johannes von Barkenfelde, ale umarł. Hake napisał o nim: „niech jego dusza będzie w pokoju”. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Rok później to samo zdanie wpisał do dokumentu dla [Bukowa](https://adamzorib.github.io/bukowo/), tylko o innym zmarłym. [77](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-33)
+
 ![„Osiemdziesiąt łanów bez jednego”](assets/przywilej1351.webp)
 
 Początek najstarszego dokumentu wsi. Dwa fragmenty druku z 1921 roku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
@@ -29,6 +31,8 @@ Ziemia się nie zmieniła. W 1970 roku urzędnicy policzyli pola według jako�
 ### Drewno suche i leżące
 
 13 stycznia 1379 roku komtur Konrad von Wallenrode, późniejszy wielki mistrz krzyżaków, [76](https://pl.wikipedia.org/wiki/Konrad_von_Wallenrode) nadał młyn „uczciwemu człowiekowi Clawsowi”. Na naprawy młynarz mógł brać drewno z lasu za darmo. Na opał tylko to, co suche i leży na ziemi. Płacił trzy [grzywny](https://adamzorib.github.io/czarne/slownik.html#grzywna) rocznie, pół na Boże Narodzenie i pół na świętego Jana. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-125)
 
 ![„Uczciwemu człowiekowi Clawsowi młynarzowi”](assets/wiatrak1379.webp)
 
@@ -294,7 +298,7 @@ W październiku 1914 roku w spisie telefonów były z Rychnów dwa nazwiska.
 
 ### Prawie dwa razy drożej
 
-Na początku stycznia 1914 roku gazeta podała, że majątek w Rychnowach zmienił właściciela. Rolnik Nelke dostał za niego 145 000 marek. Pięć lat wcześniej zapłacono za tę samą ziemię 75 000. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4S6PS234MS5427ZEUBAMP33PKCZLBZID?issuepage=2) Nowego właściciela gazeta nie wymieniła.
+W grudniu 1913 roku berlińska gazeta podała, że majątek w Rychnowach zmienił właściciela. Rolnik Nelke dostał za niego 145 000 marek. Pięć lat wcześniej sam zapłacił 75 000. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QWWSWTGHQS26TDFT5QAYOXWMPASEFZ4C?issuepage=10) W styczniu 1914 roku powtórzyła to gazeta z Hamburga. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4S6PS234MS5427ZEUBAMP33PKCZLBZID?issuepage=2) Nowego właściciela żadna z nich nie wymieniła.
 
 8 sierpnia, tydzień po wybuchu wojny, inna gazeta napisała o drugiej sprzedaży. Rutz z wybudowań Rychnów oddał swoją ziemię za 106 000 marek karczmarzowi Ewaldowi spod Wałcza. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X6QYBGDSMKOEI2UQAKBA7FARH7FMRGJ7?issuepage=4)
 
@@ -579,6 +583,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **30 V 1901** — Najpewniej tego dnia położono kamień węgielny kościoła. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6H5AGT3YNDB5ROWBIMLMYVYXHHJLREKZ?issuepage=3)
 
 **1902** — Kończy się budowa nowego kościoła. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82470)
+
+**XII 1913** — Nelke sprzedaje majątek za 145 000 marek. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QWWSWTGHQS26TDFT5QAYOXWMPASEFZ4C?issuepage=10)
 
 **VII 1918** — Arthur Rahmel na liście zabitych. [41](https://doi.org/10.5281/zenodo.18330751)
 
@@ -1237,6 +1243,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 140. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 25 X 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) · PL  
    S. 10 dodatku: „Harcerskie początki z kamieniem w tle”, wspomnienie nauczyciela z Rzeczenicy. — Odczyt ze skanu · XII 2026
 
+141. [„Deutsche Tageszeitung”, Berlin, 18 XII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QWWSWTGHQS26TDFT5QAYOXWMPASEFZ4C?issuepage=10) · DE  
+   S. 10: Nelke z Richenau sprzedał majątek za 145 000 marek, pięć lat wcześniej sam dał 75 000. — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1351 i 1379 oraz spis z 1664 roku znamy z wydań drukowanych, nie z oryginałów. Dzieje szkoły sprzed 1821 roku, karczmarza Semrana i datę 26 lutego 1945 roku znamy tylko z opracowań. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1351 i 1379 oraz spis z 1664 roku znamy z wydań drukowanych, nie z oryginałów. Dzieje szkoły sprzed 1821 roku, karczmarza Semrana i datę 26 lutego 1945 roku znamy tylko z opracowań. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Rychnów, w: Ziemia Czarne, https://adamzorib.github.io/rychnowy/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
