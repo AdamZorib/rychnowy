@@ -827,7 +827,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 47–49 (obrazy 69–71): przywilej komtura Ludolfa Hakego dla sołtysa Henryka, Człuchów, 11 IV 1351; 79 łanów, lekka ziemia, dwa jeziora. — Odczyt ze skanu · XII 2026
 
 2. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 125](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
-   S. 137–138 (obrazy 159–160): komtur Cunrod von Walrode nadaje wiatrak młynarzowi Clawsowi, 13 I 1379. — Odczyt ze skanu · XII 2026
+   S. 137–138 (obrazy 159–160): komtur Cunrod von Walrode daje młyn w Rychnowach Clawsowi, 13 I 1379. — Odczyt ze skanu · XII 2026
 
 3. [K. Kasiske, Die Ordenskomturei Schlochau, [1938]](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
    S. 49 (obraz 55): rycina „Der Kreuzberg bei Richnau” i opis mogiły; s. 21 (tekst maszynowy, archive.org): domysł o wspólnym założeniu wsi pod Chojnicami. — Odczyt ze skanu · XII 2026
